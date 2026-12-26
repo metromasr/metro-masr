@@ -9,6 +9,7 @@ type WireItem = {
   url: string;
   sourceName: string;
   publishedAt: string | null;
+  section?: string;
   status?: string;
   ai?: { headline: string; summary: string; section: string };
 };
@@ -37,7 +38,7 @@ export default function WireFeed({
       .then((d) => {
         if (!alive) return;
         const all: WireItem[] = (d.items ?? []).filter((i: WireItem) => i.status === "approved");
-        const list = slug ? all.filter((i) => (i.ai?.section ?? "") === slug) : all;
+        const list = slug ? all.filter((i) => (i.section ?? i.ai?.section ?? "") === slug) : all;
         setItems(
           list
             .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""))
