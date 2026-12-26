@@ -13,11 +13,11 @@ export default function Breaking() {
       <div>
         {items.map((item) => (
           <Link key={item.slug} href={`/news/${item.slug}/`} className="brk-item">
+            <span className="h">{formatTime(item.publishedAt)}</span>
             <span className="t">
               {item.title}
               {item.titleRed ? ` ${item.titleRed}` : ""}
             </span>
-            <span className="h">{formatTime(item.publishedAt)}</span>
           </Link>
         ))}
       </div>

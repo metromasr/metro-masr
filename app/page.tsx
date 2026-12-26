@@ -12,8 +12,8 @@ export default function HomePage() {
     <Chrome>
       <div className="wrap body">
         <aside className="rail rail-right">
-          <MostRead />
-          <Promo />
+          <Breaking />
+          <NewsletterBox />
         </aside>
 
         <div className="maincol">
@@ -22,8 +22,8 @@ export default function HomePage() {
         </div>
 
         <aside className="rail rail-left">
-          <Breaking />
-          <NewsletterBox />
+          <MostRead />
+          <Promo />
         </aside>
       </div>
     </Chrome>
