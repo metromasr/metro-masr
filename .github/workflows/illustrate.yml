@@ -36,6 +36,9 @@ jobs:
           ILLUSTRATE_LIMIT: "18"
         run: node scripts/illustrate.mjs
 
+      - name: Drop pictures whose file did not land
+        run: node scripts/prune-missing-images.mjs
+
       - name: Rebuild the preview so new pictures show up
         run: |
           npm ci --no-audit --no-fund
