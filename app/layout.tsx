@@ -33,6 +33,22 @@ const plex = localFont({
   display: "swap",
 });
 
+
+// iOS Safari's "Request Desktop Site" sends a desktop user agent but keeps the
+// phone's narrow layout viewport, so every max-width media query still fires and
+// the desktop layout is unreachable. When the browser says it is a desktop, ask
+// for the wide viewport explicitly.
+const DESKTOP_VIEWPORT = `(function(){try{
+  var ua = navigator.userAgent || "";
+  var phone = /iPhone|iPod|Android|Windows Phone|Mobile/i.test(ua);
+  var desktop = !phone && /Macintosh|Windows NT|X11|CrOS|Linux/i.test(ua);
+  if (desktop) {
+    document.documentElement.setAttribute("data-desk", "1");
+    var m = document.querySelector('meta[name="viewport"]');
+    if (m) m.setAttribute("content", "width=1280");
+  }
+}catch(e){}})();`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.origin),
   title: {
@@ -71,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="ar" dir="rtl">
       <body className={`${amiri.variable} ${almarai.variable} ${plex.variable}`}>
+        <script dangerouslySetInnerHTML={{ __html: DESKTOP_VIEWPORT }} />
         {children}
       </body>
     </html>

@@ -4,6 +4,8 @@ import { breakingList, formatTime } from "@/lib/queries";
 
 export default function Breaking() {
   const items = breakingList(4);
+  // a zone with nothing in it hides, header included
+  if (!items.length) return null;
   return (
     <section>
       <div className="rhead">

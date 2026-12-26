@@ -25,6 +25,10 @@
 
 * { box-sizing: border-box; }
 
+/* the wide layout must be reachable when a phone asks for the desktop site */
+html[data-desk] { overflow-x: auto; }
+html[data-desk] .sheet { min-width: 1240px; }
+
 html { -webkit-text-size-adjust: 100%; }
 
 body {
@@ -206,6 +210,10 @@ button { font-family: inherit; }
 /* ---------- body ---------- */
 .body { display: grid; grid-template-columns: 296px minmax(0, 1fr) 296px; gap: 22px; padding: 18px 0 26px; }
 .rail { min-width: 0; }
+.rail:empty { display: none; }
+.body:has(.rail-right:empty) { grid-template-columns: minmax(0, 1fr) 296px; }
+.body:has(.rail-left:empty) { grid-template-columns: 296px minmax(0, 1fr); }
+.body:has(.rail-right:empty):has(.rail-left:empty) { grid-template-columns: minmax(0, 1fr); }
 .rhead {
   display: flex; align-items: center; justify-content: space-between;
   background: var(--ox); color: #fff; padding: 8px 12px;

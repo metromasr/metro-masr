@@ -1,6 +1,0 @@
-User-Agent: *
-Allow: /
-Disallow: /search/
-
-Host: https://metromasr.github.io
-Sitemap: https://metromasr.github.io/metro-masr/preview/sitemap.xml

@@ -7,6 +7,7 @@ const numbers = ["١", "٢", "٣", "٤", "٥", "٦"];
 
 export default function MostRead() {
   const items = mostRead(5);
+  if (!items.length) return null;
   return (
     <section>
       <div className="rhead">
