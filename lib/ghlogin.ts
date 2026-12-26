@@ -4,7 +4,7 @@
 // approving in their own browser and stays in this browser's storage.
 
 export const RELAY =
-  process.env.NEXT_PUBLIC_GH_RELAY || "https://metro-masr-relay.netlify.app";
+  process.env.NEXT_PUBLIC_GH_RELAY || "https://metro-masr-relay.metro-masr-news.workers.dev";
 
 export type DeviceStart = {
   device_code: string;
@@ -22,7 +22,7 @@ async function post(path: string, body: unknown, timeoutMs = 12000): Promise<any
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
-    const res = await fetch(`${RELAY}/.netlify/functions/${path}`, {
+    const res = await fetch(`${RELAY}/${path}`, {
       method: "POST",
       headers: { "content-type": "text/plain;charset=UTF-8" },
       body: JSON.stringify(body ?? {}),
@@ -125,4 +125,23 @@ export function takeReturnedCode(): string {
     window.history.replaceState({}, "", url.toString());
   }
   return code;
+}
+
+// Straight to GitHub (fast from anywhere), and the callback lands on the relay,
+// which swaps the code for a token and hands it back to the dashboard.
+export const RELAY_CALLBACK =
+  "https://metro-masr-relay.metro-masr-news.workers.dev/callback";
+
+export function authorizeUrl(back?: string) {
+  const target = back || (typeof window !== "undefined"
+    ? window.location.origin + window.location.pathname
+    : "https://metromasr.github.io/metro-masr/admin/");
+  const state = Math.random().toString(36).slice(2) + Date.now().toString(36);
+  const q = new URLSearchParams({
+    client_id: CLIENT_ID,
+    redirect_uri: RELAY_CALLBACK,
+    scope: "public_repo",
+    state: `${state}|${target}`,
+  });
+  return `https://github.com/login/oauth/authorize?${q.toString()}`;
 }

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { clearToken, ghMe, ghRead, ghRepo, ghWrite, readToken, saveToken } from "@/lib/github";
-import { pollDevice, startDevice } from "@/lib/ghlogin";
+import { authorizeUrl, pollDevice, startDevice } from "@/lib/ghlogin";
 
 type Ai = {
   v?: number;
@@ -87,15 +87,11 @@ export default function AdminApp() {
     interval?: number;
     expires?: number;
   }>({ phase: "idle" });
-  const [oneTapHref, setOneTapHref] = useState(
-    "https://metro-masr-relay.netlify.app/.netlify/functions/start"
-  );
+  const [oneTapHref, setOneTapHref] = useState("#");
 
   useEffect(() => {
-    setOneTapHref(
-      "https://metro-masr-relay.netlify.app/.netlify/functions/start?back=" +
-        encodeURIComponent(window.location.origin + window.location.pathname)
-    );
+    setOneTapHref(authorizeUrl());
+    setOneTapHref(authorizeUrl());
     // Back from the one-tap sign-in: the relay hands the token in the URL fragment.
     if (window.location.hash.startsWith("#t=")) {
       const t = window.location.hash.slice(3);
@@ -155,7 +151,7 @@ export default function AdminApp() {
         expires: Date.now() + (d.expires_in || 900) * 1000,
       });
     } catch (err: any) {
-      setError(err?.message || "تعذر الاتصال بـ GitHub. جرّب تاني.");
+      setError("تعذر الاتصال بـ GitHub. جرّب تاني.");
       setFlow({ phase: "idle" });
     }
   }
@@ -385,7 +381,12 @@ export default function AdminApp() {
       <div className="adminbox ghin">
         <p className="ghstep">الدخول بحساب GitHub بتاع مترو مصر — دوسة واحدة، مفيش كود تكتبه.</p>
         <a className="ghbtn" href={oneTapHref}>تسجيل الدخول بـ GitHub</a>
-        {error ? <p className="adminerr">{error}</p> : null}
+        {error ? (
+          <>
+            <p className="adminerr">{error}</p>
+            <a className="ghbtn" href={oneTapHref} style={{ background: "#7d1216" }}>جرّب تاني</a>
+          </>
+        ) : null}
         <details className="ghalt">
           <summary>طريقة تانية (كود)</summary>
           <form onSubmit={connect}>
