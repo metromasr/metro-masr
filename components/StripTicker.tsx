@@ -1,97 +1,68 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 
-const KEY = "mm.strip.index.v1";
-const HOLD_MS = 4200;
-const SLIDE_MS = 450;
+const KEY = "mm.strip.phase.v1";
 
 type Item = { slug: string; title: string };
 
 /**
- * Stepped ticker: a headline slides in, stops with the whole headline readable,
- * holds, then slides on to the next. The hold is the long part and the slide is
- * short, so the line still moves without ever slicing a word at the edge.
+ * The moving line. Its position is remembered between pages: the reader leaves
+ * mid-loop and the next page picks up from there instead of starting over on
+ * the same headline, which is what made the strip feel repetitive.
  */
-export default function StripTicker({ items }: { items: Item[] }) {
-  const [index, setIndex] = useState(0);
-  const [held, setHeld] = useState(false);
-  const [reduced, setReduced] = useState(false);
-  const indexRef = useRef(0);
+export default function StripTicker({ items, seconds }: { items: Item[]; seconds: number }) {
+  const track = useRef<HTMLDivElement>(null);
+  const started = useRef(0);
+  const from = useRef(0);
+  const loop = Math.max(1000, seconds * 1000);
 
   useEffect(() => {
-    try {
-      const stored = Number(window.localStorage.getItem(KEY) || 0) || 0;
-      const start = items.length ? ((stored % items.length) + items.length) % items.length : 0;
-      indexRef.current = start;
-      setIndex(start);
-    } catch {
-      /* first visit: start at the first headline */
-    }
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    setReduced(mq.matches);
-    const onMq = () => setReduced(mq.matches);
-    mq.addEventListener("change", onMq);
-    return () => mq.removeEventListener("change", onMq);
-  }, [items.length]);
+    // Where the line should be right now, independent of when this page
+    // loaded, so a full reload continues the motion instead of restarting it.
+    const phase = ((Date.now() / 1000) % (loop / 1000)) * 1000;
+    from.current = phase;
+    if (track.current) track.current.style.animationDelay = `-${phase}ms`;
+    started.current = performance.now();
 
-  const remember = useCallback(() => {
-    try {
-      window.localStorage.setItem(KEY, String(indexRef.current));
-    } catch {
-      /* private mode: starts at the first headline */
-    }
-  }, []);
-
-  useEffect(() => {
-    const save = () => remember();
+    const save = () => {
+      const elapsed = (performance.now() - started.current + from.current) % loop;
+      // A small step forward, so a reader who clicks quickly still meets a new
+      // headline on the next page.
+      const next = Math.round((elapsed + 1500) % loop);
+      try {
+        window.localStorage.setItem(KEY, String(next));
+      } catch {
+        /* private mode: the strip simply starts fresh */
+      }
+    };
+    const onHide = () => {
+      if (document.visibilityState === "hidden") save();
+    };
     window.addEventListener("pagehide", save);
-    document.addEventListener("visibilitychange", save);
+    document.addEventListener("visibilitychange", onHide);
     return () => {
       save();
       window.removeEventListener("pagehide", save);
-      document.removeEventListener("visibilitychange", save);
+      document.removeEventListener("visibilitychange", onHide);
     };
-  }, [remember]);
+  }, [loop]);
 
-  useEffect(() => {
-    if (held || items.length < 2) return;
-    const id = window.setInterval(() => {
-      indexRef.current = (indexRef.current + 1) % items.length;
-      setIndex(indexRef.current);
-    }, HOLD_MS + SLIDE_MS);
-    return () => window.clearInterval(id);
-  }, [held, items.length]);
-
-  if (!items.length) return null;
+  const run = [...items, ...items];
 
   return (
-    <div
-      className="ticker"
-      onMouseEnter={() => setHeld(true)}
-      onMouseLeave={() => setHeld(false)}
-      onTouchStart={() => setHeld(true)}
-      onTouchEnd={() => setHeld(false)}
-      onFocusCapture={() => setHeld(true)}
-      onBlurCapture={() => setHeld(false)}
-    >
-      <i className="tk-sep" aria-hidden />
-      <div
-        className="ticker-track"
-        style={{
-          transform: `translateX(${index * 100}%)`,
-          transition: reduced ? "none" : `transform ${SLIDE_MS}ms ease`,
-        }}
-      >
-        {items.map((item, i) => (
+    <div className="ticker">
+      <div ref={track} className="ticker-track" style={{ animationDuration: `${seconds}s` }}>
+        {run.map((item, index) => (
           <Link
-            key={item.slug}
+            key={`${item.slug}-${index}`}
             className="tk"
             href={`/news/${item.slug}/`}
-            tabIndex={i === index ? undefined : -1}
-            aria-hidden={i === index ? undefined : true}
+            tabIndex={index < items.length ? undefined : -1}
+            aria-hidden={index < items.length ? undefined : true}
           >
+            <i className="tk-sep" aria-hidden />
             <span className="tk-t">{item.title}</span>
           </Link>
         ))}

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { SITE, absolute } from "@/lib/site";
+import TopStrip from "@/components/TopStrip";
 
 const amiri = localFont({
   src: [
@@ -106,6 +107,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${amiri.variable} ${almarai.variable} ${plex.variable}`}>
         <script dangerouslySetInnerHTML={{ __html: STRIP_PHASE }} />
         <script dangerouslySetInnerHTML={{ __html: DESKTOP_VIEWPORT }} />
+        <TopStrip />
         {children}
       </body>
     </html>

@@ -109,20 +109,30 @@ button { font-family: inherit; }
   mask-image: linear-gradient(to right, transparent 0, #000 8px, #000 calc(100% - 8px), transparent 100%);
 }
 .strip .ticker-track {
-  display: flex;
-  flex: 1 1 auto;
-  width: 100%;
+  display: inline-flex; align-items: center;
+  white-space: nowrap; gap: 0;
+  animation: tick 60s linear infinite;
+  /* after the shorthand, which would reset it to zero */
+  animation-delay: var(--strip-phase, 0ms);
   will-change: transform;
+  transform: translateZ(0);
+  backface-visibility: hidden;
 }
+.strip .ticker:hover .ticker-track,
+.strip .ticker:focus-within .ticker-track { animation-play-state: paused; }
 .strip .tk {
-  flex: 0 0 100%;
-  width: 100%;
-  display: flex; align-items: center; gap: 10px;
+  display: inline-flex; align-items: center;
   color: #ece3d4; text-decoration: none;
   font-size: 13px; line-height: 1; padding: 4px 0;
-  white-space: nowrap; overflow: hidden;
+  white-space: nowrap;
 }
-.strip .tk-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.strip .tk:hover .tk-t { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.strip .tk:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.strip .tk-sep {
+  display: inline-block; width: 5px; height: 5px; margin: 0 18px;
+  background: var(--ox); transform: rotate(45deg); flex: 0 0 auto;
+}
+@keyframes tick { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(50%, 0, 0); } }
 .strip .weather { display: flex; align-items: center; gap: 7px; white-space: nowrap; color: #f0e7d7; }
 .strip .weather b { font-weight: 700; }
 @media (prefers-reduced-motion: reduce) {
@@ -408,7 +418,7 @@ button { font-family: inherit; }
   .strip .latest { height: 24px; padding: 0 6px; font-size: 11px; gap: 3px; font-weight: 700; }
   .strip .latest svg { width: 10px; height: 10px; }
   .strip .tk { font-size: 12.5px; }
-  .strip .tk-sep { margin: 0 3px; width: 4px; height: 4px; }
+  .strip .tk-sep { margin: 0 12px; width: 4px; height: 4px; }
   /* phone order follows the mockup: lead, most-read, section cards, urgent, newsletter */
   .body { grid-template-columns: 1fr; padding: 14px 0 20px; }
   .rail, .maincol { display: contents; }
