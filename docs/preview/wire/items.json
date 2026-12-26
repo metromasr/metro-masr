@@ -30,8 +30,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/f7e6d7517c959b26.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "c2b8a1a907f3de78",
@@ -60,8 +59,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/c2b8a1a907f3de78.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "1d514e5f422696cb",
@@ -90,8 +88,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/1d514e5f422696cb.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "1fdb40ed0d9143ea",
@@ -120,8 +117,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/1fdb40ed0d9143ea.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "233ae9fe29bd7cc2",
@@ -140,6 +136,8 @@
    },
    "status": "approved",
    "auto": false,
+   "image": "/wire/img/233ae9fe29bd7cc2.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
    "ai": {
     "v": 2,
     "headline": "كتائب حزب الله العراقية تتبنى هجوماً على الكويت وغارة على سفينة يمني",
@@ -148,10 +146,7 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:52:16.667Z"
-   },
-   "image": "/wire/img/233ae9fe29bd7cc2.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   }
   },
   {
    "id": "f1b13b280114cdf8",
@@ -180,8 +175,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/f1b13b280114cdf8.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "af54cd52f3cdbcda",
@@ -198,8 +192,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/af54cd52f3cdbcda.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "580201c8ce72c619",
@@ -216,8 +209,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/580201c8ce72c619.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "fce262e6d3e4a405",
@@ -234,8 +226,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/fce262e6d3e4a405.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "6fb4e90b1207e3e8",
@@ -252,8 +243,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/6fb4e90b1207e3e8.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "3b0ef1cf0685b804",
@@ -270,8 +260,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/3b0ef1cf0685b804.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "bda65eaa440e8fc3",
@@ -300,8 +289,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/bda65eaa440e8fc3.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "975f1d31aecfc99a",
@@ -330,8 +318,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/975f1d31aecfc99a.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "78da94786604367f",
@@ -360,8 +347,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/78da94786604367f.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "007f4709e523e547",
@@ -377,6 +363,8 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
+   "image": "/wire/img/007f4709e523e547.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
    "gate": {
     "ok": true
    },
@@ -388,10 +376,7 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:52:17.717Z"
-   },
-   "image": "/wire/img/007f4709e523e547.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   }
   },
   {
    "id": "89e91ab470a15c9b",
@@ -408,8 +393,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/89e91ab470a15c9b.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "883bbb89286aa168",
@@ -426,8 +410,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/883bbb89286aa168.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "729585c98b10f589",
@@ -444,8 +427,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/729585c98b10f589.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "83202654b132a474",
@@ -462,8 +444,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/83202654b132a474.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "076d1d109ca0954b",
@@ -492,8 +473,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/076d1d109ca0954b.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "9b6793e32a685118",
@@ -522,8 +502,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/9b6793e32a685118.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "e9e36c20a8b4e0b7",
@@ -552,8 +531,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/e9e36c20a8b4e0b7.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "59c8c42eaed8fb64",
@@ -582,8 +560,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/59c8c42eaed8fb64.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "36886edd44de93f7",
@@ -612,8 +589,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/36886edd44de93f7.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "04ff45c4c0940dab",
@@ -629,6 +605,8 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
+   "image": "/wire/img/04ff45c4c0940dab.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
    "gate": {
     "ok": true
    },
@@ -640,10 +618,7 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:00:40.403Z"
-   },
-   "image": "/wire/img/04ff45c4c0940dab.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   }
   },
   {
    "id": "34379e032ba146b9",
@@ -659,6 +634,8 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
+   "image": "/wire/img/34379e032ba146b9.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
    "gate": {
     "ok": true
    },
@@ -670,10 +647,7 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:00:40.403Z"
-   },
-   "image": "/wire/img/34379e032ba146b9.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   }
   },
   {
    "id": "d6d9b7330921579a",
@@ -702,8 +676,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/d6d9b7330921579a.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "f69da34b0b58c0fd",
@@ -729,8 +702,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/f69da34b0b58c0fd.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "5c507c83e448c6d8",
@@ -759,8 +731,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/5c507c83e448c6d8.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "a7b66d2bf0ee7293",
@@ -789,8 +760,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/a7b66d2bf0ee7293.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "311e14991c0e8891",
@@ -816,8 +786,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/311e14991c0e8891.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "474b3fe88613d6ed",
@@ -843,8 +812,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/474b3fe88613d6ed.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "d186b4544b9295cf",
@@ -870,8 +838,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/d186b4544b9295cf.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "c9f5a6d647be4da6",
@@ -896,8 +863,7 @@
    },
    "status": "rejected",
    "image": "/wire/img/c9f5a6d647be4da6.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "c684d0b1dbc9cabf",
@@ -923,8 +889,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/c684d0b1dbc9cabf.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "59f92f300b731e11",
@@ -953,8 +918,7 @@
     "ok": true
    },
    "image": "/wire/img/59f92f300b731e11.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "b58f956c6d49e828",
@@ -983,8 +947,7 @@
     "ok": true
    },
    "image": "/wire/img/b58f956c6d49e828.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "2d9ab9057bd8f206",
@@ -1013,8 +976,7 @@
     "ok": true
    },
    "image": "/wire/img/2d9ab9057bd8f206.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "09f591c24c845478",
@@ -1043,8 +1005,7 @@
     "at": "2026-12-26T05:25:47.435Z"
    },
    "image": "/wire/img/09f591c24c845478.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "49c8baf0839f31d4",
@@ -1070,8 +1031,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/49c8baf0839f31d4.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "ac8eef3bd7c42015",
@@ -1097,8 +1057,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/ac8eef3bd7c42015.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "8b258d3477cf13a3",
@@ -1124,8 +1083,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/8b258d3477cf13a3.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "6cf9097fe5eea0a3",
@@ -1151,8 +1109,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/6cf9097fe5eea0a3.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "dd726fa02e2db375",
@@ -1181,8 +1138,7 @@
     "ok": true
    },
    "image": "/wire/img/dd726fa02e2db375.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "71b66543127cbbe9",
@@ -1208,8 +1164,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/71b66543127cbbe9.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "0b407ee19cf0ace9",
@@ -1235,8 +1190,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/0b407ee19cf0ace9.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "1d99faa244d21aa1",
@@ -1262,8 +1216,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/1d99faa244d21aa1.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "721b4d9289da58d5",
@@ -1289,8 +1242,7 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/721b4d9289da58d5.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "9f7a49bea9599f59",
@@ -1319,8 +1271,7 @@
     "ok": true
    },
    "image": "/wire/img/9f7a49bea9599f59.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "75b88d463785036e",
@@ -1349,8 +1300,7 @@
     "ok": true
    },
    "image": "/wire/img/75b88d463785036e.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "685752596fe423b2",
@@ -1379,8 +1329,7 @@
     "ok": true
    },
    "image": "/wire/img/685752596fe423b2.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "bdb062bb3dbb4637",
@@ -1409,8 +1358,7 @@
     "at": "2026-12-26T03:58:10.073Z"
    },
    "image": "/wire/img/bdb062bb3dbb4637.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "2ecc2e1803ab53e2",
@@ -1439,8 +1387,7 @@
     "at": "2026-12-26T03:58:10.074Z"
    },
    "image": "/wire/img/2ecc2e1803ab53e2.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "71237b594c2a57bc",
@@ -1469,8 +1416,7 @@
     "at": "2026-12-26T03:58:10.074Z"
    },
    "image": "/wire/img/71237b594c2a57bc.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "95eb58d540c53fab",
@@ -1486,6 +1432,8 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
+   "image": "/wire/img/95eb58d540c53fab.jpg",
+   "imageCredit": "صورة: DW عربية",
    "gate": {
     "ok": true
    },
@@ -1497,10 +1445,7 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:00:40.403Z"
-   },
-   "image": "/wire/img/95eb58d540c53fab.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   }
   },
   {
    "id": "9c8c348279c69e0b",
@@ -1529,8 +1474,7 @@
     "at": "2026-12-26T06:07:31.957Z"
    },
    "image": "/wire/img/9c8c348279c69e0b.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "b67eb6d896778c42",
@@ -1559,8 +1503,7 @@
     "at": "2026-12-26T06:07:31.957Z"
    },
    "image": "/wire/img/b67eb6d896778c42.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "cd8121ee1dae6c24",
@@ -1589,8 +1532,7 @@
     "at": "2026-12-26T04:43:38.293Z"
    },
    "image": "/wire/img/cd8121ee1dae6c24.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "f927cd909bcc432c",
@@ -1619,8 +1561,7 @@
     "at": "2026-12-26T04:43:38.293Z"
    },
    "image": "/wire/img/f927cd909bcc432c.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "118fcf4341a64855",
@@ -1649,8 +1590,7 @@
     "at": "2026-12-26T04:43:38.293Z"
    },
    "image": "/wire/img/118fcf4341a64855.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "f6d27734fd1bd092",
@@ -1679,8 +1619,7 @@
     "at": "2026-12-26T04:43:38.293Z"
    },
    "image": "/wire/img/f6d27734fd1bd092.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "1a06245d66d445b1",
@@ -1709,8 +1648,7 @@
     "at": "2026-12-26T06:07:31.957Z"
    },
    "image": "/wire/img/1a06245d66d445b1.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "1b471e446dc44a08",
@@ -1739,8 +1677,7 @@
     "at": "2026-12-26T06:07:31.957Z"
    },
    "image": "/wire/img/1b471e446dc44a08.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "f519ddcfb1568697",
@@ -1769,8 +1706,7 @@
     "at": "2026-12-26T05:25:48.521Z"
    },
    "image": "/wire/img/f519ddcfb1568697.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "95c236b1482bb6b4",
@@ -1799,8 +1735,7 @@
     "at": "2026-12-26T05:25:48.521Z"
    },
    "image": "/wire/img/95c236b1482bb6b4.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "8e2d3f7dee6113dc",
@@ -1829,8 +1764,7 @@
     "at": "2026-12-26T05:25:48.521Z"
    },
    "image": "/wire/img/8e2d3f7dee6113dc.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "ab8978f11e940d4f",
@@ -1859,8 +1793,7 @@
     "at": "2026-12-26T05:25:48.521Z"
    },
    "image": "/wire/img/ab8978f11e940d4f.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "f8d4091cbaf87d7c",
@@ -1889,8 +1822,7 @@
     "at": "2026-12-26T07:07:10.723Z"
    },
    "image": "/wire/img/f8d4091cbaf87d7c.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "fa629963218aa611",
@@ -1919,8 +1851,7 @@
     "at": "2026-12-26T07:07:10.724Z"
    },
    "image": "/wire/img/fa629963218aa611.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "ed3d136f76a21aad",
@@ -1949,8 +1880,7 @@
     "at": "2026-12-26T06:07:33.226Z"
    },
    "image": "/wire/img/ed3d136f76a21aad.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "27335fa982f00da4",
@@ -1979,8 +1909,7 @@
     "at": "2026-12-26T06:07:33.226Z"
    },
    "image": "/wire/img/27335fa982f00da4.jpg",
-   "imageCredit": "صورة: الجزيرة نت",
-   "imageFrom": "الجزيرة نت"
+   "imageCredit": "صورة: الجزيرة نت"
   },
   {
    "id": "571aa6c713db70e0",
@@ -2009,8 +1938,7 @@
     "at": "2026-12-26T06:07:33.226Z"
    },
    "image": "/wire/img/571aa6c713db70e0.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "54dad6bcb38ac58c",
@@ -2039,8 +1967,7 @@
     "at": "2026-12-26T06:07:33.226Z"
    },
    "image": "/wire/img/54dad6bcb38ac58c.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "2072274e387a657c",
@@ -2061,8 +1988,7 @@
     "why": "numbers"
    },
    "image": "/wire/img/2072274e387a657c.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "1215d40d00953439",
@@ -2083,8 +2009,7 @@
     "why": "numbers"
    },
    "image": "/wire/img/1215d40d00953439.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "e4f27feabfd3e607",
@@ -2101,8 +2026,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/e4f27feabfd3e607.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "3ee204fa137b4ed3",
@@ -2119,8 +2043,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/3ee204fa137b4ed3.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "b08ea90ec801feb6",
@@ -2137,8 +2060,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/b08ea90ec801feb6.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "760b654d426c14a6",
@@ -2155,8 +2077,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/760b654d426c14a6.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "81ac4ead4ad945c9",
@@ -2173,8 +2094,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/81ac4ead4ad945c9.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "6ad66e9d9ffea25b",
@@ -2191,8 +2111,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/6ad66e9d9ffea25b.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "4b1c8baf69a0ef2d",
@@ -2209,8 +2128,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/4b1c8baf69a0ef2d.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "7b1628de647ffd82",
@@ -2227,8 +2145,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/7b1628de647ffd82.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "233cb13978f6f267",
@@ -2245,8 +2162,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/233cb13978f6f267.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "26c95753bbbdfea2",
@@ -2263,8 +2179,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/26c95753bbbdfea2.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "ee8757d258238ccb",
@@ -2281,8 +2196,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/ee8757d258238ccb.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "86ba301bfa03862e",
@@ -2299,8 +2213,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/86ba301bfa03862e.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "03a62a03f0317faa",
@@ -2317,8 +2230,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/03a62a03f0317faa.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "928a90b6bd8ff72f",
@@ -2350,8 +2262,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/3b16e5ed5c91c0f6.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "e16a56787ae638d0",
@@ -2368,8 +2279,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/e16a56787ae638d0.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "227215db20cbbe95",
@@ -2386,8 +2296,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/227215db20cbbe95.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "9892244133130cd1",
@@ -2404,8 +2313,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/9892244133130cd1.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "09e841476db022a4",
@@ -2422,8 +2330,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/09e841476db022a4.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "4f49cdc0913dab21",
@@ -2440,8 +2347,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/4f49cdc0913dab21.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "72216381fdf2b518",
@@ -2458,8 +2364,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/72216381fdf2b518.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "55edbef74a1dbf2e",
@@ -2476,8 +2381,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/55edbef74a1dbf2e.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "5dd0ef35671d5b4f",
@@ -2494,8 +2398,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/5dd0ef35671d5b4f.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "22d5029f03d7c37f",
@@ -2512,8 +2415,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/22d5029f03d7c37f.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "09120795d6b1ec17",
@@ -2530,8 +2432,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/09120795d6b1ec17.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "56e6a12997478e25",
@@ -2548,8 +2449,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/56e6a12997478e25.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "163b7605d7857557",
@@ -2566,8 +2466,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/163b7605d7857557.jpg",
-   "imageCredit": "صورة: فرانس ٢٤ عربي",
-   "imageFrom": "فرانس ٢٤ عربي"
+   "imageCredit": "صورة: فرانس ٢٤ عربي"
   },
   {
    "id": "93ff4da34be8f251",
@@ -2584,8 +2483,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/93ff4da34be8f251.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "22a515c68021b52c",
@@ -2602,8 +2500,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/22a515c68021b52c.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "7a441cbc5a6bbf0e",
@@ -2620,8 +2517,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/7a441cbc5a6bbf0e.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "a963e5cd95fe77be",
@@ -2638,8 +2534,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/a963e5cd95fe77be.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "55ac05b07043a2c9",
@@ -2656,8 +2551,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/55ac05b07043a2c9.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "1980897f4635c046",
@@ -2674,8 +2568,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/1980897f4635c046.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "e06fb4c4d0229f85",
@@ -2692,8 +2585,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/e06fb4c4d0229f85.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "12ff1d8fb9dff99b",
@@ -2710,8 +2602,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/12ff1d8fb9dff99b.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "3ac3e8aeef87b9a9",
@@ -2728,8 +2619,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/3ac3e8aeef87b9a9.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "2ae3104119eb08b9",
@@ -2761,8 +2651,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/88ed02672f3860a6.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "c96177feeed4e011",
@@ -2779,8 +2668,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/c96177feeed4e011.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "d61bfb670429c704",
@@ -2797,8 +2685,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/d61bfb670429c704.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "42699f8bff83d7de",
@@ -2815,8 +2702,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/42699f8bff83d7de.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "c282f2dadbf6d567",
@@ -2833,8 +2719,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/c282f2dadbf6d567.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "55a73def4d099241",
@@ -2851,8 +2736,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/55a73def4d099241.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "eccdc4162aaec679",
@@ -2884,8 +2768,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/68f574fb10ffcfc7.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "287cdbf772e7e4f6",
@@ -2902,8 +2785,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/287cdbf772e7e4f6.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "6bb76f8b48f00a45",
@@ -2920,8 +2802,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/6bb76f8b48f00a45.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "5c3be6933d448987",
@@ -2968,8 +2849,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/34660d0ab29755b5.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "575bbeda734e2d59",
@@ -2986,8 +2866,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/575bbeda734e2d59.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "3115105a4847421f",
@@ -3004,8 +2883,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/3115105a4847421f.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "01fe0a166d55227a",
@@ -3037,8 +2915,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/b2f190e2b5d82d3f.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "5c21273eeae791d6",
@@ -3085,8 +2962,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/b444328ab117e30c.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "2ee4a65a2f73c5ae",
@@ -3103,8 +2979,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/2ee4a65a2f73c5ae.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "0a443f16601b005a",
@@ -3121,8 +2996,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/0a443f16601b005a.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "32be6ca50bbd0996",
@@ -3139,8 +3013,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/32be6ca50bbd0996.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "db4d712416077f27",
@@ -3157,8 +3030,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/db4d712416077f27.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "573248d500bf08bc",
@@ -3175,8 +3047,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/573248d500bf08bc.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "261f2b53a183380e",
@@ -3193,8 +3064,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/261f2b53a183380e.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "508adabbe9f36df5",
@@ -3211,8 +3081,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/508adabbe9f36df5.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "8f2dbb9448f1ef43",
@@ -3229,8 +3098,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/8f2dbb9448f1ef43.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "aaba7249c2b0653c",
@@ -3247,8 +3115,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/aaba7249c2b0653c.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "9e67215a7a88193b",
@@ -3265,8 +3132,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/9e67215a7a88193b.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "c70c012cf5c4d66b",
@@ -3283,8 +3149,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/c70c012cf5c4d66b.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "15330f19dcf05ef4",
@@ -3301,8 +3166,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/15330f19dcf05ef4.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "5ff1b4a2adae9c2a",
@@ -3319,8 +3183,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/5ff1b4a2adae9c2a.jpg",
-   "imageCredit": "صورة: DW عربية",
-   "imageFrom": "DW عربية"
+   "imageCredit": "صورة: DW عربية"
   },
   {
    "id": "27cafc67a418e9aa",
@@ -3337,8 +3200,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/27cafc67a418e9aa.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   },
   {
    "id": "55e05b0f1a4d5200",
@@ -3355,8 +3217,7 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/55e05b0f1a4d5200.jpg",
-   "imageCredit": "صورة: بي بي سي عربي",
-   "imageFrom": "بي بي سي عربي"
+   "imageCredit": "صورة: بي بي سي عربي"
   }
  ]
 }
