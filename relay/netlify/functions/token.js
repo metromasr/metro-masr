@@ -11,7 +11,7 @@ export default async (req) => {
   if (req.method !== "POST") return new Response(JSON.stringify({ error: "POST only" }), { status: 405, headers: CORS });
   let deviceCode = "";
   try {
-    deviceCode = (await req.json()).device_code || "";
+    deviceCode = JSON.parse(await req.text()).device_code || "";
   } catch {
     deviceCode = "";
   }

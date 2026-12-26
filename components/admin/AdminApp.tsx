@@ -121,8 +121,37 @@ export default function AdminApp() {
     }
   }
 
+  // Ask GitHub for a code as soon as the page opens, so the button is instant
+  // even on a slow phone connection. Failure here stays silent; the button retries.
+  useEffect(() => {
+    if (readToken()) return;
+    let alive = true;
+    startDevice()
+      .then((d) => {
+        if (!alive) return;
+        setFlow((f) =>
+          f.phase === "idle"
+            ? {
+                phase: "waiting",
+                code: d.user_code,
+                url: d.verification_uri_complete || d.verification_uri,
+                device: d.device_code,
+                interval: (d.interval || 5) * 1000,
+                expires: Date.now() + (d.expires_in || 900) * 1000,
+              }
+            : f
+        );
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   async function beginSignIn() {
     setError("");
+    if (flow.phase === "waiting" && flow.device && flow.expires && Date.now() < flow.expires) return;
     setFlow({ phase: "loading" });
     try {
       const d = await startDevice();
@@ -135,7 +164,7 @@ export default function AdminApp() {
         expires: Date.now() + (d.expires_in || 900) * 1000,
       });
     } catch (err: any) {
-      setError(err.message || "تعذر بدء الدخول");
+      setError(err?.message || "تعذر الاتصال بـ GitHub. جرّب تاني.");
       setFlow({ phase: "idle" });
     }
   }
@@ -351,7 +380,8 @@ export default function AdminApp() {
           <p className="ghstep">٢. لو طلب كود، اكتبه:</p>
           <div className="ghcode" dir="ltr">{flow.code}</div>
           <p className="ghwait">مستنيين الموافقة… الصفحة هتتحدّث لوحدها.</p>
-          <button type="button" onClick={() => setFlow({ phase: "idle" })}>إلغاء</button>
+          {error ? <p className="adminerr">{error}</p> : null}
+          <button type="button" onClick={() => { setFlow({ phase: "idle" }); setError(""); }}>إلغاء</button>
         </div>
       );
     }

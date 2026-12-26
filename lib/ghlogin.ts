@@ -15,20 +15,49 @@ export type DeviceStart = {
   interval: number;
 };
 
+// Every network call is bounded: a phone on a weak network must never leave the
+// button spinning. text/plain keeps the request "simple" so Safari sends no
+// preflight at all.
+async function post(path: string, body: unknown, timeoutMs = 12000): Promise<any> {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(`${RELAY}/.netlify/functions/${path}`, {
+      method: "POST",
+      headers: { "content-type": "text/plain;charset=UTF-8" },
+      body: JSON.stringify(body ?? {}),
+      signal: ctrl.signal,
+      cache: "no-store",
+    });
+    const text = await res.text();
+    try {
+      return { ok: res.ok, status: res.status, data: JSON.parse(text) };
+    } catch {
+      return { ok: false, status: res.status, data: null };
+    }
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 export async function startDevice(): Promise<DeviceStart> {
-  const res = await fetch(`${RELAY}/.netlify/functions/device`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: "{}",
-  });
-  const data = await res.json();
-  if (!res.ok || !data.device_code) {
-    throw new Error(data.error_description || data.error || "تعذر بدء الدخول");
+  let last: any = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      last = await post("device", {});
+      if (last.ok && last.data?.device_code) {
+        const d = last.data as DeviceStart;
+        if (!d.verification_uri_complete) {
+          d.verification_uri_complete = `${d.verification_uri}?user_code=${encodeURIComponent(d.user_code)}`;
+        }
+        return d;
+      }
+    } catch {
+      last = null;
+    }
+    if (attempt === 0) await new Promise((r) => setTimeout(r, 1200));
   }
-  if (!data.verification_uri_complete) {
-    data.verification_uri_complete = `${data.verification_uri}?user_code=${encodeURIComponent(data.user_code)}`;
-  }
-  return data as DeviceStart;
+  throw new Error("تعذر الاتصال بـ GitHub. جرّب تاني.");
 }
 
 export type PollResult =
@@ -39,12 +68,13 @@ export type PollResult =
   | { state: "error"; message: string };
 
 export async function pollDevice(deviceCode: string): Promise<PollResult> {
-  const res = await fetch(`${RELAY}/.netlify/functions/token`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ device_code: deviceCode }),
-  });
-  const data = await res.json().catch(() => ({}));
+  let r: any = null;
+  try {
+    r = await post("token", { device_code: deviceCode }, 10000);
+  } catch {
+    return { state: "pending" }; // a dropped poll is not a failure; try again next tick
+  }
+  const data = r?.data ?? {};
   if (data.access_token) return { state: "token", token: data.access_token };
   switch (data.error) {
     case "authorization_pending":
@@ -55,6 +85,6 @@ export async function pollDevice(deviceCode: string): Promise<PollResult> {
     case "expired_token":
       return { state: "expired" };
     default:
-      return { state: "error", message: data.error_description || data.error || "خطأ غير متوقع" };
+      return { state: "pending" };
   }
 }

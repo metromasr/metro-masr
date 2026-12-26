@@ -22,7 +22,8 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:33:25.442Z"
-   }
+   },
+   "status": "approved"
   },
   {
    "id": "c9f5a6d647be4da6",
@@ -43,7 +44,8 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:33:25.442Z"
-   }
+   },
+   "status": "rejected"
   },
   {
    "id": "c684d0b1dbc9cabf",
@@ -58,12 +60,13 @@
    "trust": 95,
    "licenceStatus": "aggregation-only",
    "ai": {
-    "headline": "حزب الله العراقي يشن هجوماً بطائرات مسيرة على الكويت",
+    "headline": "حزب الله العراقي يشن هجوماً بطائرات مسيرة على الكويت (محرَّر)",
     "summary": "أفاد بي بي سي عربي أن حزب الله العراقي نفذ هجوماً باستخدام طائرات مسيرة استهدفت أهدافاً في الكويت.",
     "section": "world",
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T01:33:25.442Z"
+    "at": "2026-12-26T01:33:25.442Z",
+    "edited": true
    }
   },
   {
