@@ -21,13 +21,6 @@ export const Bolt = ({ size = 14, className }: P) => (
   <svg {...base(size, className)} fill="currentColor" stroke="none"><path d="M13 2 4.5 13.5H11l-1 8.5 9-12h-6.5z" /></svg>
 );
 
-export const Clock = ({ size = 15, className }: P) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" className={className} aria-hidden="true">
-    <circle cx="12" cy="12" r="9" />
-    <path d="M12 7.5v5l3.2 2" />
-  </svg>
-);
-
 export const Chart = ({ size = 15, className }: P) => (
   <svg {...base(size, className)}><path d="M4 20V9" /><path d="M10 20V4" /><path d="M16 20v-7" /><path d="M22 20H2" /></svg>
 );

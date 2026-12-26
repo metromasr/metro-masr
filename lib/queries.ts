@@ -56,16 +56,8 @@ export function featured(limit = 3): Article[] {
   return picks.slice(0, limit).map(toArticle);
 }
 
-/**
- * The urgent column always carries the top few stories: anything the collector
- * filed as breaking first, then the newest of everything else, so the column is
- * never empty while the site has news.
- */
 export function breakingList(limit = 6): Article[] {
-  const all = allStories();
-  const urgent = all.filter((s) => s.section === "breaking");
-  const rest = all.filter((s) => s.section !== "breaking");
-  return [...urgent, ...rest].slice(0, limit).map(toArticle);
+  return allStories().slice(0, limit).map(toArticle);
 }
 
 /** Ordered by recency: the site has no read analytics, so this is the newest list. */

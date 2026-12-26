@@ -17,9 +17,9 @@ export default function LeadStory({ slides }: { slides: Article[] }) {
     <section className="lead" aria-label="الخبر الرئيسي">
       <div className="leadtxt">
         <div className="kick">{sectionLabel(s.section)}</div>
-        <h1>
+        <h2>
           {s.title} <span className="red">{s.titleRed}</span>
-        </h1>
+        </h2>
         <p className="dek">{s.dek}</p>
         <Link href={`/news/${s.slug}/`} className="cta">
           اقرأ التفاصيل <ArrowLeft size={12} />

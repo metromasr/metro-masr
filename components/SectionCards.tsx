@@ -13,7 +13,6 @@ const TRIPLE = [
 export default function SectionCards() {
   const cards = TRIPLE.map((t) => ({ ...t, article: bySection(t.slug)[0] })).filter((c) => c.article);
 
-  if (!cards.length) return null;
   return (
     <div className="cards">
       {cards.map(({ slug, Icon, article }) => (

@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       title: a.title,
       description,
-      images: [{ url: absolute(a.image ?? "/og.jpg") }],
+      images: [{ url: absolute(a.standIn) }],
       publishedTime: a.publishedAt,
       section: sectionLabel(a.section),
     },
@@ -50,18 +50,13 @@ export default async function ArticlePage({ params }: Props) {
 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
-    headline: article.title,
-    description: article.dek || article.title,
+    "@type": "WebPage",
+    name: article.title,
     url,
-    mainEntityOfPage: { "@type": "WebPage", "@id": url },
     inLanguage: "ar",
     datePublished: article.publishedAt,
-    dateModified: article.publishedAt,
     isBasedOn: article.url,
-    articleSection: sectionLabel(article.section),
-    ...(article.image ? { image: [absolute(article.image)] } : {}),
-    publisher: { "@type": "Organization", name: "مترو مصر", url: "https://metromasr.github.io/metro-masr/preview" },
+    publisher: { "@type": "Organization", name: "مترو مصر" },
   };
 
   return (
