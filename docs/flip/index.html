@@ -18,12 +18,11 @@
 
   :root {
     --paper: #efe6d3;
-    --paper-hi: #f9f2e3;
     --ink: #14110e;
     --ox: #a01a1a;
     --soft: #4a433a;
     --faint: #857b6c;
-    --line: #d2c3a6;
+    --line: #cdbd9e;
     --display: "Amiri", "Times New Roman", serif;
     --head: "Almarai", "Segoe UI", sans-serif;
     --body: "Plex", "Segoe UI", system-ui, sans-serif;
@@ -44,236 +43,166 @@
     inset: 0;
     display: grid;
     grid-template-rows: 1fr auto;
-    gap: 0;
     padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
   }
 
   .stage {
     position: relative;
     margin: 8px;
-    perspective: 1800px;
-    perspective-origin: 80% 50%;
-    border-radius: 3px;
+    perspective: 1600px;
+    perspective-origin: 88% 50%;
+    touch-action: none;
+    contain: layout paint;
   }
 
-  /* the paper stack behind the turning leaf */
-  .stack {
-    position: absolute;
-    inset: 0;
-    background: var(--paper);
-    box-shadow: 0 18px 40px rgba(0, 0, 0, .55);
-    overflow: hidden;
+  .stack { position: absolute; inset: 0; background: var(--paper); box-shadow: 0 18px 40px rgba(0,0,0,.55); overflow: hidden; }
+  .stack .sheet { position: absolute; inset: 0; }
+
+  /* dimming of the page revealed underneath, composited on its own layer */
+  .shade {
+    position: absolute; inset: 0; pointer-events: none;
+    background: #0b0908;
+    opacity: 0;
+    will-change: opacity;
   }
 
   .leaf {
-    position: absolute;
-    inset: 0;
+    position: absolute; inset: 0;
     transform-origin: right center;
     transform-style: preserve-3d;
     will-change: transform;
   }
   .face {
-    position: absolute;
-    inset: 0;
+    position: absolute; inset: 0;
     overflow: hidden;
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
     background: radial-gradient(120% 60% at 50% 0%, #f8f0e0 0%, #efe5d1 55%, #e6d9c0 100%);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
   }
-  /* the plain paper back of the sheet you are pulling over */
   .face.back {
     transform: rotateY(180deg);
-    background: linear-gradient(to left, #e9dcc2, #f2e8d5 55%, #e4d6bb);
+    background: linear-gradient(to left, #e6d8bd, #f1e7d4 50%, #e2d3b6);
   }
-  .face.front::after {
-    /* the shading that makes the turn read as paper */
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background: linear-gradient(to left, rgba(0, 0, 0, .34), rgba(0, 0, 0, .06) 38%, rgba(255, 255, 255, .18) 62%, rgba(0, 0, 0, 0) 100%);
-    opacity: var(--shade, 0);
-    transition: opacity .06s linear;
-  }
-  .leaf .grain {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    opacity: .12;
-    mix-blend-mode: multiply;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* shading painted onto the turning sheet */
+  .edge {
+    position: absolute; inset: 0; pointer-events: none; z-index: 3;
+    background: linear-gradient(to left, rgba(0,0,0,.42), rgba(0,0,0,.10) 30%, rgba(255,255,255,.22) 58%, rgba(0,0,0,0) 100%);
+    opacity: 0;
+    will-change: opacity;
   }
 
   .page {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    padding: 14px 16px 12px;
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    padding: 12px 14px 10px;
   }
 
-  /* masthead strip */
-  .ph {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 8px;
-    border-bottom: 2px solid var(--ink);
-    padding-bottom: 6px;
+  /* ---- page header ---- */
+  .mast {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 8px; padding-bottom: 5px; border-bottom: 3px solid var(--ink);
   }
-  .ph b {
-    font-family: var(--display);
-    font-size: 21px;
-    font-weight: 700;
-    letter-spacing: 0;
-  }
-  .ph b span { color: var(--ox); }
-  .ph i {
-    font-style: normal;
-    font-size: 10px;
-    color: var(--faint);
-    letter-spacing: .04em;
-  }
+  .mast b { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1; }
+  .mast b span { color: var(--ox); }
+  .mast .d { font-size: 9.5px; color: var(--faint); letter-spacing: .02em; text-align: left; line-height: 1.5; }
+  .mast .d b { display: block; font-family: var(--body); font-size: 9.5px; color: var(--soft); font-weight: 700; }
 
-  .stories { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 0; }
-
-  .lead {
-    padding: 12px 0 10px;
+  .strip {
+    display: flex; align-items: center; gap: 7px;
+    padding: 4px 0 5px;
     border-bottom: 1px solid var(--line);
+    font-size: 9.5px; color: var(--faint);
+    white-space: nowrap; overflow: hidden;
   }
-  .kick {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 10px;
-    font-weight: 800;
-    color: var(--ox);
-  }
-  .kick::after { content: ""; width: 20px; height: 1px; background: var(--ox); opacity: .5; }
-  .lead h2 {
-    margin: 7px 0 0;
+  .strip .tag { color: var(--ox); font-weight: 800; }
+  .strip .sep { color: var(--line); }
+
+  /* ---- lead ---- */
+  .lead { padding: 10px 0 9px; border-bottom: 1px solid var(--ink); }
+  .lead .k { display: inline-flex; align-items: center; gap: 6px; font-size: 9.5px; font-weight: 800; color: var(--ox); }
+  .lead .k::after { content: ""; width: 18px; height: 1px; background: var(--ox); opacity: .5; }
+  .lead h1 {
+    margin: 6px 0 0;
     font-family: var(--display);
-    font-size: 26px;
-    line-height: 1.3;
-    font-weight: 700;
+    font-size: 27px; line-height: 1.26; font-weight: 700;
   }
-  .lead p {
-    margin: 8px 0 0;
-    font-size: 12.5px;
-    line-height: 1.75;
-    color: var(--soft);
-  }
+  .lead .fig { margin: 9px 0 0; border: 1px solid var(--ink); overflow: hidden; background: #ddd0b6; }
+  .lead .fig img { display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover; filter: grayscale(.35) sepia(.18) contrast(1.02); }
+  .lead .fig figcaption { font-size: 8.5px; color: var(--faint); padding: 3px 6px; border-top: 1px solid var(--line); background: rgba(255,255,255,.35); }
+  .lead .dek { margin: 8px 0 0; font-size: 12px; line-height: 1.7; color: var(--soft); }
 
-  .rest { display: flex; flex-direction: column; }
-  .s {
-    padding: 10px 0;
-    border-bottom: 1px solid var(--line);
-  }
-  .s:last-child { border-bottom: 0; }
-  .s h3 {
-    margin: 5px 0 0;
-    font-family: var(--head);
-    font-size: 15px;
-    line-height: 1.55;
-    font-weight: 700;
-  }
+  /* ---- second story ---- */
+  .second { padding: 9px 0 8px; border-bottom: 1px solid var(--line); }
+  .second h2 { margin: 5px 0 0; font-family: var(--head); font-size: 16px; line-height: 1.5; font-weight: 800; }
+  .second p { margin: 5px 0 0; font-size: 11.5px; line-height: 1.65; color: var(--soft); }
 
-  .src {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    margin-top: 6px;
-    font-size: 10.5px;
-    color: var(--faint);
-  }
+  /* ---- two briefs, two columns ---- */
+  .briefs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--line); }
+  .brief { padding: 8px 0 8px 9px; }
+  .brief + .brief { padding: 8px 9px 8px 0; border-inline-start: 1px solid var(--line); }
+  .brief h3 { margin: 4px 0 0; font-family: var(--head); font-size: 12.5px; line-height: 1.5; font-weight: 700; }
+
+  .k2 { font-size: 9px; font-weight: 800; color: var(--ox); }
+
+  .src { display: flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 9.5px; color: var(--faint); }
   .src a { color: var(--ox); font-weight: 700; text-decoration: none; }
   .src a:hover { text-decoration: underline; }
 
-  .pf {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    border-top: 2px solid var(--ink);
-    padding-top: 7px;
-    font-size: 10.5px;
-    color: var(--faint);
-  }
-  .pf b { font-family: var(--display); font-size: 13px; color: var(--ink); }
-  .pf .n { font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; }
+  .spacer { flex: 1; }
 
-  /* counter + hint below the book */
+  .pf {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    border-top: 3px solid var(--ink); padding-top: 5px;
+    font-size: 9.5px; color: var(--faint);
+  }
+  .pf b { font-family: var(--display); font-size: 12px; color: var(--ink); font-weight: 700; }
+  .pf .n { font-weight: 700; color: var(--soft); }
+
+  /* ---- controls ---- */
   .bar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 2px 0 10px;
-    color: #cfc4b2;
-    font-size: 11.5px;
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    padding: 4px 0 10px; color: #cfc4b2; font-size: 11px;
   }
-  .bar .dots { display: flex; gap: 4px; }
-  .bar .dots i {
-    width: 5px; height: 5px; border-radius: 50%;
-    background: rgba(255, 255, 255, .28);
-  }
-  .bar .dots i.on { background: var(--ox); }
-  #counter { direction: ltr; unicode-bidi: isolate; font-variant-numeric: tabular-nums; }
   .bar button {
-    background: none;
-    border: 1px solid rgba(255, 255, 255, .22);
-    color: #e9e0d1;
-    font: inherit;
-    font-size: 11px;
-    padding: 6px 10px;
-    cursor: pointer;
+    background: none; border: 1px solid rgba(255,255,255,.2); color: #e9e0d1;
+    font: inherit; font-size: 11px; padding: 7px 12px; cursor: pointer;
   }
-  .bar button:disabled { opacity: .35; }
+  .bar button:disabled { opacity: .3; }
+  #counter { font-variant-numeric: tabular-nums; }
 
   .hint {
-    position: absolute;
-    inset-inline-start: 50%;
-    bottom: 58px;
+    position: absolute; inset-inline-start: 50%; bottom: 14px;
     transform: translateX(50%);
-    background: rgba(20, 17, 14, .82);
-    color: #f3ead9;
-    font-size: 11.5px;
-    padding: 7px 12px;
-    border-radius: 20px;
-    pointer-events: none;
-    transition: opacity .4s ease;
+    background: rgba(20,17,14,.85); color: #f3ead9;
+    font-size: 11px; padding: 7px 13px; border-radius: 20px;
+    pointer-events: none; transition: opacity .45s ease;
   }
   .hint.gone { opacity: 0; }
 
-  .loading {
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    color: var(--soft);
-    font-size: 13px;
-  }
+  .loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--soft); font-size: 13px; }
 
-  @media (prefers-reduced-motion: reduce) {
-    .leaf { transition: none !important; }
-  }
+  @media (prefers-reduced-motion: reduce) { .leaf { transition: none !important; } }
 </style>
 </head>
 <body>
 <div class="app">
   <div class="stage" id="stage">
     <div class="stack" id="stack"></div>
-    <div class="leaf" id="leaf" style="--shade:0">
-      <div class="grain"></div>
-      <div class="loading" id="loading">جارٍ تحميل الصفحات…</div>
+    <div class="shade" id="shade"></div>
+    <div class="leaf" id="leaf">
+      <div class="face front">
+        <div class="page"><div class="loading" id="loading">جارٍ تحميل الصفحات…</div></div>
+      </div>
+      <div class="face back"></div>
+      <div class="edge" id="edge"></div>
     </div>
-    <div class="hint" id="hint">اسحب الصفحة يمين أو شمال</div>
+    <div class="hint" id="hint">اسحب الصفحة لتقلبها</div>
   </div>
 
   <div class="bar">
     <button id="prev" type="button" aria-label="الصفحة السابقة">‹ السابق</button>
-    <span id="counter">١ / ١</span>
+    <span id="counter">صفحة ١ من ١</span>
     <button id="next" type="button" aria-label="الصفحة التالية">التالي ›</button>
   </div>
 </div>
@@ -282,7 +211,10 @@
 (() => {
   const stage = document.getElementById("stage");
   const leaf = document.getElementById("leaf");
+  const front = leaf.querySelector(".face.front");
   const stack = document.getElementById("stack");
+  const shade = document.getElementById("shade");
+  const edge = document.getElementById("edge");
   const counter = document.getElementById("counter");
   const hint = document.getElementById("hint");
   const loading = document.getElementById("loading");
@@ -298,101 +230,156 @@
     sports: "رياضة", tech: "تكنولوجيا", governorates: "محافظات", world: "عالم",
     culture: "ثقافة وفن", misc: "منوعات", transport: "النقل والمواصلات", metro: "مترو الأنفاق",
   };
+  const IMAGE = {
+    masr: "cairo", breaking: "newcapital", politics: "tahrir", economy: "canal",
+    sports: "stadium", tech: "serverroom", governorates: "nile", world: "pyramids",
+    culture: "opera", misc: "bookfair", transport: "metro3", metro: "train-detail",
+  };
+  const DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+  const MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
 
   const PER_PAGE = 5;
   let pages = [];
   let index = 0;
   let turning = false;
+  let stageW = 320;
 
-  function storyHTML(story, isLead) {
-    const kick = `<span class="kick">${esc(SECTION[story.section] || "أخبار")}</span>`;
-    const src = `<div class="src"><span>${esc(story.source)}</span><span>·</span><a href="${esc(story.url)}" target="_blank" rel="noopener noreferrer nofollow">اقرأ في المصدر ↗</a></div>`;
-    if (isLead) {
-      return `<article class="lead">${kick}<h2>${esc(story.headline)}</h2>${story.summary ? `<p>${esc(story.summary)}</p>` : ""}${src}</article>`;
-    }
-    return `<article class="s">${kick}<h3>${esc(story.headline)}</h3>${src}</article>`;
+  function sourceLine(story) {
+    return `<div class="src"><span>${esc(story.source)}</span><span>·</span><a href="${esc(story.url)}" target="_blank" rel="noopener noreferrer nofollow">اقرأ في المصدر ↗</a></div>`;
+  }
+
+  function leadBlock(story) {
+    const img = IMAGE[story.section] || "cairo";
+    const fig = story.image
+      ? `<figure class="fig"><img src="../img/${img}.jpg" alt="" loading="lazy" /><figcaption>صورة توضيحية — ${esc(SECTION[story.section] || "أخبار")}</figcaption></figure>`
+      : "";
+    return `<section class="lead">
+      <span class="k">${esc(SECTION[story.section] || "أخبار")}</span>
+      <h1>${esc(story.headline)}</h1>
+      ${fig}
+      ${story.summary ? `<p class="dek">${esc(story.summary)}</p>` : ""}
+      ${sourceLine(story)}
+    </section>`;
+  }
+
+  function secondBlock(story) {
+    return `<section class="second">
+      <span class="k2">${esc(SECTION[story.section] || "أخبار")}</span>
+      <h2>${esc(story.headline)}</h2>
+      ${story.summary ? `<p>${esc(story.summary)}</p>` : ""}
+      ${sourceLine(story)}
+    </section>`;
+  }
+
+  function briefBlock(story) {
+    return `<article class="brief">
+      <span class="k2">${esc(SECTION[story.section] || "أخبار")}</span>
+      <h3>${esc(story.headline)}</h3>
+      ${sourceLine(story)}
+    </article>`;
   }
 
   function pageHTML(page, pageIndex, total) {
-    const [lead, ...rest] = page;
+    const [lead, second, ...briefs] = page;
+    const d = new Date();
+    const dateLine = `${DAYS[d.getDay()]} ${ar(d.getDate())} ${MONTHS[d.getMonth()]} ${ar(d.getFullYear())}`;
     return `<div class="page">
-      <div class="ph"><b>مترو <span>مصر</span></b><i>الجرنال</i></div>
-      <div class="stories">
-        ${lead ? storyHTML(lead, true) : ""}
-        <div class="rest">${rest.map((s) => storyHTML(s, false)).join("")}</div>
+      <header class="mast">
+        <b>مترو <span>مصر</span></b>
+        <span class="d"><b>${dateLine}</b>العدد الأول</span>
+      </header>
+      <div class="strip">
+        <span class="tag">الجرنال</span><span class="sep">|</span>
+        <span>أخبار من المصادر</span><span class="sep">|</span>
+        <span>صفحة ${ar(pageIndex + 1)}</span>
       </div>
-      <div class="pf"><b>مترو مصر .. دائمًا معك</b><span class="n">صفحة ${ar(pageIndex + 1)} من ${ar(total)}</span></div>
+      ${lead ? leadBlock(lead) : ""}
+      ${second ? secondBlock(second) : ""}
+      ${briefs.length ? `<div class="briefs">${briefs.slice(0, 2).map(briefBlock).join("")}</div>` : ""}
+      <div class="spacer"></div>
+      <footer class="pf">
+        <b>مترو مصر .. دائمًا معك</b>
+        <span class="n">صفحة ${ar(pageIndex + 1)} من ${ar(total)}</span>
+      </footer>
     </div>`;
   }
 
-  const leafHTML = (page, i, total) =>
-    `<div class="face front"><div class="grain"></div>${pageHTML(page, i, total)}</div>` +
-    `<div class="face back"><div class="grain"></div></div>`;
-
+  // ---- rendering -------------------------------------------------------
   function paint() {
     const total = pages.length;
-    leaf.innerHTML = leafHTML(pages[index], index, total);
-    stack.innerHTML = index + 1 < total ? pageHTML(pages[index + 1], index + 1, total) : "";
+    front.innerHTML = pageHTML(pages[index], index, total);
+    stack.innerHTML = index + 1 < total
+      ? `<div class="sheet">${pageHTML(pages[index + 1], index + 1, total)}</div>`
+      : "";
     counter.textContent = `صفحة ${ar(index + 1)} من ${ar(total)}`;
     btnPrev.disabled = index === 0;
     btnNext.disabled = index >= total - 1;
+    leaf.style.transform = "rotateY(0deg)";
+    edge.style.opacity = "0";
+    shade.style.opacity = "0";
   }
 
-  // ---- the turn -------------------------------------------------------
-  const W = () => stage.clientWidth || 1;
-  let drag = null; // { startX, dir, p }
-
-  function setProgress(p, dir) {
-    // p: 0..1 how far the leaf has been pulled over.
-    const angle = dir === "forward" ? -180 * p : -180 * (1 - p);
-    leaf.style.transform = `rotateY(${angle}deg) translateZ(${p * 2}px)`;
-    leaf.style.setProperty("--shade", String(dir === "forward" ? p : 1 - p));
-    stack.style.filter = `brightness(${0.92 + 0.08 * (dir === "forward" ? p : 1 - p)})`;
+  // ---- the turn --------------------------------------------------------
+  function setProgress(p) {
+    leaf.style.transform = `rotateY(${-180 * p}deg)`;
+    edge.style.opacity = String(Math.min(1, p * 1.15));
+    shade.style.opacity = String(p * 0.42);
   }
 
-  function settle(target, dir, after) {
+  /**
+   * Land the sheet. A sheet that has started moving always finishes:
+   * forward turns to -180 (next page), backward turns to 0 (previous page).
+   */
+  function completeTurn(direction) {
+    if (turning) return;
     turning = true;
-    leaf.style.transition = "transform .42s cubic-bezier(.22,.68,.16,1)";
-    setProgress(target, dir);
+    const forward = direction === "forward";
+    // commit the current angle first, so the browser has a value to animate from
+    void leaf.offsetWidth;
+    leaf.style.transition = "transform .5s cubic-bezier(.3,.72,.2,1)";
+    edge.style.transition = "opacity .5s linear";
+    shade.style.transition = "opacity .5s linear";
+
+    requestAnimationFrame(() => {
+      leaf.style.transform = `rotateY(${forward ? -180 : 0}deg)`;
+      edge.style.opacity = forward ? "1" : "0";
+      shade.style.opacity = forward ? "0.42" : "0";
+    });
+
     const done = () => {
       leaf.style.transition = "";
+      edge.style.transition = "";
+      shade.style.transition = "";
       turning = false;
-      if (after) after();
+      if (forward) index = Math.min(index + 1, pages.length - 1);
+      else index = Math.max(0, index - 1);
+      paint();
     };
     leaf.addEventListener("transitionend", done, { once: true });
-    setTimeout(done, 480);
+    setTimeout(() => { if (turning) done(); }, 560);
   }
 
-  function forward(from) {
-    if (index >= pages.length - 1 || turning) return;
-    if (from === "tap") {
-      setProgress(0, "forward");
-      settle(1, "forward", () => { index += 1; paint(); setProgress(0, "forward"); });
-    } else {
-      settle(1, "forward", () => { index += 1; paint(); setProgress(0, "forward"); });
-    }
+  /** Lift the previous page back into place, then land it. */
+  function startBackward() {
+    if (turning || index <= 0) return false;
+    front.innerHTML = pageHTML(pages[index - 1], index - 1, pages.length);
+    leaf.style.transition = "";
+    edge.style.transition = "";
+    shade.style.transition = "";
+    leaf.style.transform = "rotateY(-180deg)";
+    edge.style.opacity = "1";
+    shade.style.opacity = "0.42";
+    return true;
   }
 
-  function back(from) {
-    if (index <= 0 || turning) return;
-    if (from === "tap") {
-      leaf.innerHTML = leafHTML(pages[index - 1], index - 1, pages.length);
-      setProgress(0, "backward");
-      settle(1, "backward", () => { index -= 1; paint(); setProgress(0, "forward"); });
-    } else {
-      index -= 1;
-      leaf.innerHTML = leafHTML(pages[index], index, pages.length);
-      setProgress(0, "backward");
-      settle(1, "backward", () => { paint(); setProgress(0, "forward"); });
-    }
-  }
+  // ---- input -----------------------------------------------------------
+  let drag = null;
+  let frame = 0;
 
   function onDown(event) {
     if (turning || pages.length < 2) return;
     const point = event.touches ? event.touches[0] : event;
-    const dir = (event.type === "pointerdown" ? event.pointerType === "mouse" : true) ? null : null;
-    drag = { x: point.clientX, dir: null, p: 0, y: point.clientY };
-    leaf.style.transition = "";
+    drag = { x: point.clientX, y: point.clientY, started: false, dir: null };
     hint.classList.add("gone");
   }
 
@@ -401,66 +388,87 @@
     const point = event.touches ? event.touches[0] : event;
     const dx = point.clientX - drag.x;
     const dy = point.clientY - drag.y;
-    if (!drag.dir) {
-      if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
-      if (Math.abs(dy) > Math.abs(dx)) { drag = null; return; } // vertical: let the page be
-      drag.dir = dx < 0 ? "forward" : "backward";
-      if (drag.dir === "forward" && index >= pages.length - 1) { drag = null; return; }
-      if (drag.dir === "backward") {
-        if (index <= 0) { drag = null; return; }
-        leaf.innerHTML = leafHTML(pages[index - 1], index - 1, pages.length);
-        setProgress(0, "backward");
+
+    if (!drag.started) {
+      if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+      if (Math.abs(dy) > Math.abs(dx)) { drag = null; return; }
+      drag.started = true;
+      if (dx < 0) {
+        if (index >= pages.length - 1) { drag = null; return; }
+        drag.dir = "forward";
+        leaf.style.transition = "";
+        edge.style.transition = "";
+        shade.style.transition = "";
+      } else {
+        if (!startBackward()) { drag = null; return; }
+        drag.dir = "backward";
       }
     }
     if (event.cancelable) event.preventDefault();
-    const p = Math.min(1, Math.abs(dx) / (W() * 0.86));
-    drag.p = p;
-    drag.lastX = point.clientX;
-    setProgress(p, drag.dir);
+
+    const travel = stageW * 0.8;
+    if (drag.dir === "forward") {
+      const p = Math.max(0, Math.min(1, -dx / travel));
+      if (!frame) frame = requestAnimationFrame(() => { frame = 0; setProgress(p); });
+    } else {
+      const q = Math.max(0, Math.min(1, dx / travel));
+      leaf.style.transform = `rotateY(${-180 + 180 * q}deg)`;
+      edge.style.opacity = String(1 - q);
+      shade.style.opacity = String(0.42 * (1 - q));
+    }
   }
 
   function onUp() {
     if (!drag) return;
-    const { dir, p } = drag;
-    const velocity = p;
+    const dir = drag.dir;
     drag = null;
     if (!dir) return;
-    const enough = p > 0.42 || velocity > 0.6;
-    if (dir === "forward") {
-      if (enough) settle(1, "forward", () => { index += 1; paint(); setProgress(0, "forward"); });
-      else settle(0, "forward", () => setProgress(0, "forward"));
-    } else {
-      if (enough) settle(1, "backward", () => { paint(); setProgress(0, "forward"); });
-      else { settle(0, "backward", () => { paint(); setProgress(0, "forward"); }); }
-    }
+    completeTurn(dir);
   }
 
-  stage.addEventListener("pointerdown", (e) => { stage.setPointerCapture?.(e.pointerId); onDown(e); });
+  stage.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse") {
+      try { stage.setPointerCapture(event.pointerId); } catch {}
+    }
+    onDown(event);
+  });
   stage.addEventListener("pointermove", onMove, { passive: false });
   stage.addEventListener("pointerup", onUp);
   stage.addEventListener("pointercancel", onUp);
 
-  btnNext.addEventListener("click", () => forward("tap"));
-  btnPrev.addEventListener("click", () => back("tap"));
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") forward("tap");
-    if (event.key === "ArrowRight") back("tap");
+  btnNext.addEventListener("click", () => {
+    if (turning || index >= pages.length - 1) return;
+    setProgress(0);
+    completeTurn("forward");
   });
-
-  // A small hook so a screenshot run can hold the turn at any point.
-  window.__flip = (p, dir = "forward") => {
-    leaf.style.transition = "";
-    if (dir === "backward") {
-      if (index > 0) leaf.innerHTML = leafHTML(pages[index - 1], index - 1, pages.length);
+  btnPrev.addEventListener("click", () => {
+    if (turning || index <= 0) return;
+    if (startBackward()) completeTurn("backward");
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") {
+      if (!turning && index < pages.length - 1) { setProgress(0); completeTurn("forward"); }
     }
-    setProgress(p, dir);
-  };
-  window.__state = () => ({ index, total: pages.length });
+    if (event.key === "ArrowRight") {
+      if (!turning && index > 0 && startBackward()) completeTurn("backward");
+    }
+  });
+  addEventListener("resize", () => { stageW = stage.clientWidth || 320; });
+  stageW = stage.clientWidth || 320;
 
-  // ---- data -----------------------------------------------------------
+  // hooks for the screenshot run
+  window.__flip = (p) => { leaf.style.transition = ""; setProgress(p); };
+  window.__flipBack = (q) => {
+    if (!startBackward()) return;
+    leaf.style.transition = "";
+    leaf.style.transform = `rotateY(${-180 + 180 * q}deg)`;
+    edge.style.opacity = String(1 - q);
+    shade.style.opacity = String(0.42 * (1 - q));
+  };
+  window.__state = () => ({ index, total: pages.length, turning });
+
+  // ---- data ------------------------------------------------------------
   const SOURCES = [
-    // always-current copy from the repository, then the built copy next door
     "https://raw.githubusercontent.com/metromasr/metro-masr/main/public/wire/items.json",
     "../wire/items.json",
   ];
@@ -486,6 +494,7 @@
         url: i.url,
         source: i.sourceName || "مصدر",
         section: i.section || "world",
+        image: true,
       }));
       for (let i = 0; i < stories.length; i += PER_PAGE) pages.push(stories.slice(i, i + PER_PAGE));
       if (!pages.length) { loading.textContent = "لا توجد أخبار الآن."; return; }
