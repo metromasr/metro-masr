@@ -1,8 +1,68 @@
 {
-  "generatedAt": "2026-12-26T13:55:52.124Z",
+  "generatedAt": "2026-12-26T14:37:00.659Z",
   "policy": "headlines-only: title, source, link, date. No article text is stored.",
-  "count": 252,
+  "count": 266,
   "items": [
+    {
+      "id": "bb67cf5dbb00f6d7",
+      "title": "بنغلادش: احتمال عودة الشيخة حسينة يثير التوتر وعائلات الضحايا تطالب بالعدالة",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D8%B4-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%88%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9",
+      "sourceId": "france24ar",
+      "sourceName": "فرانس ٢٤ عربي",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T14:32:35.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 92,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
+      "id": "8f34d6ac4d43f315",
+      "title": "احتجاجات في إسرائيل وسط انتشار أمني واسع",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%B3%D8%B7-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A-%D9%88%D8%A7%D8%B3%D8%B9",
+      "sourceId": "france24ar",
+      "sourceName": "فرانس ٢٤ عربي",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T14:03:00.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 92,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
+      "id": "878d4c883a67d758",
+      "title": "إسرائيل: نتانياهو يدعو إلى احتجاجات جديدة السبت ضد آيزنكوت بعد أسبوع من مظاهرات عنيفة",
+      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D8%B6%D8%AF-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D9%85%D9%86-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9",
+      "sourceId": "france24ar",
+      "sourceName": "فرانس ٢٤ عربي",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T14:01:45.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 92,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
+      "id": "c2822b9a05c7c0b9",
+      "title": "لبنان: مناصرو حزب الله يقطعون الطرق المؤدية إلى مطار بيروت",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+      "sourceId": "france24ar",
+      "sourceName": "فرانس ٢٤ عربي",
+      "section": "politics",
+      "language": "ar",
+      "publishedAt": "2026-12-26T13:56:30.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 92,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
     {
       "id": "ab654003dcfaa124",
       "title": "سفينة حربية أمريكية قبالة سواحل كوبا تثير مخاوف من ضربة وشيكة",
@@ -36,6 +96,21 @@
         "ويتصاعد التوتر منذ أشهر بعد أن منعت واشنطن وصول إمدادات الوقود ⁠إلى كوبا، مما أدى إلى تفاقم الأزمة الاقتصادية وتدمير قطاع السياحة في الجزيرة. وألمحت إدارة الرئيس دونالد ترامب مرارا إلى احتمال شن غزو ، لكنها لم تقدم أي خطة علنية لحكم كوبا في حال نجاح ذلك. وتعهدت هافانا بمقاومة أي محاولة لقلب نظامها الاشتراكي."
       ],
       "bodyFrom": "DW عربية"
+    },
+    {
+      "id": "662df9cf2ebea72b",
+      "title": "الزيدي: علم العراق رمزنا الوحيد في الشوارع",
+      "url": "https://www.dw.com/ar/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B1%D9%85%D8%B2%D9%86%D8%A7-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B1%D8%B9/a-80297880?maca=ara-rss-ar-all-1125-rdf",
+      "sourceId": "dwarabic",
+      "sourceName": "DW عربية",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T12:38:00.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 94,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
     },
     {
       "id": "3befb4fb0165187d",
@@ -604,6 +679,66 @@
       }
     },
     {
+      "id": "47f31d9c6c43488f",
+      "title": "سوريا.. الاحتلال ينصب حاجزا في ريف القنيطرة ويتوغل في درعا",
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%8a%d9%86%d8%b5%d8%a8-%d8%ad%d8%a7%d8%ac%d8%b2%d8%a7-%d9%81%d9%8a-%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d9%82%d9%86%d9%8a%d8%b7%d8%b1%d8%a9?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T11:22:39.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
+      "id": "4b981598e44962a2",
+      "title": "الهيئة الوطنية للمفقودين بسوريا تنتشل رفاتا من مقبرة جماعية في حلب",
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d9%81%d9%82%d9%88%d8%af%d9%8a%d9%86-%d8%aa%d9%86%d8%aa%d8%b4%d9%84?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T11:22:17.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
+      "id": "56ceec0ae70782a9",
+      "title": "وحيدا بين أحبائك.. لماذا تضاعف الأعياد شعورنا بالوحدة؟",
+      "url": "https://www.aljazeera.net/lifestyle/2026/12/26/%d9%88%d8%ad%d9%8a%d8%af%d8%a7-%d8%a8%d9%8a%d9%86-%d8%a3%d8%ad%d8%a8%d8%a7%d8%a6%d9%83-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b6%d8%a7%d8%b9%d9%81-%d8%a7%d9%84%d8%a3%d8%b9%d9%8a%d8%a7%d8%af?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T11:21:25.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
+      "id": "3a5180cdd115f28d",
+      "title": "غيّبتهم سجون الأسد.. نادية علوان تحوّل مأساة عائلتها إلى رسالة للبحث",
+      "url": "https://www.aljazeera.net/misc/2026/12/26/%d8%ba%d9%8a%d8%a8%d8%aa-%d8%b3%d8%ac%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%b3%d8%af-15-%d9%81%d8%b1%d8%af%d8%a7-%d9%85%d9%86-%d8%b9%d8%a7%d8%a6%d9%84%d8%aa%d9%87%d8%a7?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T11:18:41.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
       "id": "a2c705aee02c4da7",
       "title": "بيرو: البحث عن عشرات المفقودين بعد انهيار أرضي في سان غابان",
       "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A8%D9%8A%D8%B1%D9%88-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A3%D8%B1%D8%B6%D9%8A-%D9%81%D9%8A-%D8%B3%D8%A7%D9%86-%D8%BA%D8%A7%D8%A8%D8%A7%D9%86",
@@ -634,6 +769,36 @@
         "model": "openai/gpt-oss-120b",
         "at": "2026-12-26T13:21:01.487Z"
       }
+    },
+    {
+      "id": "4e8b5e58110b485f",
+      "title": "\"الدحيح\".. كيف تسبب الخوف من ستالين في وفاته وحيدا داخل غرفته؟",
+      "url": "https://www.aljazeera.net/video/aldahih/2026/12/26/%d8%a7%d9%84%d8%af%d8%ad%d9%8a%d8%ad-%d9%83%d9%8a%d9%81-%d8%aa%d8%b3%d8%a8%d8%a8-%d8%a7%d9%84%d8%ae%d9%88%d9%81-%d9%85%d9%86-%d8%b3%d8%aa%d8%a7%d9%84%d9%8a%d9%86-%d9%81%d9%8a?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T11:15:07.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
+      "id": "046c12633fa9dfd7",
+      "title": "موقفها من إسرائيل كلّفها وظيفتها.. لكنه فتح أمامها أبواب الكونغرس",
+      "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%85%d9%88%d9%82%d9%81%d9%87%d8%a7-%d9%85%d9%86-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%83%d9%84%d9%81%d9%87%d8%a7-%d9%88%d8%b8%d9%8a%d9%81%d8%aa%d9%87%d8%a7-%d9%84%d9%83%d9%86%d9%87?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T11:08:37.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
     },
     {
       "id": "2efaf9641341f93b",
@@ -667,6 +832,21 @@
         "model": "openai/gpt-oss-120b",
         "at": "2026-12-26T13:21:03.668Z"
       }
+    },
+    {
+      "id": "14227b9f8330b6a4",
+      "title": "صراع الرقائق الإلكترونية.. معركة كسر عظم بين أمريكا والصين",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/26/%d8%b5%d8%b1%d8%a7%d8%b9-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9-%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d9%83%d8%b3%d8%b1?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T11:00:29.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
     },
     {
       "id": "91b7022b93db3b5f",
@@ -709,6 +889,21 @@
       }
     },
     {
+      "id": "acdb25a57eac7057",
+      "title": "بين الماضي والحاضر والمستقبل.. قمة ساخنة تجمع النصر والوصل في أبطال آسيا",
+      "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%b6%d9%8a-%d9%88%d8%a7%d9%84%d8%ad%d8%a7%d8%b6%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%82%d9%85%d8%a9?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "politics",
+      "language": "ar",
+      "publishedAt": "2026-12-26T10:51:44.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
+    },
+    {
       "id": "10944a1353c773d5",
       "title": "فنلندا ترجح أن الجسم الذي أسقطته في أجوائها صاروخ روسي الصنع",
       "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B1%D8%AC%D8%AD-%D8%A3%D9%86-%D8%A7%D9%84%D8%AC%D8%B3%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A3%D8%B3%D9%82%D8%B7%D8%AA%D9%87-%D9%81%D9%8A-%D8%A3%D8%AC%D9%88%D8%A7%D8%A6%D9%87%D8%A7-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%B1%D9%88%D8%B3%D9%8A-%D8%A7%D9%84%D8%B5%D9%86%D8%B9",
@@ -737,6 +932,21 @@
         "model": "openai/gpt-oss-120b",
         "at": "2026-12-26T13:21:05.506Z"
       }
+    },
+    {
+      "id": "a524deaa57c56c95",
+      "title": "معلم واحد لستة صفوف.. أزمة التعليم تتفاقم في تشاد ودول الساحل",
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d9%85%d8%b9%d9%84%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d9%84%d9%806-%d8%b5%d9%81%d9%88%d9%81-%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%aa%d8%aa%d9%81%d8%a7%d9%82%d9%85?traffic_source=rss",
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "section": "world",
+      "language": "ar",
+      "publishedAt": "2026-12-26T10:48:02.000Z",
+      "discoveredAt": "2026-12-26T14:37:00.659Z",
+      "trust": 90,
+      "licenceStatus": "aggregation-only",
+      "status": "approved",
+      "auto": false
     },
     {
       "id": "99d097823dc38297",
@@ -8955,20 +9165,5 @@
       "bodyFrom": "بي بي سي عربي",
       "imageFrom": "بي بي سي عربي"
     }
-  ],
-  "rewriteRun": {
-    "at": "2026-12-26T13:55:59.836Z",
-    "model": "openai/gpt-oss-120b",
-    "queued": 20,
-    "done": 1,
-    "rejected": 4,
-    "failed": 1,
-    "reasons": {
-      "summary length": 1,
-      "paragraph length": 1,
-      "names an outlet: العربية": 1,
-      "names an outlet: الوطن": 1,
-      "http 429": 1
-    }
-  }
+  ]
 }
