@@ -14,9 +14,9 @@ export default function Masthead() {
           </div>
 
           <div className="brand">
-            <h1>
+            <div className="brandname">
               مترو <span className="red">مصر</span>
-            </h1>
+            </div>
             <div className="latin">METRO EGYPT</div>
             <div className="tagline">
               <i />
