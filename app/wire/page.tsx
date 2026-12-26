@@ -4,7 +4,7 @@ import WireClient from "@/components/WireClient";
 import { absolute } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "من المصادر | مترو مصر",
+  title: "آخر الوارد | مترو مصر",
   description: "عناوين أخبار من مصادر مسجلة، مع رابط كل خبر إلى مصدره الأصلي.",
   alternates: { canonical: absolute("/wire/") },
   robots: { index: false, follow: true },
@@ -16,7 +16,7 @@ export default function WirePage() {
       <div className="wrap" style={{ paddingBottom: 30 }}>
         <div className="pagehead">
           <div>
-            <h1>من المصادر</h1>
+            <h1>آخر الوارد</h1>
             <p>
               عناوين يجمعها نظام آلي كل ربع ساعة من تغذيات RSS مسجلة، مع رابط كل خبر إلى مصدره.
               لا ننشر نص أي خبر من مصدر آخر.

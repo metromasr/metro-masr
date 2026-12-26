@@ -26,7 +26,7 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: openai/gpt-oss-120b
-          AI_MAX_ITEMS: "12"
+          AI_MAX_ITEMS: "0"
           AI_BATCH: "8"
         run: node scripts/collect.mjs
 
@@ -35,6 +35,13 @@ jobs:
 
       - name: Pull each story's article text from its source page
         run: node scripts/extract-bodies.mjs
+
+      - name: Write our own headline, summary and body
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: openai/gpt-oss-120b
+          REWRITE_MAX: "20"
+        run: node scripts/rewrite.mjs
 
       - name: Commit changed JSON
         run: |

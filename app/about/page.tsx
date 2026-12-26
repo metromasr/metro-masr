@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Chrome from "@/components/Chrome";
-import { sources, storyCount } from "@/lib/feed";
+import { storyCount } from "@/lib/feed";
 import { SECTIONS } from "@/lib/sections";
 import { toArabicDigits } from "@/lib/format";
 import { absolute } from "@/lib/site";
@@ -13,8 +13,6 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  const feeds = sources();
-
   return (
     <Chrome>
       <div className="wrap" id="main">
@@ -42,22 +40,22 @@ export default function AboutPage() {
           <ul>
             <li>نتابع مصادر إخبارية مسجلة، ونقرأ ما تنشره من عناوين كل ربع ساعة.</li>
             <li>نصنّف كل عنوان إلى قسم من أقسام الموقع، ونستبعد المكرر.</li>
-            <li>ننشر العنوان باسم مصدره، مع رابط مباشر إلى صفحته الأصلية.</li>
-            <li>حين نكتب ملخصًا أو عنوانًا بصياغتنا، يمر على قواعد تحقق قبل النشر؛ وإن لم يجتزها يُنشر عنوان المصدر كما هو.</li>
+            <li>نكتب العنوان والملخص بصياغة مترو مصر، ونضع رابطًا هادئًا إلى الخبر الأصلي.</li>
+            <li>كل صياغة تمر على قواعد تحقق قبل النشر: لا رقم جديد، ولا ادعاء يتحول إلى تأكيد.</li>
           </ul>
 
           <h2>ما لا نفعله</h2>
           <ul>
-            <li>لا ننشر نص أي خبر من موقع آخر، ولا ننسخ محتواه.</li>
+            <li>لا ننسخ نص أي خبر من موقع آخر؛ نحرر المادة بأسلوبنا ونحفظ الحقائق كما وردت.</li>
             <li>لا نضيف أرقامًا أو اقتباسات أو تفاصيل غير موجودة في المصدر.</li>
             <li>لا نحوّل ما هو مرجّح في المصدر إلى خبر مؤكد.</li>
           </ul>
 
-          <h2>المصادر الحالية</h2>
+          <h2>غرفة الأخبار</h2>
           <p>
-            {feeds.map((feed) => feed.name).join("، ")} — {toArabicDigits(feeds.length)} مصادر،
-            و{toArabicDigits(storyCount())} عنوانًا منشورًا حتى الآن. ولكل مصدر صفحته الكاملة في{" "}
-            <Link href="/wire/">صفحة «من المصادر»</Link>.
+            يتابع نظامنا التغذيات الإخبارية المسجلة كل ربع ساعة، ويصل إلى غرفة التحرير ما يزيد على
+            {" "}{toArabicDigits(storyCount())} خبرًا منشورًا حتى الآن. ولكل خبر رابط إلى صفحته الأصلية،
+            وتجد آخر ما وصل في <Link href="/wire/">صفحة «آخر الوارد»</Link>.
           </p>
 
           <h2>الأقسام</h2>

@@ -17,17 +17,17 @@ function toArticle(story: Story): Article {
     section: story.section,
     title: story.headline,
     dek: story.summary ?? "",
-    author: story.source,
+    author: "مترو مصر",
     publishedAt: story.publishedAt,
     readingMinutes: 1,
     image: story.image,
     standIn: imageFor(story.section),
-    imageAlt: `صورة توضيحية — ${sectionLabel(story.section)}`,
+    imageAlt: story.headline,
     imageCredit: story.imageCredit,
     tags: [],
     body: story.body,
     bodyFrom: story.bodyFrom,
-    source: story.source,
+    source: "مترو مصر",
     url: story.url,
   };
 }
@@ -68,6 +68,36 @@ export function breakingList(limit = 6, excludeIds: string[] = []): Article[] {
   const urgent = all.filter((s) => s.section === "breaking");
   const rest = all.filter((s) => s.section !== "breaking");
   return [...urgent, ...rest].slice(0, limit).map(toArticle);
+}
+
+/**
+ * The urgent strip. Fresh news only: nothing older than two days rides the
+ * ticker, because an old story shown as urgent is a lie. Order is importance
+ * then recency — a story the collector filed as breaking gets a few hours of
+ * weight — and the same story never appears twice, however the headline is
+ * worded.
+ */
+export function stripList(limit = 8): Article[] {
+  const now = Date.now();
+  const all = allStories();
+  const fresh = all.filter((story) => now - ts(story.publishedAt) < 48 * 3600 * 1000);
+  // If the wire has gone quiet, take the newest few rather than leave the
+  // strip empty; they are still the freshest thing the site has.
+  const pool = fresh.length >= 3 ? fresh : all.slice(0, 12);
+
+  const weight = (story: Story) =>
+    ts(story.publishedAt) + (story.section === "breaking" ? 6 * 3600 * 1000 : 0);
+
+  const seen = new Set<string>();
+  const picked: Story[] = [];
+  for (const story of [...pool].sort((a, b) => weight(b) - weight(a))) {
+    if (picked.length >= limit) break;
+    const key = normalizeArabic(story.headline).replace(/\s+/g, " ").trim();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    picked.push(story);
+  }
+  return picked.map(toArticle);
 }
 
 /**

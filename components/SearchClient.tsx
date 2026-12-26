@@ -4,11 +4,19 @@ import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import SearchForm from "./SearchForm";
-import { normalizeArabic, toArabicDigits } from "@/lib/format";
+import { formatDate, normalizeArabic, toArabicDigits } from "@/lib/format";
 import { sectionLabel, SECTIONS } from "@/lib/sections";
-import type { Story } from "@/lib/feed";
+/** Only what the results list draws: no newsroom name reaches the browser. */
+type Result = {
+  id: string;
+  headline: string;
+  summary: string | null;
+  section: string;
+  publishedAt: string;
+  image: string | null;
+};
 
-export default function SearchClient({ stories }: { stories: Story[] }) {
+export default function SearchClient({ stories }: { stories: Result[] }) {
   const params = useSearchParams();
   const [q, setQ] = useState(params.get("q") ?? "");
 
@@ -22,7 +30,7 @@ export default function SearchClient({ stories }: { stories: Story[] }) {
     const words = term.split(/\s+/).filter(Boolean);
     const scored = stories.map((story) => {
       const hay = normalizeArabic(
-        [story.headline, story.sourceTitle, story.summary ?? "", story.source].join(" ")
+        [story.headline, story.summary ?? ""].join(" ")
       );
       let score = 0;
       for (const word of words) {
@@ -45,7 +53,7 @@ export default function SearchClient({ stories }: { stories: Story[] }) {
       <p className="searchinfo">
         {q.trim()
           ? `${toArabicDigits(results.length)} نتيجة عن «${q.trim()}»`
-          : "اكتب كلمة للبحث في العناوين والملخصات وأسماء المصادر."}
+          : "اكتب كلمة للبحث في العناوين والملخصات."}
       </p>
 
       {q.trim() && results.length === 0 ? (
@@ -66,7 +74,7 @@ export default function SearchClient({ stories }: { stories: Story[] }) {
               <div className="meta">
                 <span className="kick">{sectionLabel(story.section)}</span>
                 <span className="dotsep">•</span>
-                <span>{story.source}</span>
+                <span>{formatDate(story.publishedAt)}</span>
               </div>
               <h3>{story.headline}</h3>
               {story.summary ? <p>{story.summary}</p> : null}

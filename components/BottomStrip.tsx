@@ -1,11 +1,9 @@
 import Link from "next/link";
 import { SECTIONS } from "@/lib/sections";
-import { sources, storyCount } from "@/lib/feed";
+import { storyCount } from "@/lib/feed";
 import { toArabicDigits } from "@/lib/format";
 
 export default function BottomStrip() {
-  const feeds = sources();
-
   return (
     <>
       <div className="bottom">
@@ -29,7 +27,7 @@ export default function BottomStrip() {
           </nav>
           <nav aria-label="صفحات الموقع">
             <Link href="/metro/">خريطة المترو</Link>
-            <Link href="/wire/">من المصادر</Link>
+            <Link href="/wire/">آخر الوارد</Link>
             <Link href="/most-read/">أحدث الأخبار</Link>
             <Link href="/about/">عن الموقع</Link>
             <Link href="/editorial/">سياسة النشر والتصحيح</Link>
@@ -37,10 +35,8 @@ export default function BottomStrip() {
           </nav>
         </div>
         <p className="note">
-          © ٢٠٢٦ مترو مصر. عناوين الأخبار مذكورة كما وردت من مصادرها، والنص الكامل لكل خبر على موقع
-          مصدره. لا يُعاد نشر نصوص المواقع الأخرى. المصادر: {feeds.map((f) => f.name).join("، ")} —{" "}
-          {toArabicDigits(storyCount())} عنوانًا منشورًا. الصور المستخدمة توضيحية من ويكيميديا كومنز
-          برخصة حرة، ومصدرها مذكور أسفل كل صورة.
+          © ٢٠٢٦ مترو مصر — صحيفة إلكترونية مصرية، تحريرها لنفسها. {toArabicDigits(storyCount())} خبرًا
+          منشورًا، ولكل خبر رابط إلى صفحته الأصلية. الصور من الخبر نفسه.
         </p>
       </footer>
     </>

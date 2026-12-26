@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { SECTION_MAP, isSectionSlug, type SectionSlug } from "./sections";
 import { normalizeArabic } from "./format";
+import { namesOutlet } from "./outlets";
 
 /**
  * The site's newsroom data: the headlines the collector stores in
@@ -18,7 +19,7 @@ export type Story = {
   summary: string | null;
   /** The full article, one entry per paragraph. */
   body: string[];
-  /** The outlet whose page the body text comes from, when it is theirs. */
+  /** Who wrote the body we show. Ours, always. */
   bodyFrom: string;
   /** True when the headline/summary are our wording rather than the source title. */
   edited: boolean;
@@ -47,6 +48,8 @@ type RawItem = {
   image?: string | null;
   imageCredit?: string;
   ai?: { headline?: string; summary?: string; section?: string } | null;
+  /** Our own version of the story: headline, summary and body, written in house. */
+  rewrite?: { v?: number; headline?: string; summary?: string; paras?: string[] } | null;
 };
 
 const FILE = path.join(process.cwd(), "public", "wire", "items.json");
@@ -61,8 +64,8 @@ function toStory(item: RawItem): Story | null {
   const url = clean(item.url);
   if (!id || !sourceTitle || !url) return null;
 
-  const aiHeadline = clean(item.ai?.headline);
-  const aiSummary = clean(item.ai?.summary);
+  const aiHeadline = clean(item.rewrite?.headline) || clean(item.ai?.headline);
+  const aiSummary = clean(item.rewrite?.summary) || clean(item.ai?.summary);
   const section = clean(item.section) || clean(item.ai?.section);
 
   const publishedAt = clean(item.publishedAt) || clean(item.discoveredAt);
@@ -73,13 +76,12 @@ function toStory(item: RawItem): Story | null {
     headline: aiHeadline || sourceTitle,
     sourceTitle,
     summary: aiSummary || null,
-    body: (() => {
-      const raw = (item as { body?: unknown }).body;
-      if (Array.isArray(raw)) return raw.map((x) => clean(String(x))).filter(Boolean);
-      if (typeof raw === "string") return raw.split(/\n{2,}/).map((x) => clean(x)).filter(Boolean);
-      return [];
-    })(),
-    bodyFrom: clean((item as { bodyFrom?: unknown }).bodyFrom ? String((item as { bodyFrom?: unknown }).bodyFrom) : ""),
+    // Only our own paragraphs reach a page. The outlet's text is never shown,
+    // even while a story waits in the rewrite queue.
+    body: Array.isArray(item.rewrite?.paras)
+      ? item.rewrite.paras.map((x) => clean(String(x))).filter(Boolean)
+      : [],
+    bodyFrom: "مترو مصر",
     edited: Boolean(aiHeadline || aiSummary),
     url,
     source: clean(item.sourceName) || "مصدر",
@@ -93,9 +95,9 @@ function toStory(item: RawItem): Story | null {
       // the collector stores a repo-relative path; the page needs a root-relative one
       return image.startsWith("/") ? image : `/${image}`;
     })(),
-    // the picture belongs to the outlet it came from: say so, and say nothing
-    // when there is no picture
-    imageCredit: clean(item.imageCredit),
+    // The picture belongs to the story. We name no other outlet on the page,
+    // so the credit line is neutral; the original story link carries the trail.
+    imageCredit: clean(item.image) ? "صورة من الخبر" : "",
   };
 }
 
@@ -116,6 +118,9 @@ function load(): Story[] {
     if (item?.status !== "approved") continue;
     const story = toStory(item);
     if (!story || seen.has(story.id)) continue;
+    // Nothing we publish names another newsroom. Such a story waits in the
+    // rewrite queue and comes back once our own wording carries no name.
+    if (namesOutlet(`${story.headline} ${story.summary ?? ""}`)) continue;
     seen.add(story.id);
     stories.push(story);
   }

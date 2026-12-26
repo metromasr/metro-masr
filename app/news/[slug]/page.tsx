@@ -6,7 +6,7 @@ import ArticleCard from "@/components/ArticleCard";
 import ShareBar from "@/components/ShareBar";
 import { allArticles, formatDate, formatTime, getArticle, mostRead, related } from "@/lib/queries";
 import { sectionLabel } from "@/lib/sections";
-import { absolute } from "@/lib/site";
+import { SITE, absolute } from "@/lib/site";
 import { asset } from "@/lib/asset";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const a = getArticle(slug);
   if (!a) return {};
-  const description = a.dek || `${a.title} — ${a.source}، ${formatDate(a.publishedAt)}.`;
+  const description = a.dek || `${a.title} — ${formatDate(a.publishedAt)}.`;
   return {
     title: `${a.title} | مترو مصر`,
     description,
@@ -59,6 +59,8 @@ export default async function ArticlePage({ params }: Props) {
     datePublished: article.publishedAt,
     dateModified: article.publishedAt,
     isBasedOn: article.url,
+    author: { "@type": "Organization", name: "مترو مصر", url: SITE.url },
+    creditText: "مترو مصر",
     articleSection: sectionLabel(article.section),
     ...(article.image ? { image: [absolute(article.image)] } : {}),
     publisher: { "@type": "Organization", name: "مترو مصر", url: "https://metromasr.github.io/metro-masr/preview" },
@@ -81,14 +83,13 @@ export default async function ArticlePage({ params }: Props) {
             <h1>{article.title}</h1>
 
             <div className="byline">
-              <span>
-                المصدر:{" "}
-                <a className="srclink" href={article.url} target="_blank" rel="noopener noreferrer nofollow">
-                  {article.source}
-                </a>
-              </span>
+              <span className="writer">مترو مصر</span>
               <span className="dotsep">•</span>
               <span>{formatDate(article.publishedAt)} — {formatTime(article.publishedAt)}</span>
+              <span className="dotsep">•</span>
+              <a className="srclink" href={article.url} target="_blank" rel="noopener noreferrer nofollow">
+                الخبر الأصلي ↗
+              </a>
             </div>
 
             {article.image ? (
@@ -97,32 +98,6 @@ export default async function ArticlePage({ params }: Props) {
                 <figcaption>{article.imageCredit}</figcaption>
               </figure>
             ) : null}
-
-            <div
-              style={{
-                margin: "18px 0 0",
-                border: "1px solid var(--line)",
-                borderInlineStart: "4px solid var(--ox)",
-                background: "rgba(255,255,255,.34)",
-                padding: "12px 14px",
-                fontSize: 13,
-                lineHeight: 1.9,
-                color: "var(--soft)",
-              }}
-            >
-              {article.body.length ? (
-                <>
-                  النص الكامل أدناه منشور لدى{" "}
-                  <b style={{ color: "var(--ink)" }}>{article.bodyFrom || article.source}</b>، وننقله
-                  هنا مع رابط إلى صفحته الأصلية.
-                </>
-              ) : (
-                <>
-                  هذا العنوان منشور لدى <b style={{ color: "var(--ink)" }}>{article.source}</b>. نعرضه
-                  هنا مع رابط مباشر إلى صفحته الأصلية، ولا نعيد نشر نص الخبر.
-                </>
-              )}
-            </div>
 
             {article.body.length ? (
               <div className="prose">

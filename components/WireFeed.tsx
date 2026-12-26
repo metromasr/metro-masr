@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { SITE } from "@/lib/site";
+import { namesOutlet } from "@/lib/outlets";
 
 type WireItem = {
   id: string;
@@ -20,7 +21,7 @@ type WireItem = {
 export default function WireFeed({
   slug,
   limit = 6,
-  heading = "من المصادر",
+  heading = "آخر الوارد",
   exclude = [],
 }: {
   slug?: string;
@@ -44,7 +45,9 @@ export default function WireFeed({
       .then((r) => r.json())
       .then((d) => {
         if (!alive) return;
-        const all: WireItem[] = (d.items ?? []).filter((i: WireItem) => i.status === "approved");
+        const all: WireItem[] = (d.items ?? [])
+          .filter((i: WireItem) => i.status === "approved")
+          .filter((i: WireItem) => !namesOutlet(`${i.ai?.headline ?? i.title} ${i.ai?.summary ?? ""}`));
         const skip = new Set(exclude);
         const list = (slug ? all.filter((i) => (i.section ?? i.ai?.section ?? "") === slug) : all)
           .filter((i) => !skip.has(i.id));
@@ -73,7 +76,6 @@ export default function WireFeed({
             <a href={`${base}/news/${it.id}/`}>
               <b>{it.ai?.headline || it.title}</b>
             </a>
-            <span className="src">{it.sourceName}</span>
           </li>
         ))}
       </ul>

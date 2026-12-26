@@ -23,7 +23,16 @@ export default function SearchPage() {
           </div>
         </div>
         <Suspense fallback={<p className="searchinfo">جارٍ التحميل…</p>}>
-          <SearchClient stories={allStories()} />
+          <SearchClient
+            stories={allStories().map((s) => ({
+              id: s.id,
+              headline: s.headline,
+              summary: s.summary,
+              section: s.section,
+              publishedAt: s.publishedAt,
+              image: s.image,
+            }))}
+          />
         </Suspense>
       </div>
     </Chrome>

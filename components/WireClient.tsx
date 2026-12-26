@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { relativeTime, toArabicDigits } from "@/lib/format";
 import { SITE } from "@/lib/site";
+import { namesOutlet } from "@/lib/outlets";
 
 type AiFields = {
   headline: string;
@@ -69,7 +70,8 @@ export default function WireClient() {
     if (!data) return [];
     const visible = data.items
       .filter((i: any) => i.status === "approved")
-      ;
+      // a story that still carries another newsroom's name waits for its rewrite
+      .filter((i: any) => !namesOutlet(`${i.rewrite?.headline ?? i.ai?.headline ?? i.title} ${i.rewrite?.summary ?? i.ai?.summary ?? ""}`));
     const withSection = visible.map((i) => ({ ...i, section: i.ai?.section ?? i.section }));
     return filter === "all" ? withSection : withSection.filter((i) => i.section === filter);
   }, [data, filter]);
@@ -137,7 +139,7 @@ export default function WireClient() {
                 lineHeight: 1.4,
               }}
             >
-              {item.sourceName}
+              {SECTION_LABEL[item.section] ?? item.section}
             </div>
             <div>
               <div className="meta">
@@ -167,10 +169,9 @@ export default function WireClient() {
       </div>
 
       <p className="disclaimer" style={{ marginTop: 20 }}>
-        هذه الصفحة تعرض عناوين الأخبار وروابطها من مصادر مسجلة، ولا تعرض نصوصها. النص الكامل والحقوق
-        محفوظة لموقع المصدر. لم يُمنح أي مصدر إذنًا صريحًا بإعادة النشر، ولذلك لا يُخزَّن أي نص.
+        آخر ما وصل إلى غرفة أخبار مترو مصر، مرتبًا بحسب الوقت. لكل خبر رابط إلى صفحته الأصلية.
         اقرأ <Link href="/editorial/" style={{ color: "var(--ox)", fontWeight: 700 }}>سياسة النشر</Link>{" "}
-        لمعرفة قواعد التحقق والترخيص.
+        لمعرفة قواعد التحرير والتحقق.
       </p>
     </>
   );

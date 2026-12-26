@@ -72,41 +72,67 @@ button { font-family: inherit; }
 /* ---------- top strip ---------- */
 .strip { background: var(--dark); color: #ddd4c5; }
 .strip .in {
-  height: 42px;
+  height: 46px;
   display: flex;
   align-items: center;
   gap: 14px;
-  font-size: 11.5px;
+  font-size: 13px;
 }
-/* mockup order, right to left: weather, ticker, urgent tab, date, socials */
-.strip .weather { order: 1; }
+/* order, right to left: urgent tab, ticker, date, weather, socials */
+.strip .latest { order: 1; }
 .strip .ticker { order: 2; }
-.strip .latest { order: 3; }
-.strip .date { order: 4; }
+.strip .date { order: 3; }
+.strip .weather { order: 4; }
 .strip .soc { order: 5; display: flex; gap: 6px; }
 .strip .soc a {
-  width: 22px; height: 22px; border-radius: 50%;
+  width: 24px; height: 24px; border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.22);
   display: grid; place-items: center; color: #e6ddce;
 }
 .strip .soc a:hover { background: var(--ox); border-color: var(--ox); color: #fff; }
 .strip .date { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
 .strip .latest {
-  display: inline-flex; align-items: center; gap: 5px;
-  background: var(--ox); color: #fff; font-weight: 700;
-  padding: 3px 9px; font-size: 11px; white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--ox); color: #fff; font-weight: 800;
+  padding: 0 12px; height: 30px; font-size: 13.5px;
+  letter-spacing: 0; white-space: nowrap; flex: 0 0 auto;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
 }
-.strip .ticker { flex: 1; overflow: hidden; position: relative; }
+.strip .latest:hover { background: var(--ox2, #6d0603); }
+.strip .latest svg { flex: 0 0 auto; }
+
+.strip .ticker { flex: 1 1 auto; min-width: 0; overflow: hidden; position: relative; }
 .strip .ticker-track {
-  display: inline-flex; white-space: nowrap; gap: 46px;
-  animation: tick 34s linear infinite;
+  display: inline-flex; align-items: center;
+  white-space: nowrap; gap: 0;
+  animation: tick 60s linear infinite;
   will-change: transform;
+  transform: translateZ(0);
+  backface-visibility: hidden;
 }
-.strip .ticker:hover .ticker-track { animation-play-state: paused; }
-@keyframes tick { from { transform: translateX(0); } to { transform: translateX(50%); } }
+.strip .ticker:hover .ticker-track,
+.strip .ticker:focus-within .ticker-track { animation-play-state: paused; }
+.strip .tk {
+  display: inline-flex; align-items: center;
+  color: #ece3d4; text-decoration: none;
+  font-size: 13px; line-height: 1; padding: 4px 0;
+  white-space: nowrap;
+}
+.strip .tk:hover .tk-t { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.strip .tk:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.strip .tk-sep {
+  display: inline-block; width: 5px; height: 5px; margin: 0 18px;
+  background: var(--ox); transform: rotate(45deg); flex: 0 0 auto;
+}
+@keyframes tick { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(50%, 0, 0); } }
 .strip .weather { display: flex; align-items: center; gap: 7px; white-space: nowrap; color: #f0e7d7; }
 .strip .weather b { font-weight: 700; }
-@media (prefers-reduced-motion: reduce) { .strip .ticker-track { animation: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .strip .ticker { overflow-x: auto; scrollbar-width: none; }
+  .strip .ticker::-webkit-scrollbar { display: none; }
+  .strip .ticker-track { animation: none; }
+  .strip .tk[aria-hidden="true"] { display: none; }
+}
 
 /* ---------- masthead ---------- */
 .mast { position: relative; padding: 26px 0 8px; }
@@ -376,8 +402,11 @@ button { font-family: inherit; }
 @media (max-width: 760px) {
   .sheet { border: 0; }
   .wrap { padding: 0 14px; }
-  .strip .in { gap: 10px; height: 38px; font-size: 10.5px; }
-  .strip .soc, .strip .weather { display: none; }
+  .strip .in { gap: 9px; height: 44px; font-size: 12.5px; }
+  .strip .soc, .strip .weather, .strip .date { display: none; }
+  .strip .latest { height: 28px; padding: 0 9px; font-size: 12.5px; gap: 4px; }
+  .strip .tk { font-size: 12.5px; }
+  .strip .tk-sep { margin: 0 12px; width: 4px; height: 4px; }
   /* phone order follows the mockup: lead, most-read, section cards, urgent, newsletter */
   .body { grid-template-columns: 1fr; padding: 14px 0 20px; }
   .rail, .maincol { display: contents; }
@@ -389,10 +418,22 @@ button { font-family: inherit; }
   .promo { order: 6; margin-top: 4px; }
   .lead { grid-template-columns: 1fr; gap: 0; }
   .leadmedia { order: -1; margin-bottom: 14px; }
-  .lead h1 { font-size: 27px; }
-  .cards { grid-template-columns: 1fr; }
-  .card img { height: 150px; }
+  .lead h1 { font-size: 28px; line-height: 1.32; margin-top: 10px; letter-spacing: 0; }
+  .lead .dek { font-size: 14px; line-height: 1.85; margin-top: 8px; }
+  .kick { font-size: 12.5px; padding: 5px 10px; }
+  .cards { grid-template-columns: 1fr; margin-top: 22px; gap: 16px; }
+  .card img { height: 158px; }
+  .card h3 { font-size: 17px; line-height: 1.5; }
+  .card .cb { padding: 11px; }
   .promo img { height: 150px; }
+  /* one rhythm down the phone page: every block the same air above it */
+  .mostread-block { margin-top: 20px; }
+  .breaking { margin-top: 22px; }
+  .news { margin-top: 22px; }
+  .promo { margin-top: 22px; }
+  .rhead { font-size: 14.5px; padding: 9px 12px; }
+  .brk-item { padding: 11px 0; }
+  .brk-item .t { font-size: 13px; }
   .bottom .in { height: 46px; font-size: 13.5px; }
   .bottom .in i { width: 40px; }
 }
@@ -630,8 +671,11 @@ button { font-family: inherit; }
    desktop, put the wide layout back explicitly; the sheet scrolls sideways. */
 html[data-desk] .sheet { border: 1px solid #0d0b0a; }
 html[data-desk] .wrap { padding: 0 22px; }
-html[data-desk] .strip .in { gap: 14px; height: 42px; font-size: 11.5px; }
-html[data-desk] .strip .soc, html[data-desk] .strip .weather { display: flex; }
+html[data-desk] .strip .in { gap: 14px; height: 46px; font-size: 13px; }
+html[data-desk] .strip .soc, html[data-desk] .strip .weather, html[data-desk] .strip .date { display: flex; }
+html[data-desk] .strip .latest { height: 30px; padding: 0 12px; font-size: 13.5px; }
+html[data-desk] .strip .tk { font-size: 13px; }
+html[data-desk] .strip .tk-sep { margin: 0 18px; width: 5px; height: 5px; }
 html[data-desk] .body { grid-template-columns: 296px minmax(0, 1fr) 296px; padding: 18px 0 26px; }
 html[data-desk] .lead { grid-template-columns: 1fr 1fr; gap: 22px; }
 html[data-desk] .leadmedia { order: 0; margin-bottom: 0; }
