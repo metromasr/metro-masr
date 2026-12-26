@@ -195,6 +195,9 @@ const SYSTEM_PROMPT = `أنت محرر في صحيفة مصرية. تعطيك ق
 4) لا تصف الخبر بأنه مؤكد أو رسمي إن لم يقل العنوان ذلك.
 5) إذا كان العنوان ناقصًا، اجعل الملخص وصفًا عامًا للموضوع دون تفاصيل.
 6) إن كان عنوانان في القائمة يتحدثان عن القصة نفسها، ضع في حقل dup_of معرّف العنوان الأصلي.
+7) حافظ على درجة اليقين في العنوان الأصلي: إذا قال "تبنّى" أو "أعلن مسؤوليته" أو "يُقال" أو "مصادر" فلا تكتب "شنّ" أو "نفّذ" أو "أكّد". لا تحوّل الادعاء إلى فعل مؤكد.
+8) لا تضف مكانًا أو شخصًا أو جهة غير مذكورة في العنوان.
+9) إذا كان العنوان عربيًا وواضحًا فأبقِه كما هو تقريبًا، وأعد صياغته فقط عند الحاجة.
 
 أعد JSON فقط بالشكل:
 {"items":[{"id":"...","headline":"...","summary":"...","section":"...","dup_of":null}]}
@@ -204,6 +207,15 @@ function numbersIn(text) {
   return (text.match(/[0-9\u0660-\u0669]+/g) || []).map((n) =>
     n.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660))
   );
+}
+
+const HEDGES = ["تبنى", "تبنّى", "أعلن مسؤوليته", "يقال", "يُقال", "مصادر", "مرشح", "محتمل", "يدعي", "يزعم"];
+const ASSERTIVES = ["شن", "شنّ", "نفذ", "نفّذ", "أكد", "أكّد", "اعترف"];
+
+function upgradesClaim(output, sourceTitle) {
+  const srcHedged = HEDGES.some((h) => sourceTitle.includes(h));
+  if (!srcHedged) return false;
+  return ASSERTIVES.some((a) => output.includes(a));
 }
 
 function inventsNumbers(output, sourceTitle) {
@@ -278,6 +290,8 @@ async function enrichWithAI(items, key, run) {
       run.ai.error = result.reason;
       continue;
     }
+    const returned = new Set(result.items.map((o) => String(o.id)));
+    run.ai.missing = (run.ai.missing || 0) + batch.filter((b) => !returned.has(b.id)).length;
     for (const out of result.items) {
       const item = byId.get(String(out.id));
       if (!item) continue;
@@ -289,6 +303,10 @@ async function enrichWithAI(items, key, run) {
         continue;
       }
       if (inventsNumbers(headline, item.title) || inventsNumbers(summary, item.title)) {
+        run.ai.rejected += 1;
+        continue;
+      }
+      if (upgradesClaim(headline, item.title) || upgradesClaim(summary, item.title)) {
         run.ai.rejected += 1;
         continue;
       }
