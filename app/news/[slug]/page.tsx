@@ -86,6 +86,10 @@ export default async function ArticlePage({ params }: Props) {
               <span className="writer">مترو مصر</span>
               <span className="dotsep">•</span>
               <span>{formatDate(article.publishedAt)} — {formatTime(article.publishedAt)}</span>
+              <span className="dotsep">•</span>
+              <a className="srclink" href={article.url} target="_blank" rel="noopener noreferrer nofollow">
+                الخبر الأصلي ↗
+              </a>
             </div>
 
             {article.image ? (
