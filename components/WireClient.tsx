@@ -5,9 +5,19 @@ import Link from "next/link";
 import { relativeTime, toArabicDigits } from "@/lib/queries";
 import { SITE } from "@/lib/site";
 
+type AiFields = {
+  headline: string;
+  summary: string;
+  section: string;
+  dupOf: string | null;
+  model: string;
+  at: string;
+};
+
 type WireItem = {
   id: string;
   title: string;
+  ai?: AiFields;
   url: string;
   sourceId: string;
   sourceName: string;
@@ -22,7 +32,17 @@ type WireData = { generatedAt: string; count: number; items: WireItem[] };
 
 const SECTION_LABEL: Record<string, string> = {
   masr: "مصر",
+  breaking: "عاجل",
+  economy: "اقتصاد",
+  politics: "سياسة",
+  sports: "رياضة",
+  tech: "تكنولوجيا",
+  governorates: "محافظات",
   world: "عالم",
+  culture: "ثقافة وفن",
+  misc: "منوعات",
+  transport: "النقل",
+  metro: "مترو",
 };
 
 export default function WireClient() {
@@ -47,7 +67,8 @@ export default function WireClient() {
 
   const items = useMemo(() => {
     if (!data) return [];
-    return filter === "all" ? data.items : data.items.filter((i) => i.section === filter);
+    const withSection = data.items.map((i) => ({ ...i, section: i.ai?.section ?? i.section }));
+    return filter === "all" ? withSection : withSection.filter((i) => i.section === filter);
   }, [data, filter]);
 
   if (error) {
@@ -78,6 +99,9 @@ export default function WireClient() {
         </button>
         <button type="button" aria-pressed={filter === "world"} onClick={() => setFilter("world")}>
           عالم
+        </button>
+        <button type="button" aria-pressed={filter === "economy"} onClick={() => setFilter("economy")}>
+          اقتصاد
         </button>
       </div>
 
@@ -120,7 +144,17 @@ export default function WireClient() {
                 <span className="dotsep">•</span>
                 <span>ثقة {toArabicDigits(item.trust)}</span>
               </div>
-              <h3 style={{ marginBottom: 4 }}>{item.title}</h3>
+              <h3 style={{ marginBottom: 4 }}>{item.ai?.headline ?? item.title}</h3>
+              {item.ai?.summary ? (
+                <p style={{ margin: "0 0 6px", fontSize: 12.5, lineHeight: 1.7, color: "var(--soft)" }}>
+                  {item.ai.summary}
+                </p>
+              ) : null}
+              {item.ai ? (
+                <p style={{ margin: "0 0 4px", fontSize: 10.5, color: "var(--faint)" }}>
+                  العنوان الأصلي: {item.title}
+                </p>
+              ) : null}
               <span style={{ fontSize: 11.5, color: "var(--ox)", fontWeight: 700 }}>
                 افتح في المصدر ↗
               </span>

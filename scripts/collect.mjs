@@ -167,6 +167,144 @@ async function readJson(file, fallback) {
   }
 }
 
+
+/* ------------------------------------------------------------------ *
+ * AI enrichment (Groq, free tier)
+ * Only the feed title + source name + link are sent. The model may not
+ * add facts: its output is rejected if it contains a number that is not
+ * in the source title.
+ * ------------------------------------------------------------------ */
+
+const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
+const GROQ_MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
+const AI_BATCH = Number(process.env.AI_BATCH || 8);
+const AI_MAX_ITEMS = Number(process.env.AI_MAX_ITEMS || 12);
+
+const SECTION_SLUGS = [
+  "masr", "breaking", "economy", "politics", "sports", "tech",
+  "governorates", "world", "culture", "misc", "transport", "metro",
+];
+
+const SYSTEM_PROMPT = `أنت محرر في صحيفة مصرية. تعطيك قائمة عناوين أخبار من مصادر مختلفة.
+لكل عنوان: اكتب عنوانًا عربيًا واضحًا وقصيرًا، وملخصًا في جملة أو جملتين، وصنّف الخبر في قسم واحد.
+
+قواعد صارمة لا تُخالف:
+1) اعتمد فقط على العنوان والمصدر المعطيين. لا تضف أي معلومة من عندك.
+2) لا تخترع أرقامًا أو أسماء أو تواريخ أو تصريحات أو اقتباسات. لا تذكر رقمًا غير موجود في العنوان.
+3) لا تنقل نص الخبر الأصلي ولا تحاول تخمين تفاصيله.
+4) لا تصف الخبر بأنه مؤكد أو رسمي إن لم يقل العنوان ذلك.
+5) إذا كان العنوان ناقصًا، اجعل الملخص وصفًا عامًا للموضوع دون تفاصيل.
+6) إن كان عنوانان في القائمة يتحدثان عن القصة نفسها، ضع في حقل dup_of معرّف العنوان الأصلي.
+
+أعد JSON فقط بالشكل:
+{"items":[{"id":"...","headline":"...","summary":"...","section":"...","dup_of":null}]}
+حيث section واحدة من: ${SECTION_SLUGS.join(", ")}.`;
+
+function numbersIn(text) {
+  return (text.match(/[0-9\u0660-\u0669]+/g) || []).map((n) =>
+    n.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+  );
+}
+
+function inventsNumbers(output, sourceTitle) {
+  const allowed = new Set(numbersIn(sourceTitle));
+  return numbersIn(output).some((n) => !allowed.has(n));
+}
+
+async function enrichBatch(batch, key) {
+  const payload = {
+    model: GROQ_MODEL,
+    temperature: 0.2,
+    max_tokens: 1200,
+    response_format: { type: "json_object" },
+    messages: [
+      { role: "system", content: SYSTEM_PROMPT },
+      {
+        role: "user",
+        content: JSON.stringify({
+          items: batch.map((it) => ({
+            id: it.id,
+            title: it.title,
+            source: it.sourceName,
+            section_hint: it.section,
+          })),
+        }),
+      },
+    ],
+  };
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 45000);
+  try {
+    const res = await fetch(GROQ_URL, {
+      method: "POST",
+      signal: controller.signal,
+      headers: { "content-type": "application/json", authorization: `Bearer ${key}` },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) {
+      return { ok: false, reason: `groq http ${res.status}`, raw: await res.text() };
+    }
+    const data = await res.json();
+    const text = data?.choices?.[0]?.message?.content ?? "";
+    const parsed = JSON.parse(text);
+    if (!Array.isArray(parsed.items)) return { ok: false, reason: "no items array" };
+    return { ok: true, items: parsed.items };
+  } catch (err) {
+    return { ok: false, reason: err.name === "AbortError" ? "timeout" : String(err.message || err) };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function enrichWithAI(items, key, run) {
+  const queue = items.filter((it) => !it.ai).slice(0, AI_MAX_ITEMS);
+  run.ai = { model: GROQ_MODEL, queued: queue.length, ok: 0, failed: 0, rejected: 0 };
+  if (!key) {
+    run.ai.skipped = "no GROQ_API_KEY";
+    return;
+  }
+  if (queue.length === 0) {
+    run.ai.skipped = "empty queue";
+    return;
+  }
+
+  const byId = new Map(queue.map((it) => [it.id, it]));
+  for (let i = 0; i < queue.length; i += AI_BATCH) {
+    const batch = queue.slice(i, i + AI_BATCH);
+    const result = await enrichBatch(batch, key);
+    if (!result.ok) {
+      run.ai.failed += batch.length;
+      run.ai.error = result.reason;
+      continue;
+    }
+    for (const out of result.items) {
+      const item = byId.get(String(out.id));
+      if (!item) continue;
+      const headline = String(out.headline || "").trim();
+      const summary = String(out.summary || "").trim();
+      const section = SECTION_SLUGS.includes(out.section) ? out.section : item.section;
+      if (!headline || !summary || headline.length > 140 || summary.length > 280) {
+        run.ai.rejected += 1;
+        continue;
+      }
+      if (inventsNumbers(headline, item.title) || inventsNumbers(summary, item.title)) {
+        run.ai.rejected += 1;
+        continue;
+      }
+      item.ai = {
+        headline,
+        summary,
+        section,
+        dupOf: out.dup_of && byId.has(String(out.dup_of)) ? String(out.dup_of) : null,
+        model: GROQ_MODEL,
+        at: new Date().toISOString(),
+      };
+      run.ai.ok += 1;
+    }
+  }
+}
+
 async function main() {
   const registry = JSON.parse(await readFile(SOURCES_FILE, "utf8"));
   const policy = registry.policy ?? { allowBody: false, allowExcerpt: false };
@@ -278,6 +416,8 @@ async function main() {
     items: merged,
   };
 
+  await enrichWithAI(merged, process.env.GROQ_API_KEY, run);
+
   const log = await readJson(LOG_FILE, { runs: [] });
   log.runs = [
     { ...run, finishedAt: new Date().toISOString(), total: merged.length },
@@ -314,6 +454,11 @@ async function main() {
   console.log(
     `collect: ${run.added} new, ${run.duplicates} duplicates, ${run.rejected} rejected, ${merged.length} total`
   );
+  if (run.ai) {
+    console.log(
+      `ai: model ${run.ai.model}, queued ${run.ai.queued}, ok ${run.ai.ok}, rejected ${run.ai.rejected}, failed ${run.ai.failed}${run.ai.skipped ? ` (${run.ai.skipped})` : ""}`
+    );
+  }
   for (const s of run.sources) {
     console.log(`  ${s.ok ? "ok  " : "FAIL"} ${s.name}: fetched ${s.fetched}, kept ${s.kept}${s.error ? ` (${s.error})` : ""}`);
   }

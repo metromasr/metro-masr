@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "next build && node -e \"require('fs').writeFileSync('out/.nojekyll','')\"",
+    "start": "next start",
+    "build:pages": "BASE_PATH=/metro-masr npm run build && rm -rf docs && cp -r out docs && ls docs/.nojekyll"
   },
   "dependencies": {
     "next": "^15.1.0",

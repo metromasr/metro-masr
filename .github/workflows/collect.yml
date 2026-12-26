@@ -23,6 +23,11 @@ jobs:
           node-version: "22"
 
       - name: Collect headlines from registered feeds
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: openai/gpt-oss-120b
+          AI_MAX_ITEMS: "12"
+          AI_BATCH: "8"
         run: node scripts/collect.mjs
 
       - name: Commit changed JSON
