@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T01:13:24.783Z",
+ "generatedAt": "2026-12-26T01:35:33.985Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 113,
+ "count": 114,
  "items": [
   {
    "id": "f69da34b0b58c0fd",
@@ -14,7 +14,36 @@
    "publishedAt": "2026-12-26T01:01:57.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق",
+    "summary": "ذكرت الصين مخاوفها من حدوث اضطراب اقتصادي عالمي نتيجة تشريع أمريكي يتعلق بالرقائق الإلكترونية.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:25.442Z"
+   }
+  },
+  {
+   "id": "c9f5a6d647be4da6",
+   "title": "فرّ والداه من الحرب وتعلّم فن الدفاع على يد الطليان.. حكاية البوسني الذي أبهر البريميرليغ",
+   "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%b7%d8%a7%d8%b1%d9%82-%d9%85%d8%ad%d8%b1%d9%85%d9%88%d9%81%d9%8a%d8%aa%d8%b4-%d9%84%d9%8a%d8%af%d8%b2-%d8%b3%d8%a7%d8%b3%d9%88%d9%84%d9%88?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:00:00.000Z",
+   "discoveredAt": "2026-12-26T01:33:21.988Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "قصة البوسني الهارب من الحرب ومهاراته الدفاعية في البريميرليغ",
+    "summary": "سردت الجزيرة قصة لاعب بوسني هرب من الحرب وتعلم فنون الدفاع مع إيطاليين، ثم أبهر فرق الدوري الإنجليزي.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:25.442Z"
+   }
   },
   {
    "id": "c684d0b1dbc9cabf",
@@ -27,7 +56,15 @@
    "publishedAt": "2026-12-25T21:52:53.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "حزب الله العراقي يشن هجوماً بطائرات مسيرة على الكويت",
+    "summary": "أفاد بي بي سي عربي أن حزب الله العراقي نفذ هجوماً باستخدام طائرات مسيرة استهدفت أهدافاً في الكويت.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:25.442Z"
+   }
   },
   {
    "id": "59f92f300b731e11",
@@ -40,7 +77,15 @@
    "publishedAt": "2026-12-25T21:51:27.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "السعودية تستهدف سفينة وقود في ميناء رأس عيسى باليمن والحوثيون يقتربون من تعز",
+    "summary": "ذكرت التقارير أن السعودية استهدفت سفينة وقود في ميناء رأس عيسى باليمن، بينما يقترب الحوثيون من السيطرة على تعز.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:36.053Z"
+   }
   },
   {
    "id": "b58f956c6d49e828",
@@ -53,7 +98,15 @@
    "publishedAt": "2026-12-25T21:48:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الجيش السوداني يتهم قوات الدعم السريع بشن هجوم من إثيوبيا",
+    "summary": "الجيش السوداني يوجه اتهامًا إلى قوات الدعم السريع بتنفيذ هجوم انطلق من إثيوبيا.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:36.053Z"
+   }
   },
   {
    "id": "2d9ab9057bd8f206",
@@ -66,7 +119,15 @@
    "publishedAt": "2026-12-25T21:42:35.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "من هو \"السيد أوروبا\" الذي افتقدته القارة؟",
+    "summary": "يتساءل العنوان عن هوية \"السيد أوروبا\" الذي افتقدته القارة.",
+    "section": "culture",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:36.053Z"
+   }
   },
   {
    "id": "09f591c24c845478",
@@ -105,7 +166,15 @@
    "publishedAt": "2026-12-25T21:04:20.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "صيغة مونترو واحتواء الصراع في مضيق هرمز",
+    "summary": "يتساءل الخبر عما إذا كانت صيغة مونترو قادرة على الحد من النزاع في مضيق هرمز.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "8b258d3477cf13a3",
@@ -118,7 +187,15 @@
    "publishedAt": "2026-12-25T20:33:02.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "عودة احتجاجات حزب الله إلى وسط بيروت",
+    "summary": "تستأنف حزب الله احتجاجاته في وسط بيروت بعد توقفها خلال عيد الميلاد.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "6cf9097fe5eea0a3",
@@ -131,7 +208,15 @@
    "publishedAt": "2026-12-25T20:32:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "تساؤل حول تجاهل ألمانيا لقرار لجنة أممية بشأن أم سورية وطفلتها",
+    "summary": "يتساءل الخبر ما إذا كانت ألمانيا تتغاضى عن قرار لجنة أممية يتعلق بأم سورية وطفلتها.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "dd726fa02e2db375",
@@ -144,7 +229,15 @@
    "publishedAt": "2026-12-25T20:29:22.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "ألغام مضيق هرمز تصيب أربع ناقلات نفط",
+    "summary": "أفادت الأنباء أن ألغامًا في مضيق هرمز أصابت أربع ناقلات نفط خلال يوم واحد.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "71b66543127cbbe9",
@@ -196,7 +289,15 @@
    "publishedAt": "2026-12-25T19:52:37.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "روسيا خارج موسكو والمدن الكبرى: بلد لا يعرفه العالم",
+    "summary": "العنوان يشير إلى أن روسيا تتجاوز موسكو والمدن الكبرى وتظل غير معروفة للعالم.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "9f7a49bea9599f59",
@@ -209,7 +310,15 @@
    "publishedAt": "2026-12-25T19:51:29.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "محبو هاري بوتر والنقاد يشاركون آرائهم حول المسلسل الجديد",
+    "summary": "العنوان يتحدث عن آراء محبي هاري بوتر والنقاد بشأن المسلسل التلفزيوني الجديد.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "75b88d463785036e",
@@ -222,7 +331,15 @@
    "publishedAt": "2026-12-25T19:29:36.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الهجرة غير النظامية تغير مسارها من المتوسط إلى الأطلسي",
+    "summary": "العنوان يطرح سؤالاً حول سبب تحول مسار الهجرة غير النظامية من البحر المتوسط إلى الأطلسي.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "685752596fe423b2",
@@ -235,7 +352,15 @@
    "publishedAt": "2026-12-25T19:19:49.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الملك تشارلز: لا يجب أن تحجب التكنولوجيا نور الإنسانية",
+    "summary": "في خطابه بمناسبة عيد الميلاد، يذكر الملك تشارلز ضرورة ألا تُحجب التكنولوجيا عن نور الإنسانية.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "bdb062bb3dbb4637",
