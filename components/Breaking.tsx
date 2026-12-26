@@ -7,8 +7,8 @@ import { breakingList, formatTime } from "@/lib/queries";
  * breaking label; with no editor on duty the default is the neutral heading, so
  * ordinary headlines are never dressed up as breaking news.
  */
-export default function Breaking() {
-  const items = breakingList(5);
+export default function Breaking({ exclude = [] }: { exclude?: string[] }) {
+  const items = breakingList(5, exclude);
   if (!items.length) return null;
 
   const flagged = items.filter((item) => item.section === "breaking");

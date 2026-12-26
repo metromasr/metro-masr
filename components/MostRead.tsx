@@ -5,8 +5,8 @@ import { asset } from "@/lib/asset";
 
 const numbers = ["١", "٢", "٣", "٤", "٥", "٦"];
 
-export default function MostRead() {
-  const items = mostRead(5);
+export default function MostRead({ exclude = [] }: { exclude?: string[] }) {
+  const items = mostRead(5, exclude);
   if (!items.length) return null;
   return (
     <section className="mostread-block">

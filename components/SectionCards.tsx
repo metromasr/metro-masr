@@ -10,8 +10,12 @@ const TRIPLE = [
   { slug: "tech", Icon: Chip },
 ];
 
-export default function SectionCards() {
-  const cards = TRIPLE.map((t) => ({ ...t, article: bySection(t.slug)[0] })).filter((c) => c.article);
+export default function SectionCards({ exclude = [] }: { exclude?: string[] }) {
+  const skip = new Set(exclude);
+  const cards = TRIPLE.flatMap((t) => {
+    const article = bySection(t.slug).find((a) => !skip.has(a.slug));
+    return article ? [{ ...t, article }] : [];
+  });
 
   if (!cards.length) return null;
   return (
