@@ -384,7 +384,7 @@ export default function AdminApp() {
         {error ? (
           <>
             <p className="adminerr">{error}</p>
-            <a className="ghbtn" href={oneTapHref} style={{ background: "#7d1216" }}>جرّب تاني</a>
+            <a className="ghbtn" href={oneTapHref} style={{ background: "#6d0603" }}>جرّب تاني</a>
           </>
         ) : null}
         <details className="ghalt">

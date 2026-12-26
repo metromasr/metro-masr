@@ -67,10 +67,19 @@ function promptFor(item) {
   const hits = [];
   for (const [ar, en] of Object.entries(WORDS)) {
     if (text.includes(ar) && !hits.includes(en)) hits.push(en);
-    if (hits.length >= 5) break;
+    if (hits.length >= 4) break;
   }
   const subject = hits.length ? hits.join(", ") : SECTION_EN[item.section] || "news";
-  return `${subject}, editorial illustration for a newspaper front page, flat shapes, muted cream paper and deep red palette, calm and serious, no text, no words, no letters, no logos, no watermark`;
+  // The style clause used to say "newspaper front page", and the model answered
+  // with a picture of a folded newspaper every time: five identical props with
+  // gibberish type on them. The subject leads now, the paper props are banned.
+  return (
+    `${subject}. ` +
+    "Editorial illustration for a serious daily newspaper: one clear scene, " +
+    "muted cream, sand and deep red palette, soft daylight, calm and sober, " +
+    "clean digital painting. No text, no letters, no words, no signs, no logos, " +
+    "no newspaper, no folded paper, no document, no frame."
+  );
 }
 
 function seedFor(id) {

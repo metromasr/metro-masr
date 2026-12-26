@@ -92,7 +92,7 @@ export default function MetroMap() {
                 y={st.y + st.dy}
                 fontSize="12"
                 textAnchor={st.anchor}
-                fill="#4b443a"
+                fill="#4b3735"
                 style={{ paintOrder: "stroke", stroke: "#fbf6ea", strokeWidth: 4, strokeLinejoin: "round" }}
               >
                 {st.label}

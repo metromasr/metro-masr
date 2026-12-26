@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#a01a1a",
+  themeColor: "#8a0b06",
 };
 
 export default function AdminPage() {
