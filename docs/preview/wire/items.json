@@ -28,7 +28,10 @@
     "at": "2026-12-26T08:00:38.965Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/c2b8a1a907f3de78.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a courthouse entrance with stone steps at midday. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "1d514e5f422696cb",
@@ -55,7 +58,10 @@
     "at": "2026-12-26T08:00:38.965Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/1d514e5f422696cb.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a city street at night with smoke rising in the distance. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "1fdb40ed0d9143ea",
