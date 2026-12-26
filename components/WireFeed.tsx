@@ -21,24 +21,33 @@ export default function WireFeed({
   slug,
   limit = 6,
   heading = "من المصادر",
+  exclude = [],
 }: {
   slug?: string;
   limit?: number;
   heading?: string;
+  /** stories already shown above, so the same headline never appears twice */
+  exclude?: string[];
 }) {
   const [items, setItems] = useState<WireItem[] | null>(null);
+  // Work out the site root from the address itself: the build-time base path is
+  // not always present in the browser bundle.
+  const [base] = useState(() =>
+    typeof window === "undefined"
+      ? SITE.basePath || ""
+      : SITE.basePath || (window.location.pathname.startsWith("/metro-masr") ? "/metro-masr/preview" : "")
+  );
 
   useEffect(() => {
     let alive = true;
-    // Work out the site root from the address itself: the build-time base path
-    // is not always present in the browser bundle.
-    const base = SITE.basePath || (window.location.pathname.startsWith("/metro-masr") ? "/metro-masr" : "");
     fetch(`${base}/wire/items.json`, { cache: "no-store" })
       .then((r) => r.json())
       .then((d) => {
         if (!alive) return;
         const all: WireItem[] = (d.items ?? []).filter((i: WireItem) => i.status === "approved");
-        const list = slug ? all.filter((i) => (i.section ?? i.ai?.section ?? "") === slug) : all;
+        const skip = new Set(exclude);
+        const list = (slug ? all.filter((i) => (i.section ?? i.ai?.section ?? "") === slug) : all)
+          .filter((i) => !skip.has(i.id));
         setItems(
           list
             .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""))
@@ -49,7 +58,7 @@ export default function WireFeed({
     return () => {
       alive = false;
     };
-  }, [slug, limit]);
+  }, [slug, limit, exclude.join(","), base]);
 
   if (!items || items.length === 0) return null;
 
@@ -61,7 +70,7 @@ export default function WireFeed({
       <ul>
         {items.map((it) => (
           <li key={it.id}>
-            <a href={it.url} target="_blank" rel="noopener noreferrer nofollow">
+            <a href={`${base}/news/${it.id}/`}>
               <b>{it.ai?.headline || it.title}</b>
             </a>
             <span className="src">{it.sourceName}</span>
