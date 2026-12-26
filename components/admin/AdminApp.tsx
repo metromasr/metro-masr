@@ -87,8 +87,27 @@ export default function AdminApp() {
     interval?: number;
     expires?: number;
   }>({ phase: "idle" });
+  const [oneTapHref, setOneTapHref] = useState(
+    "https://metro-masr-relay.netlify.app/.netlify/functions/start"
+  );
 
   useEffect(() => {
+    setOneTapHref(
+      "https://metro-masr-relay.netlify.app/.netlify/functions/start?back=" +
+        encodeURIComponent(window.location.origin + window.location.pathname)
+    );
+    // Back from the one-tap sign-in: the relay hands the token in the URL fragment.
+    if (window.location.hash.startsWith("#t=")) {
+      const t = window.location.hash.slice(3);
+      window.history.replaceState({}, "", window.location.pathname);
+      setBusy("connect");
+      finishSignIn(t).finally(() => setBusy(""));
+    }
+    const why = new URL(window.location.href).searchParams.get("signin");
+    if (why) {
+      window.history.replaceState({}, "", window.location.pathname);
+      setError("الدخول ماتمّش. جرّب تاني.");
+    }
     // read-only load first: the queue is public data, writes need the token
     loadAll("");
     const t = readToken();
@@ -120,34 +139,6 @@ export default function AdminApp() {
       setBusy("");
     }
   }
-
-  // Ask GitHub for a code as soon as the page opens, so the button is instant
-  // even on a slow phone connection. Failure here stays silent; the button retries.
-  useEffect(() => {
-    if (readToken()) return;
-    let alive = true;
-    startDevice()
-      .then((d) => {
-        if (!alive) return;
-        setFlow((f) =>
-          f.phase === "idle"
-            ? {
-                phase: "waiting",
-                code: d.user_code,
-                url: d.verification_uri_complete || d.verification_uri,
-                device: d.device_code,
-                interval: (d.interval || 5) * 1000,
-                expires: Date.now() + (d.expires_in || 900) * 1000,
-              }
-            : f
-        );
-      })
-      .catch(() => {});
-    return () => {
-      alive = false;
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
 
   async function beginSignIn() {
     setError("");
@@ -369,12 +360,17 @@ export default function AdminApp() {
     }
   }
 
+  const ghHref =
+    flow.url ||
+    "https://github.com/login/device" +
+      (flow.code ? `?user_code=${encodeURIComponent(flow.code)}` : "");
+
   function signInCard() {
     if (flow.phase === "waiting") {
       return (
         <div className="adminbox ghin">
           <p className="ghstep">١. افتح GitHub من الزر ده</p>
-          <a className="ghbtn" href={flow.url} target="_blank" rel="noreferrer">
+          <a className="ghbtn" href={ghHref}>
             افتح GitHub ووافق
           </a>
           <p className="ghstep">٢. لو طلب كود، اكتبه:</p>
@@ -388,12 +384,10 @@ export default function AdminApp() {
     return (
       <div className="adminbox ghin">
         <p className="ghstep">الدخول بحساب GitHub بتاع مترو مصر — دوسة واحدة، مفيش كود تكتبه.</p>
-        <button type="button" className="ghbtn" onClick={beginSignIn} disabled={flow.phase === "loading"}>
-          {flow.phase === "loading" ? "…" : "تسجيل الدخول بـ GitHub"}
-        </button>
+        <a className="ghbtn" href={oneTapHref}>تسجيل الدخول بـ GitHub</a>
         {error ? <p className="adminerr">{error}</p> : null}
         <details className="ghalt">
-          <summary>طريقة تانية (مفتاح)</summary>
+          <summary>طريقة تانية (كود)</summary>
           <form onSubmit={connect}>
             <label htmlFor="tok">مفتاح GitHub</label>
             <input
