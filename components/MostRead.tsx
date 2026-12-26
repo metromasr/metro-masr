@@ -18,7 +18,7 @@ export default function MostRead({ exclude = [] }: { exclude?: string[] }) {
         {items.map((item, i) => (
           <Link key={item.slug} href={`/news/${item.slug}/`} className="mr-item">
             <span className="num">{numbers[i]}</span>
-            {item.image ? <img src={asset(item.image)} alt={item.imageAlt || item.title} loading="lazy" /> : null}
+            {item.image ? <img src={asset(item.image)} alt="" loading="lazy" /> : null}
             <h4>
               {item.title}
               {item.titleRed ? ` ${item.titleRed}` : ""}
