@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T13:35:52.835Z",
+ "generatedAt": "2026-12-26T13:40:52.852Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 243,
+ "count": 250,
  "items": [
   {
    "id": "ab654003dcfaa124",
@@ -401,7 +401,18 @@
    "trust": 86,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "rewrite": {
+    "v": 1,
+    "headline": "بوسي تكشف عن أغنيتها الجديدة «هنكلم مين» وتثير حماس الجمهور",
+    "summary": "أطلقت بوسي مؤخرًا أغنيتها الجديدة «هنكلم مين»، ما يضيف إلى رصيدها الفني ويثير توقعات الجمهور حول تطور أسلوبها الموسيقي",
+    "paras": [
+     "أعلنت الفنانة بوسي عن إصدارة أغنيتها الجديدة التي حملت عنوان «هنكلم مين»، في خطوة أثارت حماس متابعيها على الساحة الموسيقية. وقد شاركت المتابعة الأولى للمقطوعة عبر حسابها الرقمي، لتكشف عن النغمة والإيقاع المميزين.",
+     "تُعد الأغنية إضافة جديدة إلى مسيرة بوسي الفنية، وتفتح بابًا لتجربة أسلوب مختلف قد يلامس أذواق الجمهور المتنوعة. ومن المتوقع أن يتفاعل المستمعون مع كلماتها العاطفية وإيقاعها الحيوي، ما يعزز حضورها في المشهد الغنائي"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T13:41:08.759Z"
+   }
   },
   {
    "id": "49d0feabc4a30c29",
@@ -3688,6 +3699,21 @@
    "imageFrom": "الجزيرة نت"
   },
   {
+   "id": "2d8c8b697da42865",
+   "title": "سعر كيلو الفراخ البيضاء الآن بعد الانخفاض الكبير.. أسعار الدواجن والبيض اليوم السبت 26-12-2026",
+   "url": "https://www.almasryalyoum.com/news/details/4448677",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "economy",
+   "language": "ar",
+   "publishedAt": "2026-12-26T01:18:18.000Z",
+   "discoveredAt": "2026-12-26T13:40:52.852Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "f69da34b0b58c0fd",
    "title": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
    "url": "https://www.bbc.com/arabic/articles/cwm22l6gp1zdo?at_medium=RSS&at_campaign=rss",
@@ -3745,6 +3771,21 @@
    "imageFrom": "بي بي سي عربي"
   },
   {
+   "id": "f700556a65a34283",
+   "title": "هو اللي كلمته بتمشي دايمًا؟ 4 علامات تكشف الطرف المسيطر في العلاقة العاطفية",
+   "url": "https://www.almasryalyoum.com/news/details/4448676",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-26T01:00:02.000Z",
+   "discoveredAt": "2026-12-26T13:40:52.852Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "5c507c83e448c6d8",
    "title": "بوكو حرام تباغت دورية لجيش تشاد وتوقع عشرات القتلى والجرحى",
    "url": "https://www.aljazeera.net/news/2026/12/26/%d9%85%d9%82%d8%aa%d9%84-24-%d8%ac%d9%86%d8%af%d9%8a%d8%a7-%d8%aa%d8%b4%d8%a7%d8%af%d9%8a%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-114-%d9%81%d9%8a-%d9%87%d8%ac%d9%88%d9%85?traffic_source=rss",
@@ -3786,6 +3827,81 @@
    ],
    "bodyFrom": "الجزيرة نت",
    "imageFrom": "الجزيرة نت"
+  },
+  {
+   "id": "b2b2692e171cb983",
+   "title": "«عامل النظافة أهم منكم» .. رسالة قوية من محمد عبدالمنعم للاعبين في مصر",
+   "url": "https://www.almasryalyoum.com/news/details/4448675",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-26T00:51:37.000Z",
+   "discoveredAt": "2026-12-26T13:40:52.852Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "e4b72ec19a770432",
+   "title": "أحمد أمين ينعى المخرج عبد العزيز السكري: «قدم الكثير من الأعمال المؤثرة»",
+   "url": "https://www.almasryalyoum.com/news/details/4448674",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-26T00:45:26.000Z",
+   "discoveredAt": "2026-12-26T13:40:52.852Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "7fc8fcf2826babb3",
+   "title": "عندما فقد العزاء معناه",
+   "url": "https://www.almasryalyoum.com/news/details/4448673",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-26T00:41:02.000Z",
+   "discoveredAt": "2026-12-26T13:40:52.852Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "dc616cfa5ef4c1c5",
+   "title": "تُرى أنت واحدًا منهم؟!",
+   "url": "https://www.almasryalyoum.com/news/details/4448672",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-26T00:39:55.000Z",
+   "discoveredAt": "2026-12-26T13:40:52.852Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "16730b797cbf68b2",
+   "title": "إضاءة جبل «أبو الهوا» فى أسوان بصورة «الكينج» محمد منير",
+   "url": "https://www.almasryalyoum.com/news/details/4448671",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "governorates",
+   "language": "ar",
+   "publishedAt": "2026-12-26T00:32:25.000Z",
+   "discoveredAt": "2026-12-26T13:40:52.852Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "806ef0bffaac9d23",
@@ -8744,16 +8860,16 @@
   }
  ],
  "rewriteRun": {
-  "at": "2026-12-26T13:36:03.625Z",
+  "at": "2026-12-26T13:41:00.144Z",
   "model": "openai/gpt-oss-120b",
   "queued": 20,
-  "done": 3,
-  "rejected": 2,
-  "failed": 2,
+  "done": 1,
+  "rejected": 4,
+  "failed": 1,
   "reasons": {
    "names an outlet: الوطن": 1,
    "copied wording": 1,
-   "http 400": 1,
+   "names an outlet: العربية": 2,
    "http 429": 1
   }
  }
