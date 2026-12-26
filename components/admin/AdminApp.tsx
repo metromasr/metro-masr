@@ -80,6 +80,8 @@ export default function AdminApp() {
   const [toast, setToast] = useState("");
 
   useEffect(() => {
+    // read-only load first: the queue is public data, writes need the token
+    loadAll("");
     const t = readToken();
     if (t) {
       setToken(t);
@@ -138,6 +140,7 @@ export default function AdminApp() {
     [items]
   );
 
+  const canWrite = Boolean(me);
   const shown = items.filter((i) =>
     filter === "all" ? true : filter === "pending" ? !i.status : i.status === filter
   );
@@ -262,7 +265,7 @@ export default function AdminApp() {
     }
   }
 
-  if (!me) {
+  if (!me && !itemsFile) {
     return (
       <div className="wrap adminwrap">
         <div className="pagehead">
@@ -316,6 +319,20 @@ export default function AdminApp() {
           خروج
         </button>
       </div>
+
+      {!canWrite ? (
+        <>
+          <p className="adminreadonly">وضع القراءة — الطابور معروض بدون تعديل. أدخل التوكن للتعديل والنشر.</p>
+          <form onSubmit={connect} className="adminbox" style={{ marginBottom: 12 }}>
+            <label htmlFor="tok2">توكن GitHub (fine-grained، Contents: Read and write على metro-masr)</label>
+            <input id="tok2" type="password" value={token} onChange={(e) => setToken(e.target.value)} placeholder="github_pat_..." autoComplete="off" dir="ltr" />
+            <button type="submit" disabled={!token.trim() || busy === "connect"}>
+              {busy === "connect" ? "جارٍ التحقق…" : "دخول"}
+            </button>
+            {error ? <p className="adminerr">{error}</p> : null}
+          </form>
+        </>
+      ) : null}
 
       <div className="tabs" style={{ margin: "12px 0" }}>
         <button type="button" aria-pressed={tab === "queue"} onClick={() => setTab("queue")}>
@@ -395,14 +412,14 @@ export default function AdminApp() {
                   {item.ai?.summary ? <p>{item.ai.summary}</p> : null}
                   <p className="adiorig">الأصل: {item.title}</p>
                   <div className="adirow">
-                    <button type="button" onClick={() => startEdit(item)}>
+                    <button type="button" onClick={() => startEdit(item)} disabled={!canWrite}>
                       تعديل العنوان
                     </button>
                     <button
                       type="button"
                       className="primary"
                       onClick={() => setStatus(item.id, "approved")}
-                      disabled={item.status === "approved" || busy === "save"}
+                      disabled={!canWrite || item.status === "approved" || busy === "save"}
                     >
                       نشر
                     </button>
@@ -410,7 +427,7 @@ export default function AdminApp() {
                       type="button"
                       className="danger"
                       onClick={() => setStatus(item.id, "rejected")}
-                      disabled={item.status === "rejected" || busy === "save"}
+                      disabled={!canWrite || item.status === "rejected" || busy === "save"}
                     >
                       رفض
                     </button>
@@ -444,7 +461,7 @@ export default function AdminApp() {
                   type="button"
                   className={s.enabled ? "danger" : "primary"}
                   onClick={() => toggleSource(s.id)}
-                  disabled={busy === "save"}
+                  disabled={!canWrite || busy === "save"}
                 >
                   {s.enabled ? "إيقاف" : "تشغيل"}
                 </button>
@@ -494,7 +511,7 @@ export default function AdminApp() {
               onChange={(e) => setNewSource({ ...newSource, note: e.target.value })}
               placeholder="حالة الشروط"
             />
-            <button type="submit" disabled={busy === "save"}>
+            <button type="submit" disabled={!canWrite || busy === "save"}>
               إضافة (موقوفًا)
             </button>
           </form>

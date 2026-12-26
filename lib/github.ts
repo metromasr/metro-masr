@@ -7,7 +7,7 @@ export const BRANCH = "main";
 
 function headers(token: string) {
   return {
-    authorization: `Bearer ${token}`,
+    ...(token ? { authorization: `Bearer ${token}` } : {}),
     accept: "application/vnd.github+json",
     "x-github-api-version": "2022-11-28",
   };
