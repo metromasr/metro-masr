@@ -25,7 +25,8 @@ function toArticle(story: Story): Article {
     imageAlt: `صورة توضيحية — ${sectionLabel(story.section)}`,
     imageCredit: story.imageCredit,
     tags: [],
-    body: [],
+    body: story.body,
+    bodyFrom: story.bodyFrom,
     source: story.source,
     url: story.url,
   };

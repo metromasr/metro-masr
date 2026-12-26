@@ -110,11 +110,35 @@ export default async function ArticlePage({ params }: Props) {
                 color: "var(--soft)",
               }}
             >
-              هذا العنوان منشور لدى <b style={{ color: "var(--ink)" }}>{article.source}</b>. نعرضه هنا
-              مع رابط مباشر إلى صفحته الأصلية، ولا نعيد نشر نص الخبر.
+              {article.body.length && article.bodyFrom ? (
+                <>
+                  النص الكامل أدناه منشور لدى{" "}
+                  <b style={{ color: "var(--ink)" }}>{article.bodyFrom}</b>، وننقله هنا مع رابط إلى
+                  صفحته الأصلية.
+                </>
+              ) : article.body.length ? (
+                <>
+                  النص أدناه من كتابة <b style={{ color: "var(--ink)" }}>مترو مصر</b> اعتمادًا على
+                  تقارير <b style={{ color: "var(--ink)" }}>{article.source}</b> ومصادر أخرى، مع رابط
+                  إلى صفحة المصدر الأصلية.
+                </>
+              ) : (
+                <>
+                  هذا العنوان منشور لدى <b style={{ color: "var(--ink)" }}>{article.source}</b>. نعرضه
+                  هنا مع رابط مباشر إلى صفحته الأصلية، ولا نعيد نشر نص الخبر.
+                </>
+              )}
             </div>
 
-            {article.dek ? (
+            {article.body.length ? (
+              <div className="prose">
+                {article.body.map((para, i) => (
+                  <p key={i} style={i === 0 ? { fontSize: 18, lineHeight: 2 } : undefined}>
+                    {para}
+                  </p>
+                ))}
+              </div>
+            ) : article.dek ? (
               <div className="prose">
                 <p style={{ fontSize: 17, lineHeight: 2 }}>{article.dek}</p>
               </div>

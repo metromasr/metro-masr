@@ -32,12 +32,14 @@ export default function MetroPage() {
           </div>
 
           <aside>
-            <div className="aside-card">
-              <h3>آخر أخبار المترو</h3>
-              {metro.map((a) => (
-                <ArticleCard key={a.slug} article={a} variant="slim" />
-              ))}
-            </div>
+            {metro.length ? (
+              <div className="aside-card">
+                <h3>آخر أخبار المترو</h3>
+                {metro.map((a) => (
+                  <ArticleCard key={a.slug} article={a} variant="slim" />
+                ))}
+              </div>
+            ) : null}
             <div className="aside-card">
               <h3>النقل والقطارات</h3>
               {transport.map((a) => (

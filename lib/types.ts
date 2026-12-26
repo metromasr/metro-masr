@@ -15,6 +15,7 @@ export type Article = {
   imageCredit: string;
   tags: string[];
   body: string[];
+  bodyFrom?: string;
   featured?: boolean;
   breaking?: boolean;
   /** The outlet the headline came from, and its own page. */

@@ -5,7 +5,7 @@ import ArticleCard from "@/components/ArticleCard";
 import SortableList from "@/components/SortableList";
 import WireFeed from "@/components/WireFeed";
 import { SECTIONS } from "@/lib/sections";
-import { bySection, toArabicDigits } from "@/lib/queries";
+import { bySection, mostRead, toArabicDigits } from "@/lib/queries";
 import { absolute } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -37,16 +37,25 @@ export default async function SectionPage({ params }: Props) {
   const section = SECTIONS.find((s) => s.slug === slug);
   if (!section) notFound();
 
-  const articles = bySection(slug);
+  // The urgent page is never empty: with nothing flagged it carries the newest
+  // stories, which is what a reader opening it expects to find.
+  const own = bySection(slug);
+  const articles = slug === "breaking" && own.length === 0 ? mostRead(20) : own;
   const [lead, ...rest] = articles;
+  // The urgent page keeps its red head only while it really carries flagged
+  // news; otherwise it is a plain "latest" page and says so.
+  const flagged = slug === "breaking" ? articles.filter((a) => a.section === "breaking").length : 1;
+  const headPlain = slug === "breaking" && flagged === 0;
+  const headLabel = headPlain ? "آخر الأخبار" : section.label;
+  const headDesc = headPlain ? "لا توجد أخبار عاجلة في هذه اللحظة — هذه أبرز الأخبار الأخيرة، الأحدث أولًا." : section.description;
 
   return (
     <Chrome>
       <div className="wrap">
-        <div className="pagehead">
+        <div className={`pagehead${headPlain ? " plain" : ""}`}>
           <div>
-            <h1>{section.label}</h1>
-            <p>{section.description}</p>
+            <h1>{headLabel}</h1>
+            <p>{headDesc}</p>
           </div>
           <span className="count">{toArabicDigits(articles.length)} خبرًا</span>
         </div>

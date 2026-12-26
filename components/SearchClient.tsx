@@ -61,7 +61,7 @@ export default function SearchClient({ stories }: { stories: Story[] }) {
 
       <div className="reslist">
         {results.map((story) => (
-          <a key={story.id} className="acard slim" href={`/news/${story.id}/`} style={{ textDecoration: "none" }}>
+          <Link key={story.id} className="acard slim" href={`/news/${story.id}/`} style={{ textDecoration: "none" }}>
             <div>
               <div className="meta">
                 <span className="kick">{sectionLabel(story.section)}</span>
@@ -71,7 +71,7 @@ export default function SearchClient({ stories }: { stories: Story[] }) {
               <h3>{story.headline}</h3>
               {story.summary ? <p>{story.summary}</p> : null}
             </div>
-          </a>
+          </Link>
         ))}
       </div>
     </>

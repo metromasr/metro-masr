@@ -30,6 +30,9 @@ jobs:
           AI_BATCH: "8"
         run: node scripts/collect.mjs
 
+      - name: Pull each story's article text from its source page
+        run: node scripts/extract-bodies.mjs
+
       - name: Commit changed JSON
         run: |
           git config user.name "metro-masr-bot"

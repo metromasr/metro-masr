@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Bolt, Facebook, Instagram, Tiktok, XSocial, Youtube } from "./icons";
 import TopMeta from "./TopMeta";
 import { breakingList } from "@/lib/queries";
@@ -18,9 +19,9 @@ export default function TopStrip() {
           </div>
         </div>
 
-        <a className="latest" href="/section/breaking/">
+        <Link className="latest" href="/section/breaking/">
           <Bolt size={11} /> أخبار عاجلة
-        </a>
+        </Link>
 
         <div className="soc">
           <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك"><Facebook /></a>

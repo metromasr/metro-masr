@@ -16,6 +16,10 @@ export type Story = {
   sourceTitle: string;
   /** Our one-line summary, only when the guards passed it. */
   summary: string | null;
+  /** The full article, one entry per paragraph. */
+  body: string[];
+  /** The outlet whose page the body text comes from, when it is theirs. */
+  bodyFrom: string;
   /** True when the headline/summary are our wording rather than the source title. */
   edited: boolean;
   url: string;
@@ -69,6 +73,13 @@ function toStory(item: RawItem): Story | null {
     headline: aiHeadline || sourceTitle,
     sourceTitle,
     summary: aiSummary || null,
+    body: (() => {
+      const raw = (item as { body?: unknown }).body;
+      if (Array.isArray(raw)) return raw.map((x) => clean(String(x))).filter(Boolean);
+      if (typeof raw === "string") return raw.split(/\n{2,}/).map((x) => clean(x)).filter(Boolean);
+      return [];
+    })(),
+    bodyFrom: clean((item as { bodyFrom?: unknown }).bodyFrom ? String((item as { bodyFrom?: unknown }).bodyFrom) : ""),
     edited: Boolean(aiHeadline || aiSummary),
     url,
     source: clean(item.sourceName) || "مصدر",
@@ -82,12 +93,9 @@ function toStory(item: RawItem): Story | null {
       // the collector stores a repo-relative path; the page needs a root-relative one
       return image.startsWith("/") ? image : `/${image}`;
     })(),
-    // anything generated must say so, including pictures labelled before the
-    // wording was corrected
-    imageCredit: (() => {
-      const credit = clean(item.imageCredit);
-      return !credit || credit === "صورة توضيحية" ? "صورة مولدة بالذكاء الاصطناعي" : credit;
-    })(),
+    // the picture belongs to the outlet it came from: say so, and say nothing
+    // when there is no picture
+    imageCredit: clean(item.imageCredit),
   };
 }
 

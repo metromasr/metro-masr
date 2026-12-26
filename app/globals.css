@@ -410,6 +410,9 @@ button { font-family: inherit; }
 .pagehead h1 { font-family: var(--font-almarai), sans-serif; font-weight: 800; font-size: clamp(21px, 2.4vw, 27px); margin: 0; line-height: 1.2; color: #fff; }
 .pagehead p { margin: 4px 0 0; color: rgba(255, 255, 255, 0.8); font-size: 12.5px; max-width: 62ch; }
 .pagehead .count { font-size: 12px; color: rgba(255, 255, 255, 0.86); white-space: nowrap; font-weight: 700; }
+/* A page head that must not carry the urgent red: ordinary headlines only. */
+.pagehead.plain { background: var(--ink); }
+.pagehead.plain h1 { color: var(--paper); }
 
 .tabs { display: flex; gap: 6px; }
 .tabs button {

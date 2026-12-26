@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useState } from "react";
 import { Mail } from "./icons";
 
@@ -18,7 +20,7 @@ export default function NewsletterBox() {
       {asked ? (
         <p className="ok">
           خدمة النشرة لسه مفتوحة. اكتب لنا على{" "}
-          <a href="/about/#contact">صفحة التواصل</a> وهنضيفك أول ما تفتح.
+          <Link href="/about/#contact">صفحة التواصل</Link> وهنضيفك أول ما تفتح.
         </p>
       ) : (
         <form
