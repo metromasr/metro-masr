@@ -24,6 +24,7 @@ export default function HomePage() {
 
         <div className="maincol">
           <LeadStory />
+          <WireFeed limit={10} heading="أحدث الأخبار من المصادر" />
           <SectionCards />
         </div>
 
