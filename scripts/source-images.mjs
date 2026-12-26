@@ -3,9 +3,12 @@
 // no usable source image stays without one.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, unlinkSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
 
-const FILE = "/tmp/mm/public/wire/items.json";
-const DIR = "/tmp/mm/public/wire/img/";
+const root = process.env.MM_ROOT || join(dirname(fileURLToPath(import.meta.url)), "..");
+const FILE = join(root, "public", "wire", "items.json");
+const DIR = join(root, "public", "wire", "img") + "/";
 mkdirSync(DIR, { recursive: true });
 const BUDGET = Number(process.env.BUDGET_MS || 100000);
 const started = Date.now();

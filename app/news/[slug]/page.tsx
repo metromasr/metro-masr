@@ -110,17 +110,11 @@ export default async function ArticlePage({ params }: Props) {
                 color: "var(--soft)",
               }}
             >
-              {article.body.length && article.bodyFrom ? (
+              {article.body.length ? (
                 <>
                   النص الكامل أدناه منشور لدى{" "}
-                  <b style={{ color: "var(--ink)" }}>{article.bodyFrom}</b>، وننقله هنا مع رابط إلى
-                  صفحته الأصلية.
-                </>
-              ) : article.body.length ? (
-                <>
-                  النص أدناه من كتابة <b style={{ color: "var(--ink)" }}>مترو مصر</b> اعتمادًا على
-                  تقارير <b style={{ color: "var(--ink)" }}>{article.source}</b> ومصادر أخرى، مع رابط
-                  إلى صفحة المصدر الأصلية.
+                  <b style={{ color: "var(--ink)" }}>{article.bodyFrom || article.source}</b>، وننقله
+                  هنا مع رابط إلى صفحته الأصلية.
                 </>
               ) : (
                 <>

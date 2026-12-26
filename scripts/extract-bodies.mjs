@@ -31,7 +31,14 @@ const decode = (s) =>
 const strip = (html) => decode(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 
 const NOISE =
-  /(اشترك|تابعنا|اقرأ أيضا|اقرأ أيضاً|شارك|تعليقات|cookie|الكوكيز|جميع الحقوق|حقوق النشر|إعلان|للإعلان|تحميل التطبيق|النشرة البريدية|©)/i;
+  /(اشترك|تابعنا|اقرأ أيضا|اقرأ أيضاً|اقرأ المزيد|شارك|تعليقات|cookie|الكوكيز|جميع الحقوق|حقوق النشر|إعلان|للإعلان|تحميل التطبيق|النشرة البريدية|©|وقت القراءة|المزيد من التفاصيل|الملخص|حفظ|رابط|متابعة|تتابع|1x|\d+:\d{2}|فيديو|شاهد|تصوير:)/i;
+
+const looksLikeProse = (p, title) => {
+  if (p.length < 70) return false;
+  if (NOISE.test(p)) return false;
+  if (title && (p.includes(title) || title.includes(p))) return false;
+  return /[.!؟:؛]/.test(p) || p.length > 140;
+};
 
 function fromJsonLd(html) {
   const blocks = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)];
@@ -53,7 +60,7 @@ function fromJsonLd(html) {
   return null;
 }
 
-function fromParagraphs(html) {
+function fromParagraphs(html, title, strict = true) {
   let scope = html;
   const article = html.match(/<article[\s\S]*?<\/article>/i);
   if (article) scope = article[0];
@@ -64,7 +71,8 @@ function fromParagraphs(html) {
   const paras = [...scope.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => strip(m[1]));
   const seen = new Set();
   return paras.filter((p) => {
-    if (p.length < 60 || NOISE.test(p) || seen.has(p)) return false;
+    if (seen.has(p)) return false;
+    if (strict ? !looksLikeProse(p, title) : p.length < 60 || NOISE.test(p)) return false;
     seen.add(p);
     return true;
   });
@@ -85,7 +93,8 @@ for (const item of items) {
     const html = await res.text();
     if (html.length < 800) throw new Error("short page");
     let body = fromJsonLd(html);
-    if (!body || body.length < 3) body = fromParagraphs(html);
+    if (!body || body.length < 3) body = fromParagraphs(html, item.title || "", true);
+    if (!body || body.length < 2) body = fromParagraphs(html, item.title || "", false);
     if (!body || body.length < 2) throw new Error("no body");
     item.body = body.slice(0, 40);
     item.bodyFrom = item.sourceName || "";

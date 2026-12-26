@@ -30,6 +30,9 @@ jobs:
           AI_BATCH: "8"
         run: node scripts/collect.mjs
 
+      - name: Take each story's picture from its source page
+        run: node scripts/source-images.mjs
+
       - name: Pull each story's article text from its source page
         run: node scripts/extract-bodies.mjs
 
