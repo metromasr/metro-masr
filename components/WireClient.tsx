@@ -119,9 +119,7 @@ export default function WireClient() {
           <a
             key={item.id}
             className="acard slim"
-            href={item.url}
-            target="_blank"
-            rel="noopener noreferrer nofollow"
+            href={`/news/${item.id}/`}
             style={{ textDecoration: "none" }}
           >
             <div
