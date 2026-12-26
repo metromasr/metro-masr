@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { asset } from "@/lib/asset";
 
 export default function Masthead() {
@@ -14,9 +15,9 @@ export default function Masthead() {
           </div>
 
           <div className="brand">
-            <div className="brandname">
+            <Link href="/" className="brandname" aria-label="مترو مصر — الصفحة الرئيسية">
               مترو <span className="red">مصر</span>
-            </div>
+            </Link>
             <div className="latin">METRO EGYPT</div>
             <div className="tagline">
               <i />

@@ -157,6 +157,7 @@ button { font-family: inherit; }
 }
 .brand { text-align: center; padding: 2px 0 0; }
 .brand .brandname {
+  display: block; text-decoration: none; color: inherit;
   font-family: var(--font-amiri), serif;
   font-weight: 700;
   font-size: clamp(58px, 7.6vw, 104px);
@@ -367,7 +368,8 @@ button { font-family: inherit; }
   .mast .art { display: none; }
   .mast .grid3 { grid-template-columns: 1fr; gap: 8px; }
   .pulse, .motto { display: none; }
-  .brand .brandname { font-size: clamp(54px, 15vw, 76px); }
+  .brand .brandname {
+  display: block; text-decoration: none; color: inherit; font-size: clamp(54px, 15vw, 76px); }
   .nav .search { display: none; }
   .nav a { padding: 0 11px; font-size: 12.5px; }
 }
