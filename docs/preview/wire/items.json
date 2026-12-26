@@ -118,7 +118,10 @@
     "at": "2026-12-26T07:07:09.426Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/59c8c42eaed8fb64.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "an empty government press podium with microphones in a hall. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "36886edd44de93f7",
@@ -145,7 +148,10 @@
     "at": "2026-12-26T07:07:09.426Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/36886edd44de93f7.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a parliamentary chamber with rows of empty wooden benches. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "04ff45c4c0940dab",
@@ -175,7 +181,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/34379e032ba146b9.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "students in a bright modern lecture hall seen from the back. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "d6d9b7330921579a",
