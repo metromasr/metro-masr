@@ -1,8 +1,62 @@
 {
- "generatedAt": "2026-12-26T07:07:05.904Z",
+ "generatedAt": "2026-12-26T08:00:36.261Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 128,
+ "count": 137,
  "items": [
+  {
+   "id": "c2b8a1a907f3de78",
+   "title": "تونس: القضاء يقرر تخفيف عقوبة السجن بحق رئيس سابق لهيئة مكافحة الفساد",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261226-%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A8%D8%AD%D9%82-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B3%D8%A7%D8%A8%D9%82-%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
+   "sourceId": "france24ar",
+   "sourceName": "فرانس ٢٤ عربي",
+   "section": "politics",
+   "language": "ar",
+   "publishedAt": "2026-12-26T07:37:08.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 92,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "تخفيف عقوبة سجن رئيس هيئة مكافحة الفساد السابق في تونس",
+    "summary": "أصدر القضاء التونسي قرارًا بتخفيف العقوبة السجنية المفروضة على الرئيس السابق للهيئة.",
+    "section": "politics",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:00:38.965Z"
+   },
+   "status": "approved",
+   "auto": true
+  },
+  {
+   "id": "1d514e5f422696cb",
+   "title": "الحرب في أوكرانيا: صواريخ روسية تضرب كييف بعد انتهاء هدنة عيد الميلاد",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261226-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D8%B6%D8%B1%D8%A8-%D9%83%D9%8A%D9%8A%D9%81-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+   "sourceId": "france24ar",
+   "sourceName": "فرانس ٢٤ عربي",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T07:17:51.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 92,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "صواريخ روسية تضرب كييف بعد انتهاء هدنة عيد الميلاد",
+    "summary": "صواريخ من الجانب الروسي استهدفت العاصمة الأوكرانية كييف عقب انتهاء وقف إطلاق النار بمناسبة عيد الميلاد.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:00:38.965Z"
+   },
+   "status": "approved",
+   "auto": true
+  },
   {
    "id": "1fdb40ed0d9143ea",
    "title": "DW تتحقق: أخبار زائفة انتشرت على نطاق واسع في 2026.. هل صدّقتها؟",
@@ -32,6 +86,127 @@
    "image": "/wire/img/1fdb40ed0d9143ea.jpg",
    "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
    "imagePrompt": "a person seen from behind looking at a glowing phone in a dim room. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+  },
+  {
+   "id": "233ae9fe29bd7cc2",
+   "title": "كتائب حزب الله العراقية تتبنّى هجوما على الكويت وغارة تستهدف سفينة في ميناء يمني",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D9%86%D9%91%D9%89-%D9%87%D8%AC%D9%88%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D9%81%D9%8A-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%8A%D9%85%D9%86%D9%8A",
+   "sourceId": "france24ar",
+   "sourceName": "فرانس ٢٤ عربي",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T06:26:07.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 92,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": false,
+    "why": "claims"
+   },
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "007f4709e523e547",
+   "title": "رصد سفينة حربية أمريكية قبالة كوبا وتزايد المخاوف من عملية عسكرية",
+   "url": "https://www.aljazeera.net/news/2026/12/26/%d8%b1%d8%b5%d8%af-%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%ad%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b3%d9%88%d8%a7%d8%ad%d9%84?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:16:44.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "89e91ab470a15c9b",
+   "title": "آيزنكوت وليبرمان يحددان مهلة لتفكيك حماس وتقديرات بتجدد القتال في غزة",
+   "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%88%d9%84%d9%8a%d8%a8%d8%b1%d9%85%d8%a7%d9%86?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:16:41.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "883bbb89286aa168",
+   "title": "من نقاط التفتيش إلى قصر معاشيق.. كيف غيّر الحوثيون المشهد الأمني بعدن؟",
+   "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%85%d9%86-%d9%86%d9%82%d8%a7%d8%b7-%d8%a7%d9%84%d8%aa%d9%81%d8%aa%d9%8a%d8%b4-%d8%a5%d9%84%d9%89-%d9%82%d8%b5%d8%b1-%d9%85%d8%b9%d8%a7%d8%b4%d9%8a%d9%82-%d9%83%d9%8a%d9%81?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:16:30.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "729585c98b10f589",
+   "title": "أياكس يدرس إعادة شتيغن إلى برشلونة",
+   "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a3%d9%8a%d8%a7%d9%83%d8%b3-%d9%8a%d8%af%d8%b1%d8%b3-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-%d8%b4%d8%aa%d9%8a%d8%ba%d9%86-%d8%a5%d9%84%d9%89-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "sports",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:05:36.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "83202654b132a474",
+   "title": "أكبر 10 مصدرين لأجزاء الطائرات في العالم.. ما موقع العرب؟",
+   "url": "https://www.aljazeera.net/ebusiness/2026/12/26/%d8%a3%d9%83%d8%a8%d8%b1-10-%d9%85%d8%b5%d8%af%d8%b1%d9%8a%d9%86-%d9%84%d8%a3%d8%ac%d8%b2%d8%a7%d8%a1-%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:00:00.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "076d1d109ca0954b",
+   "title": "ما وراء غلاء المعيشة.. لماذا يغيب الفقر عن التغطية الإعلامية في أمريكا؟",
+   "url": "https://www.aljazeera.net/media/2026/12/26/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%ba%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%b9%d9%8a%d8%b4%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ba%d9%8a%d8%a8-%d8%a7%d9%84%d9%81%d9%82%d8%b1?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T03:53:33.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "غياب الفقر عن تغطية الإعلام الأمريكي رغم غلاء المعيشة",
+    "summary": "تناقش المقالة سبب عدم تغطية الإعلام الأمريكي لقضايا الفقر رغم ارتفاع تكاليف المعيشة.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:00:40.403Z"
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "9b6793e32a685118",
@@ -169,7 +344,19 @@
    "auto": false,
    "image": "wire/img/04ff45c4c0940dab.jpg",
    "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "مقتل المقاوم الجزائري الشريف بوبغلة",
+    "summary": "تتحدث القصة عن مقاوم جزائري يُدعى الشريف بوبغلة توفي مرتين ثم قُتل على يد خائن.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:00:40.403Z"
+   }
   },
   {
    "id": "34379e032ba146b9",
@@ -187,7 +374,19 @@
    "auto": false,
    "image": "wire/img/34379e032ba146b9.jpg",
    "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, china, africa. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "imagePrompt": "a distant city skyline across water at dusk, china, africa. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "الصين تجذب عقول أفريقيا ببرامج تربط الدراسة بالعمل",
+    "summary": "تستعرض الصين برامج تهدف إلى ربط الدراسة بالعمل لجذب الشباب الأفارقة.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:00:40.403Z"
+   }
   },
   {
    "id": "d6d9b7330921579a",
@@ -1002,7 +1201,19 @@
    "auto": false,
    "image": "wire/img/95eb58d540c53fab.jpg",
    "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a container port with cranes and ships at dawn. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "imagePrompt": "a container port with cranes and ships at dawn. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "خمسة تحديات اقتصادية تواجه العالم في 2027",
+    "summary": "تحدد المقالة خمس قضايا اقتصادية قد تؤثر على العالم بحلول عام 2027.",
+    "section": "economy",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:00:40.403Z"
+   }
   },
   {
    "id": "9c8c348279c69e0b",
@@ -2117,6 +2328,21 @@
    "auto": false
   },
   {
+   "id": "c96177feeed4e011",
+   "title": "تصعيد حدودي جديد بين السودان وإثيوبيا ومخاوف من اتساع دائرة الصراع",
+   "url": "https://www.dw.com/ar/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AD%D8%AF%D9%88%D8%AF%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%A7%D8%AA%D8%B3%D8%A7%D8%B9-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9/live-80290907?maca=ara-rss-ar-all-1125-rdf",
+   "sourceId": "dwarabic",
+   "sourceName": "DW عربية",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-24T07:55:00.000Z",
+   "discoveredAt": "2026-12-26T08:00:36.261Z",
+   "trust": 89,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "d61bfb670429c704",
    "title": "صفحة جديدة ـ اتصالات تجمع زعيما الكونغرس المقبلين بآيزنكوت",
    "url": "https://www.dw.com/ar/%D8%B5%D9%81%D8%AD%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%80-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AC%D9%85%D8%B9-%D8%B2%D8%B9%D9%8A%D9%85%D8%A7-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D9%8A%D9%86-%D8%A8%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA/live-80290907?maca=ara-rss-ar-all-1125-rdf",
@@ -2605,21 +2831,6 @@
    "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-17T14:48:18.000Z",
-   "discoveredAt": "2026-12-26T01:13:22.231Z",
-   "trust": 90,
-   "licenceStatus": "aggregation-only",
-   "status": "approved",
-   "auto": false
-  },
-  {
-   "id": "6c803fe4d24f9ee4",
-   "title": "تحليل: هل تقود التطورات في السودان إلى مواجهة عسكرية بين مصر وإثيوبيا؟",
-   "url": "https://www.bbc.com/arabic/articles/c85y1vxvp2g6o?at_medium=RSS&at_campaign=rss",
-   "sourceId": "bbcarabic",
-   "sourceName": "بي بي سي عربي",
-   "section": "masr",
-   "language": "ar",
-   "publishedAt": "2026-12-12T07:36:51.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
    "licenceStatus": "aggregation-only",
