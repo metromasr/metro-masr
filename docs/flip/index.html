@@ -299,7 +299,7 @@
     culture: "ثقافة وفن", misc: "منوعات", transport: "النقل والمواصلات", metro: "مترو الأنفاق",
   };
 
-  const PER_PAGE = 4;
+  const PER_PAGE = 5;
   let pages = [];
   let index = 0;
   let turning = false;
@@ -321,7 +321,7 @@
         ${lead ? storyHTML(lead, true) : ""}
         <div class="rest">${rest.map((s) => storyHTML(s, false)).join("")}</div>
       </div>
-      <div class="pf"><b>مترو مصر .. دائمًا معك</b><span class="n">${ar(pageIndex + 1)} / ${ar(total)}</span></div>
+      <div class="pf"><b>مترو مصر .. دائمًا معك</b><span class="n">صفحة ${ar(pageIndex + 1)} من ${ar(total)}</span></div>
     </div>`;
   }
 
@@ -333,7 +333,7 @@
     const total = pages.length;
     leaf.innerHTML = leafHTML(pages[index], index, total);
     stack.innerHTML = index + 1 < total ? pageHTML(pages[index + 1], index + 1, total) : "";
-    counter.textContent = `${ar(index + 1)} / ${ar(total)}`;
+    counter.textContent = `صفحة ${ar(index + 1)} من ${ar(total)}`;
     btnPrev.disabled = index === 0;
     btnNext.disabled = index >= total - 1;
   }
