@@ -1,92 +1,92 @@
 {
-  "version": 1,
-  "updated": "2026-12-26",
-  "policy": {
-    "mode": "headline-link-only",
-    "allowBody": false,
-    "allowExcerpt": false,
-    "note": "يُسجَّل لكل مصدر ترخيصه وحدود الاستخدام. لا يُخزَّن أو يُنشر أي نص من نص الخبر؛ العنوان ورابط المصدر وتاريخ النشر فقط. وجود RSS لا يعني السماح بإعادة النشر."
+ "version": 1,
+ "updated": "2026-12-26",
+ "policy": {
+  "mode": "headline-link-only",
+  "allowBody": false,
+  "allowExcerpt": false,
+  "note": "يُسجَّل لكل مصدر ترخيصه وحدود الاستخدام. لا يُخزَّن أو يُنشر أي نص من نص الخبر؛ العنوان ورابط المصدر وتاريخ النشر فقط. وجود RSS لا يعني السماح بإعادة النشر."
+ },
+ "sources": [
+  {
+   "id": "madamasr",
+   "name": "مدى مصر",
+   "homepage": "https://www.madamasr.com/",
+   "feed": "https://www.madamasr.com/ar/feed/",
+   "termsUrl": "https://www.madamasr.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 78,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS متاحة للقراءة. لا يوجد إذن صريح مؤكد بإعادة النشر؛ لذلك العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true
   },
-  "sources": [
-    {
-      "id": "madamasr",
-      "name": "مدى مصر",
-      "homepage": "https://www.madamasr.com/",
-      "feed": "https://www.madamasr.com/ar/feed/",
-      "termsUrl": "https://www.madamasr.com/",
-      "language": "ar",
-      "section": "masr",
-      "trust": 78,
-      "licence": {
-        "status": "aggregation-only",
-        "note": "تغذية RSS متاحة للقراءة. لا يوجد إذن صريح مؤكد بإعادة النشر؛ لذلك العنوان والرابط فقط.",
-        "checked": "2026-12-26"
-      },
-      "enabled": true
-    },
-    {
-      "id": "bbcarabic",
-      "name": "بي بي سي عربي",
-      "homepage": "https://www.bbc.com/arabic",
-      "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-      "termsUrl": "https://www.bbc.co.uk/usingthebbc/terms/",
-      "language": "ar",
-      "section": "world",
-      "trust": 85,
-      "licence": {
-        "status": "aggregation-only",
-        "note": "شروط بي بي سي تمنع إعادة نشر المحتوى؛ يُستخدم العنوان والرابط فقط مع الإحالة.",
-        "checked": "2026-12-26"
-      },
-      "enabled": true
-    },
-    {
-      "id": "aljazeera",
-      "name": "الجزيرة نت",
-      "homepage": "https://www.aljazeera.net/",
-      "feed": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
-      "termsUrl": "https://www.aljazeera.net/terms-of-use",
-      "language": "ar",
-      "section": "world",
-      "trust": 80,
-      "licence": {
-        "status": "aggregation-only",
-        "note": "شروط الاستخدام تحفظ حقوق النشر؛ العنوان والرابط فقط.",
-        "checked": "2026-12-26"
-      },
-      "enabled": true
-    },
-    {
-      "id": "france24ar",
-      "name": "فرانس ٢٤ عربي",
-      "homepage": "https://www.france24.com/ar/",
-      "feed": "https://www.france24.com/ar/rss",
-      "termsUrl": "https://www.france24.com/ar/mentions-legales",
-      "language": "ar",
-      "section": "world",
-      "trust": 82,
-      "licence": {
-        "status": "aggregation-only",
-        "note": "تغذية RSS للإحالة؛ لا يُعاد نشر النص.",
-        "checked": "2026-12-26"
-      },
-      "enabled": true
-    },
-    {
-      "id": "dwarabic",
-      "name": "DW عربية",
-      "homepage": "https://www.dw.com/ar/",
-      "feed": "https://rss.dw.com/rdf/rss-ar-all",
-      "termsUrl": "https://www.dw.com/ar/legal-notice/t-37140976",
-      "language": "ar",
-      "section": "world",
-      "trust": 84,
-      "licence": {
-        "status": "aggregation-only",
-        "note": "RSS متاح؛ يُستخدم للاكتشاف والإحالة فقط.",
-        "checked": "2026-12-26"
-      },
-      "enabled": true
-    }
-  ]
+  {
+   "id": "bbcarabic",
+   "name": "بي بي سي عربي",
+   "homepage": "https://www.bbc.com/arabic",
+   "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+   "termsUrl": "https://www.bbc.co.uk/usingthebbc/terms/",
+   "language": "ar",
+   "section": "world",
+   "trust": 85,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "شروط بي بي سي تمنع إعادة نشر المحتوى؛ يُستخدم العنوان والرابط فقط مع الإحالة.",
+    "checked": "2026-12-26"
+   },
+   "enabled": false
+  },
+  {
+   "id": "aljazeera",
+   "name": "الجزيرة نت",
+   "homepage": "https://www.aljazeera.net/",
+   "feed": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+   "termsUrl": "https://www.aljazeera.net/terms-of-use",
+   "language": "ar",
+   "section": "world",
+   "trust": 80,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "شروط الاستخدام تحفظ حقوق النشر؛ العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true
+  },
+  {
+   "id": "france24ar",
+   "name": "فرانس ٢٤ عربي",
+   "homepage": "https://www.france24.com/ar/",
+   "feed": "https://www.france24.com/ar/rss",
+   "termsUrl": "https://www.france24.com/ar/mentions-legales",
+   "language": "ar",
+   "section": "world",
+   "trust": 82,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS للإحالة؛ لا يُعاد نشر النص.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true
+  },
+  {
+   "id": "dwarabic",
+   "name": "DW عربية",
+   "homepage": "https://www.dw.com/ar/",
+   "feed": "https://rss.dw.com/rdf/rss-ar-all",
+   "termsUrl": "https://www.dw.com/ar/legal-notice/t-37140976",
+   "language": "ar",
+   "section": "world",
+   "trust": 84,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "RSS متاح؛ يُستخدم للاكتشاف والإحالة فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true
+  }
+ ]
 }
