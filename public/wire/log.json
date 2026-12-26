@@ -1,6 +1,57 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-26T11:14:10.463Z",
+   "sources": [
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 0
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 21
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 4
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 50,
+     "kept": 4
+    }
+   ],
+   "added": 29,
+   "duplicates": 66,
+   "rejected": 14,
+   "ai": {
+    "model": "openai/gpt-oss-120b",
+    "queued": 12,
+    "ok": 7,
+    "failed": 0,
+    "rejected": 0,
+    "missing": 5
+   },
+   "auto": {
+    "published": 29,
+    "held": 0,
+    "human": 1
+   },
+   "finishedAt": "2026-12-26T11:14:15.300Z",
+   "total": 176
+  },
+  {
    "startedAt": "2026-12-26T07:07:05.904Z",
    "sources": [
     {
@@ -544,7 +595,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-26T07:07:05.904Z",
+  "startedAt": "2026-12-26T11:14:10.463Z",
   "sources": [
    {
     "id": "madamasr",
@@ -558,40 +609,40 @@
     "name": "الجزيرة نت",
     "ok": true,
     "fetched": 25,
-    "kept": 6
+    "kept": 21
    },
    {
     "id": "france24ar",
     "name": "فرانس ٢٤ عربي",
     "ok": true,
     "fetched": 24,
-    "kept": 0
+    "kept": 4
    },
    {
     "id": "dwarabic",
     "name": "DW عربية",
     "ok": true,
-    "fetched": 48,
-    "kept": 2
+    "fetched": 50,
+    "kept": 4
    }
   ],
-  "added": 8,
-  "duplicates": 83,
-  "rejected": 16,
+  "added": 29,
+  "duplicates": 66,
+  "rejected": 14,
   "ai": {
    "model": "openai/gpt-oss-120b",
    "queued": 12,
    "ok": 7,
    "failed": 0,
-   "rejected": 2,
-   "missing": 3
+   "rejected": 0,
+   "missing": 5
   },
   "auto": {
-   "published": 8,
+   "published": 29,
    "held": 0,
    "human": 1
   },
-  "finishedAt": "2026-12-26T07:07:10.726Z",
-  "total": 128
+  "finishedAt": "2026-12-26T11:14:15.300Z",
+  "total": 176
  }
 }
