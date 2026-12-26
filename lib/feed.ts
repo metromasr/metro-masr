@@ -1,0 +1,185 @@
+import fs from "node:fs";
+import path from "node:path";
+import { SECTION_MAP, isSectionSlug, type SectionSlug } from "./sections";
+import { normalizeArabic } from "./format";
+
+/**
+ * The site's newsroom data: the headlines the collector stores in
+ * public/wire/items.json. Only approved items reach a page; a rejected item
+ * stays out even if the collector sees it again.
+ */
+export type Story = {
+  id: string;
+  /** Our headline: the editor's wording when it passed the guards, otherwise the source title. */
+  headline: string;
+  /** The headline exactly as the source published it. */
+  sourceTitle: string;
+  /** Our one-line summary, only when the guards passed it. */
+  summary: string | null;
+  /** True when the headline/summary are our wording rather than the source title. */
+  edited: boolean;
+  url: string;
+  source: string;
+  sourceId: string;
+  section: SectionSlug;
+  publishedAt: string;
+  trust: number;
+};
+
+type RawItem = {
+  id?: string;
+  title?: string;
+  url?: string;
+  sourceId?: string;
+  sourceName?: string;
+  section?: string;
+  publishedAt?: string | null;
+  discoveredAt?: string;
+  trust?: number;
+  status?: string;
+  ai?: { headline?: string; summary?: string; section?: string } | null;
+};
+
+const FILE = path.join(process.cwd(), "public", "wire", "items.json");
+
+function clean(value: unknown): string {
+  return typeof value === "string" ? value.replace(/\s+/g, " ").trim() : "";
+}
+
+function toStory(item: RawItem): Story | null {
+  const id = clean(item.id);
+  const sourceTitle = clean(item.title);
+  const url = clean(item.url);
+  if (!id || !sourceTitle || !url) return null;
+
+  const aiHeadline = clean(item.ai?.headline);
+  const aiSummary = clean(item.ai?.summary);
+  const section = clean(item.section) || clean(item.ai?.section);
+
+  const publishedAt = clean(item.publishedAt) || clean(item.discoveredAt);
+  if (!publishedAt) return null;
+
+  return {
+    id,
+    headline: aiHeadline || sourceTitle,
+    sourceTitle,
+    summary: aiSummary || null,
+    edited: Boolean(aiHeadline || aiSummary),
+    url,
+    source: clean(item.sourceName) || "مصدر",
+    sourceId: clean(item.sourceId),
+    section: (isSectionSlug(section) ? section : "misc") as SectionSlug,
+    publishedAt,
+    trust: typeof item.trust === "number" ? item.trust : 0,
+  };
+}
+
+function load(): Story[] {
+  let raw: unknown;
+  try {
+    raw = JSON.parse(fs.readFileSync(FILE, "utf8"));
+  } catch {
+    return [];
+  }
+  const items: RawItem[] = Array.isArray(raw)
+    ? (raw as RawItem[])
+    : ((raw as { items?: RawItem[] })?.items ?? []);
+
+  const seen = new Set<string>();
+  const stories: Story[] = [];
+  for (const item of items) {
+    if (item?.status !== "approved") continue;
+    const story = toStory(item);
+    if (!story || seen.has(story.id)) continue;
+    seen.add(story.id);
+    stories.push(story);
+  }
+  return stories.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+}
+
+const STORIES = load();
+
+export function allStories(): Story[] {
+  return STORIES;
+}
+
+export function storyCount() {
+  return STORIES.length;
+}
+
+export function getStory(id: string): Story | undefined {
+  return STORIES.find((s) => s.id === id);
+}
+
+export function bySection(slug: string): Story[] {
+  return STORIES.filter((s) => s.section === slug);
+}
+
+export function latest(limit: number, excludeIds: string[] = []): Story[] {
+  const skip = new Set(excludeIds);
+  return STORIES.filter((s) => !skip.has(s.id)).slice(0, limit);
+}
+
+/** Sections that actually have something to show, most-filled first. */
+export function sectionsWithStories() {
+  return Object.values(SECTION_MAP)
+    .map((section) => ({ section, stories: bySection(section.slug) }))
+    .filter((entry) => entry.stories.length > 0)
+    .sort((a, b) => b.stories.length - a.stories.length);
+}
+
+export function sectionCounts(): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const s of STORIES) counts[s.section] = (counts[s.section] ?? 0) + 1;
+  return counts;
+}
+
+export function sources() {
+  const map = new Map<string, { name: string; id: string; count: number }>();
+  for (const s of STORIES) {
+    const entry = map.get(s.source) ?? { name: s.source, id: s.sourceId, count: 0 };
+    entry.count += 1;
+    map.set(s.source, entry);
+  }
+  return [...map.values()].sort((a, b) => b.count - a.count);
+}
+
+export function related(story: Story, limit = 4): Story[] {
+  const same = STORIES.filter((s) => s.section === story.section && s.id !== story.id);
+  const rest = STORIES.filter((s) => s.section !== story.section && s.id !== story.id);
+  return [...same, ...rest].slice(0, limit);
+}
+
+export function search(query: string, limit = 40): Story[] {
+  const q = normalizeArabic(query);
+  if (!q) return [];
+  const words = q.split(/\s+/).filter(Boolean);
+  const scored = STORIES.map((story) => {
+    const hay = normalizeArabic(
+      [story.headline, story.sourceTitle, story.summary ?? "", story.source].join(" ")
+    );
+    let score = 0;
+    for (const word of words) {
+      if (!hay.includes(word)) continue;
+      score += 1;
+      if (normalizeArabic(story.headline).includes(word)) score += 3;
+      if (normalizeArabic(story.source).includes(word)) score += 1;
+    }
+    return { story, score };
+  });
+  return scored
+    .filter((s) => s.score > 0)
+    .sort((a, b) => b.score - a.score || b.story.publishedAt.localeCompare(a.story.publishedAt))
+    .slice(0, limit)
+    .map((s) => s.story);
+}
+
+/** Items that arrived in the last 24 hours: the closest thing we have to "عاجل". */
+export function freshStories(hours = 24): Story[] {
+  const since = Date.now() - hours * 3600 * 1000;
+  return STORIES.filter((s) => new Date(s.publishedAt).getTime() >= since);
+}
+
+export function newestStamp(): string | null {
+  return STORIES[0]?.publishedAt ?? null;
+}

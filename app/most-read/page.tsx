@@ -1,50 +1,53 @@
 import type { Metadata } from "next";
-import Chrome from "@/components/Chrome";
 import Link from "next/link";
-import { mostRead, toArabicDigits } from "@/lib/queries";
-import { sectionLabel } from "@/lib/sections";
-import { formatDate } from "@/lib/queries";
+import Chrome from "@/components/Chrome";
+import StoryRow from "@/components/StoryRow";
+import { RailAbout, RailSections } from "@/components/Rail";
+import { allStories } from "@/lib/feed";
+import { toArabicDigits } from "@/lib/format";
 import { absolute } from "@/lib/site";
-import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
-  title: "الأكثر قراءة | مترو مصر",
-  description: "الأخبار الأكثر قراءة على مترو مصر.",
+  title: "أحدث الأخبار | مترو مصر",
+  description: "كل الأخبار المنشورة على مترو مصر، مرتبة من الأحدث إلى الأقدم.",
   alternates: { canonical: absolute("/most-read/") },
 };
 
-export default function MostReadPage() {
-  const items = mostRead(10);
+export default function LatestPage() {
+  const stories = allStories();
+
   return (
     <Chrome>
-      <div className="wrap" style={{ paddingBottom: 30 }}>
+      <div className="wrap" id="main">
+        <nav className="crumbs" aria-label="مسار التنقل">
+          <Link href="/">الرئيسية</Link>
+          <span className="sep">/</span>
+          <span>أحدث الأخبار</span>
+        </nav>
+
         <div className="pagehead">
           <div>
-            <h1>الأكثر قراءة</h1>
-            <p>الأخبار التي يتابعها القراء أكثر من غيرها.</p>
+            <div className="phline">
+              <h1>أحدث الأخبار</h1>
+              <span className="count">{toArabicDigits(stories.length)} عنوانًا</span>
+            </div>
+            <p>كل ما نشره الموقع، من الأحدث إلى الأقدم، مع مصدر كل خبر ورابطه.</p>
           </div>
-          <span className="count">{toArabicDigits(items.length)} خبرًا</span>
         </div>
 
-        <div className="reslist">
-          {items.map((a, i) => (
-            <Link key={a.slug} href={`/news/${a.slug}/`} className="acard slim">
-              <img src={asset(a.image)} alt={a.imageAlt} loading="lazy" />
-              <div>
-                <div className="meta">
-                  <span className="num" style={{ display: "inline-grid", placeItems: "center", width: 20, height: 20, borderRadius: "50%", border: "1.5px solid var(--ox)", color: "var(--ox)", fontSize: 11, fontWeight: 800 }}>
-                    {toArabicDigits(i + 1)}
-                  </span>
-                  <span className="kick">{sectionLabel(a.section)}</span>
-                  <span className="dotsep">•</span>
-                  <span>{formatDate(a.publishedAt)}</span>
-                </div>
-                <h3>
-                  {a.title} {a.titleRed ?? ""}
-                </h3>
-              </div>
-            </Link>
-          ))}
+        <div className="grid" style={{ paddingTop: 4 }}>
+          <div className="main">
+            <div className="feed">
+              {stories.map((story) => (
+                <StoryRow key={story.id} story={story} showSummary={Boolean(story.summary)} />
+              ))}
+            </div>
+            <div style={{ height: 26 }} />
+          </div>
+          <aside className="rail">
+            <RailSections />
+            <RailAbout />
+          </aside>
         </div>
       </div>
     </Chrome>

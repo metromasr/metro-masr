@@ -1,26 +1,31 @@
+import Link from "next/link";
 import { Bolt, Facebook, Instagram, Tiktok, XSocial, Youtube } from "./icons";
 import TopMeta from "./TopMeta";
-import { breakingList } from "@/lib/queries";
+import { latest } from "@/lib/feed";
 
 export default function TopStrip() {
-  const lines = breakingList(5).map((a) => `${a.title} ${a.titleRed || ""}`.trim());
+  const lines = latest(6);
 
   return (
-    <div className="strip">
+    <div className="topbar">
       <div className="wrap in">
         <TopMeta />
 
-        <div className="ticker" aria-label="شريط الأخبار العاجلة">
+        <div className="ticker" aria-label="آخر العناوين">
           <div className="ticker-track">
-            {[0, 1].map((k) =>
-              lines.map((line, i) => <span key={`${k}-${i}`}>{line}</span>)
+            {[0, 1].map((round) =>
+              lines.map((story) => (
+                <Link key={`${round}-${story.id}`} href={`/news/${story.id}/`}>
+                  {story.headline}
+                </Link>
+              ))
             )}
           </div>
         </div>
 
-        <a className="latest" href="/section/breaking/">
-          <Bolt size={11} /> أخبار عاجلة
-        </a>
+        <Link className="pill" href="/section/breaking/">
+          <Bolt size={11} /> عاجل
+        </Link>
 
         <div className="soc">
           <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك"><Facebook /></a>

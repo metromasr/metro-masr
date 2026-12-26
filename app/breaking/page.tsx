@@ -1,37 +1,82 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Chrome from "@/components/Chrome";
-import ArticleCard from "@/components/ArticleCard";
-import { breakingList, formatTime, formatDate } from "@/lib/queries";
-import { sectionLabel } from "@/lib/sections";
+import StoryRow from "@/components/StoryRow";
+import { RailAbout, RailLatest } from "@/components/Rail";
+import { freshStories, latest } from "@/lib/feed";
+import { formatTime, toArabicDigits } from "@/lib/format";
 import { absolute } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "أخبار عاجلة | مترو مصر",
-  description: "آخر الأخبار العاجلة على مترو مصر.",
+  description: "آخر ما وصل إلى مترو مصر من المصادر خلال الساعات الأخيرة.",
   alternates: { canonical: absolute("/breaking/") },
 };
 
 export default function BreakingPage() {
-  const items = breakingList(20);
+  const fresh = freshStories(48);
+  const items = fresh.length ? fresh : latest(12);
+
   return (
     <Chrome>
-      <div className="wrap" style={{ paddingBottom: 30 }}>
+      <div className="wrap" id="main">
+        <nav className="crumbs" aria-label="مسار التنقل">
+          <Link href="/">الرئيسية</Link>
+          <span className="sep">/</span>
+          <span>أخبار عاجلة</span>
+        </nav>
+
         <div className="pagehead">
           <div>
-            <h1>أخبار عاجلة</h1>
-            <p>متابعة مباشرة للخبار العاجلة، الأحدث أولًا.</p>
+            <div className="phline">
+              <h1>أخبار عاجلة</h1>
+              <span className="count">{toArabicDigits(items.length)} عنوانًا</span>
+            </div>
+            <p>ما وصل من المصادر خلال آخر ٤٨ ساعة، الأحدث أولًا.</p>
           </div>
         </div>
-        {items.map((a) => (
-          <div key={a.slug} style={{ borderBottom: "1px solid var(--line)", padding: "12px 0" }}>
-            <div className="meta" style={{ fontSize: 11, color: "var(--faint)", display: "flex", gap: 8 }}>
-              <span style={{ color: "var(--ox)", fontWeight: 800 }}>{formatTime(a.publishedAt)}</span>
-              <span>{formatDate(a.publishedAt)}</span>
-              <span>{sectionLabel(a.section)}</span>
+
+        <div className="grid" style={{ paddingTop: 4 }}>
+          <div className="main">
+            {fresh.length === 0 ? (
+              <div className="empty" style={{ paddingTop: 16 }}>
+                لا توجد أخبار عاجلة في الساعات الأخيرة. هذه أحدث العناوين التي وصلت:
+              </div>
+            ) : null}
+
+            <div className="feed">
+              {items.map((story) => (
+                <div key={story.id}>
+                  <div
+                    style={{
+                      display: "flex",
+                      gap: 8,
+                      alignItems: "center",
+                      fontSize: 11,
+                      color: "var(--faint)",
+                      paddingTop: 10,
+                    }}
+                  >
+                    <b style={{ color: "var(--ox)" }}>{formatTime(story.publishedAt)}</b>
+                    <span>{story.source}</span>
+                  </div>
+                  <StoryRow story={story} showSummary={Boolean(story.summary)} />
+                </div>
+              ))}
             </div>
-            <ArticleCard article={a} variant="slim" showImage={false} />
+
+            <p className="disclaimer">
+              صفحة العاجل تعرض ما وصل من المصادر المسجلة، ولكل خبر رابط إلى مصدره الأصلي. نتحقق من
+              العناوين قبل نشرها، ولا نضيف أرقامًا أو اقتباسات غير موجودة في المصدر.
+            </p>
+            <div style={{ height: 20 }} />
           </div>
-        ))}
+
+          <aside className="rail">
+            <RailLatest />
+            <RailAbout />
+          </aside>
+        </div>
       </div>
     </Chrome>
   );

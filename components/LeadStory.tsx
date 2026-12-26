@@ -1,52 +1,39 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, ChevronLeft, ChevronRight } from "./icons";
 import { sectionLabel } from "@/lib/sections";
-import { featured } from "@/lib/queries";
-import { asset } from "@/lib/asset";
+import { stamp } from "@/lib/format";
+import type { Story } from "@/lib/feed";
 
-export default function LeadStory() {
-  const slides = featured(3);
-  const [i, setI] = useState(0);
-  if (slides.length === 0) return null;
-  const s = slides[i % slides.length];
-  const go = (d: number) => setI((v) => (v + d + slides.length) % slides.length);
+export default function LeadStory({
+  story,
+  showKicker = true,
+}: {
+  story: Story;
+  showKicker?: boolean;
+}) {
+  const dek = story.summary ?? (story.edited ? story.sourceTitle : null);
 
   return (
-    <section className="lead" aria-label="الخبر الرئيسي">
-      <div className="leadtxt">
-        <div className="kick">{sectionLabel(s.section)}</div>
-        <h2>
-          {s.title} <span className="red">{s.titleRed}</span>
-        </h2>
-        <p className="dek">{s.dek}</p>
-        <Link href={`/news/${s.slug}/`} className="cta">
-          اقرأ التفاصيل <ArrowLeft size={12} />
-        </Link>
-      </div>
+    <section className="lead">
+      {showKicker ? (
+        <div className="kick">
+          <Link href={`/section/${story.section}/`}>{sectionLabel(story.section)}</Link>
+        </div>
+      ) : null}
 
-      <div className="leadmedia">
-        <div className="leadimg">
-          <div className="frame">
-            <img src={asset(s.image)} alt={s.imageAlt} />
-            <div className="cap">{s.imageCredit}</div>
-            <div className="nav-arrows">
-              <button type="button" onClick={() => go(-1)} aria-label="الخبر السابق">
-                <ChevronRight size={12} />
-              </button>
-              <button type="button" onClick={() => go(1)} aria-label="الخبر التالي">
-                <ChevronLeft size={12} />
-              </button>
-            </div>
-          </div>
-        </div>
-        <div className="dots">
-          {slides.map((_, k) => (
-            <i key={k} className={k === i % slides.length ? "on" : ""} />
-          ))}
-        </div>
+      <h2>
+        <Link href={`/news/${story.id}/`}>{story.headline}</Link>
+      </h2>
+
+      {dek ? <p className="dek">{dek}</p> : null}
+
+      <div className="meta">
+        <span>{stamp(story.publishedAt)}</span>
+        <span>·</span>
+        <span>المصدر: {story.source}</span>
+        <span>·</span>
+        <a className="out" href={story.url} target="_blank" rel="noopener noreferrer nofollow">
+          اقرأ الخبر في {story.source} ↗
+        </a>
       </div>
     </section>
   );

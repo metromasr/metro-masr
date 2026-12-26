@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Calendar, Cloud } from "./icons";
-import { toArabicDigits } from "@/lib/queries";
+import { toArabicDigits } from "@/lib/format";
 
 const DAYS = ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"];
 const MONTHS = [

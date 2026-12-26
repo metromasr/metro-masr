@@ -3,36 +3,58 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
-import ArticleCard from "./ArticleCard";
+import StoryRow from "./StoryRow";
 import SearchForm from "./SearchForm";
-import { searchArticles, toArabicDigits } from "@/lib/queries";
+import { normalizeArabic, toArabicDigits } from "@/lib/format";
 import { SECTIONS } from "@/lib/sections";
+import type { Story } from "@/lib/feed";
 
-export default function SearchClient() {
+export default function SearchClient({ stories }: { stories: Story[] }) {
   const params = useSearchParams();
-  const initial = params.get("q") ?? "";
-  const [q, setQ] = useState(initial);
+  const [query, setQuery] = useState(params.get("q") ?? "");
 
   useEffect(() => {
-    setQ(params.get("q") ?? "");
+    setQuery(params.get("q") ?? "");
   }, [params]);
 
-  const results = useMemo(() => (q.trim() ? searchArticles(q) : []), [q]);
+  const results = useMemo(() => {
+    const q = normalizeArabic(query);
+    if (!q) return [];
+    const words = q.split(/\s+/).filter(Boolean);
+    const scored = stories.map((story) => {
+      const hay = normalizeArabic(
+        [story.headline, story.sourceTitle, story.summary ?? "", story.source].join(" ")
+      );
+      let score = 0;
+      for (const word of words) {
+        if (!hay.includes(word)) continue;
+        score += 1;
+        if (normalizeArabic(story.headline).includes(word)) score += 3;
+      }
+      return { story, score };
+    });
+    return scored
+      .filter((entry) => entry.score > 0)
+      .sort((a, b) => b.score - a.score || b.story.publishedAt.localeCompare(a.story.publishedAt))
+      .slice(0, 40)
+      .map((entry) => entry.story);
+  }, [stories, query]);
 
   return (
     <>
-      <SearchForm variant="page" initial={q} />
+      <SearchForm variant="page" initial={query} />
+
       <p className="searchinfo">
-        {q.trim()
-          ? `${toArabicDigits(results.length)} نتيجة عن «${q.trim()}»`
-          : "اكتب كلمة للبحث في عناوين الأخبار وملخصاتها ووسومها."}
+        {query.trim()
+          ? `${toArabicDigits(results.length)} نتيجة عن «${query.trim()}»`
+          : "اكتب كلمة للبحث في العناوين والملخصات وأسماء المصادر."}
       </p>
 
-      {q.trim() && results.length === 0 ? (
+      {query.trim() && results.length === 0 ? (
         <div className="empty">
           لا توجد نتائج مطابقة. جرّب كلمة أقصر، أو تصفح الأقسام:{" "}
           {SECTIONS.slice(0, 6).map((s) => (
-            <Link key={s.slug} href={`/section/${s.slug}/`} style={{ color: "var(--ox)", marginInlineStart: 6 }}>
+            <Link key={s.slug} href={`/section/${s.slug}/`} style={{ marginInlineStart: 6 }}>
               {s.label}
             </Link>
           ))}
@@ -40,8 +62,8 @@ export default function SearchClient() {
       ) : null}
 
       <div className="reslist">
-        {results.map((a) => (
-          <ArticleCard key={a.slug} article={a} variant="slim" />
+        {results.map((story) => (
+          <StoryRow key={story.id} story={story} showSummary={Boolean(story.summary)} />
         ))}
       </div>
     </>

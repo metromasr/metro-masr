@@ -7,19 +7,20 @@ import SearchForm from "./SearchForm";
 import { SECTIONS } from "@/lib/sections";
 
 export default function NavBar() {
-  const pathname = usePathname();
+  const pathname = usePathname() ?? "/";
+  const current = pathname.replace(/\/$/, "") || "/";
 
   return (
     <nav className="nav" aria-label="أقسام الموقع">
       <div className="wrap in">
         <div className="items">
-          <Link href="/" className={pathname === "/" ? "on" : ""} aria-current={pathname === "/" ? "page" : undefined}>
+          <Link href="/" className={current === "/" ? "on" : ""} aria-current={current === "/" ? "page" : undefined}>
             <Home size={14} />
             الرئيسية
           </Link>
           {SECTIONS.map((s) => {
             const href = `/section/${s.slug}/`;
-            const active = pathname === href || pathname === href.slice(0, -1);
+            const active = current === `/section/${s.slug}`;
             return (
               <Link
                 key={s.slug}
@@ -31,6 +32,8 @@ export default function NavBar() {
               </Link>
             );
           })}
+          <Link href="/metro/" className={current === "/metro" ? "on" : ""}>خريطة المترو</Link>
+          <Link href="/wire/" className={current === "/wire" ? "on" : ""}>من المصادر</Link>
         </div>
 
         <SearchForm variant="nav" />
