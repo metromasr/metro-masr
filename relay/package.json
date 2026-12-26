@@ -1,0 +1,6 @@
+{
+  "name": "metro-masr-relay",
+  "private": true,
+  "description": "Tiny helper that forwards two GitHub sign-in calls, because github.com blocks them from a browser page.",
+  "engines": { "node": ">=18" }
+}

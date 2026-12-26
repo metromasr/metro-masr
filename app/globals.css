@@ -531,3 +531,16 @@ button { font-family: inherit; }
 .adiedit label { font-size: 11.5px; font-weight: 700; color: var(--soft); }
 .adiedit input, .adiedit textarea { border: 1px solid var(--line); background: #fbf6ea; padding: 8px 10px; font: inherit; font-size: 14px; width: 100%; }
 .adminreadonly { background: #f3e7c9; border: 1px solid var(--line); color: var(--soft); font-size: 12.5px; padding: 8px 12px; margin: 12px 0 0; }
+
+/* sign in with GitHub (device flow) */
+.ghin { gap: 10px; }
+.ghstep { margin: 0; font-size: 14px; font-weight: 700; color: var(--ink); }
+.ghbtn { display: block; background: var(--ox); color: #fff; text-align: center; padding: 14px 16px; font: inherit; font-weight: 700; font-size: 16px; text-decoration: none; border: 0; cursor: pointer; }
+.ghbtn:disabled { opacity: .6; }
+.ghcode { font-family: ui-monospace, monospace; font-size: 26px; letter-spacing: 3px; text-align: center; background: #fbf6ea; border: 1px dashed var(--ox); padding: 10px; direction: ltr; }
+.ghwait { margin: 0; font-size: 13px; color: var(--faint); }
+.ghalt { margin-top: 4px; }
+.ghalt summary { cursor: pointer; font-size: 12px; color: var(--faint); }
+.ghalt form { display: grid; gap: 8px; margin-top: 8px; }
+.ghalt input { border: 1px solid var(--line); background: #fbf6ea; padding: 9px 10px; font: inherit; font-size: 14px; width: 100%; }
+.ghalt button { background: var(--ox); color: #fff; border: 0; padding: 11px; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }

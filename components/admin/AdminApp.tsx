@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { clearToken, ghMe, ghRead, ghRepo, ghWrite, readToken, saveToken } from "@/lib/github";
+import { pollDevice, startDevice } from "@/lib/ghlogin";
 
 type Ai = {
   v?: number;
@@ -78,6 +79,14 @@ export default function AdminApp() {
     note: "",
   });
   const [toast, setToast] = useState("");
+  const [flow, setFlow] = useState<{
+    phase: "idle" | "loading" | "waiting" | "done";
+    code?: string;
+    url?: string;
+    device?: string;
+    interval?: number;
+    expires?: number;
+  }>({ phase: "idle" });
 
   useEffect(() => {
     // read-only load first: the queue is public data, writes need the token
@@ -111,6 +120,72 @@ export default function AdminApp() {
       setBusy("");
     }
   }
+
+  async function beginSignIn() {
+    setError("");
+    setFlow({ phase: "loading" });
+    try {
+      const d = await startDevice();
+      setFlow({
+        phase: "waiting",
+        code: d.user_code,
+        url: d.verification_uri_complete || d.verification_uri,
+        device: d.device_code,
+        interval: (d.interval || 5) * 1000,
+        expires: Date.now() + (d.expires_in || 900) * 1000,
+      });
+    } catch (err: any) {
+      setError(err.message || "تعذر بدء الدخول");
+      setFlow({ phase: "idle" });
+    }
+  }
+
+  async function finishSignIn(t: string) {
+    try {
+      const user = await ghMe(t);
+      await ghRepo(t);
+      saveToken(t);
+      setToken(t);
+      setMe(user.login);
+      setFlow({ phase: "done" });
+      setError("");
+      await loadAll(t);
+    } catch (err: any) {
+      setError(err.message || "فشل التحقق من الحساب");
+      setFlow({ phase: "idle" });
+    }
+  }
+
+  useEffect(() => {
+    if (flow.phase !== "waiting" || !flow.device) return;
+    let stop = false;
+    let timer: any;
+    const tick = async () => {
+      if (stop) return;
+      if (flow.expires && Date.now() > flow.expires) {
+        setFlow({ phase: "idle" });
+        setError("انتهت مهلة الدخول. جرّب تاني.");
+        return;
+      }
+      const r = await pollDevice(flow.device!);
+      if (stop) return;
+      if (r.state === "token") return finishSignIn(r.token);
+      if (r.state === "pending") {
+        timer = setTimeout(tick, flow.interval || 5000);
+        return;
+      }
+      setFlow({ phase: "idle" });
+      if (r.state === "denied") setError("تم إلغاء الدخول.");
+      else if (r.state === "expired") setError("انتهت مهلة الدخول. جرّب تاني.");
+      else if (r.state === "error") setError(r.message);
+    };
+    timer = setTimeout(tick, 1500);
+    return () => {
+      stop = true;
+      clearTimeout(timer);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [flow.phase, flow.device]);
 
   async function loadAll(t = token) {
     setBusy("load");
@@ -265,33 +340,60 @@ export default function AdminApp() {
     }
   }
 
+  function signInCard() {
+    if (flow.phase === "waiting") {
+      return (
+        <div className="adminbox ghin">
+          <p className="ghstep">١. افتح GitHub من الزر ده</p>
+          <a className="ghbtn" href={flow.url} target="_blank" rel="noreferrer">
+            افتح GitHub ووافق
+          </a>
+          <p className="ghstep">٢. لو طلب كود، اكتبه:</p>
+          <div className="ghcode" dir="ltr">{flow.code}</div>
+          <p className="ghwait">مستنيين الموافقة… الصفحة هتتحدّث لوحدها.</p>
+          <button type="button" onClick={() => setFlow({ phase: "idle" })}>إلغاء</button>
+        </div>
+      );
+    }
+    return (
+      <div className="adminbox ghin">
+        <p className="ghstep">الدخول بحساب GitHub بتاع مترو مصر — دوسة واحدة، مفيش كود تكتبه.</p>
+        <button type="button" className="ghbtn" onClick={beginSignIn} disabled={flow.phase === "loading"}>
+          {flow.phase === "loading" ? "…" : "تسجيل الدخول بـ GitHub"}
+        </button>
+        {error ? <p className="adminerr">{error}</p> : null}
+        <details className="ghalt">
+          <summary>طريقة تانية (مفتاح)</summary>
+          <form onSubmit={connect}>
+            <label htmlFor="tok">مفتاح GitHub</label>
+            <input
+              id="tok"
+              type="password"
+              value={token}
+              onChange={(e) => setToken(e.target.value)}
+              placeholder="github_pat_..."
+              autoComplete="off"
+              dir="ltr"
+            />
+            <button type="submit" disabled={!token.trim() || busy === "connect"}>
+              {busy === "connect" ? "جارٍ التحقق…" : "دخول"}
+            </button>
+          </form>
+        </details>
+      </div>
+    );
+  }
+
   if (!me && !itemsFile) {
     return (
       <div className="wrap adminwrap">
         <div className="pagehead">
           <div>
             <h1>لوحة التحكم</h1>
-            <p>الدخول بتوكن GitHub خاص بك — يُخزَّن في متصفحك فقط، ولا يُرسل إلى أي مكان غير GitHub.</p>
+            <p>دخول بحساب GitHub — الجلسة تفضل في متصفحك، ومفيش كلمة سر بتتخزن عندنا.</p>
           </div>
         </div>
-        <form onSubmit={connect} className="adminbox">
-          <label htmlFor="tok">
-            توكن GitHub (fine-grained، صلاحية Contents: Read and write على مستودع metro-masr)
-          </label>
-          <input
-            id="tok"
-            type="password"
-            value={token}
-            onChange={(e) => setToken(e.target.value)}
-            placeholder="github_pat_..."
-            autoComplete="off"
-            dir="ltr"
-          />
-          <button type="submit" disabled={!token.trim() || busy === "connect"}>
-            {busy === "connect" ? "جارٍ التحقق…" : "دخول"}
-          </button>
-          {error ? <p className="adminerr">{error}</p> : null}
-        </form>
+        {signInCard()}
         <p className="adminhint">
           لا يوجد تسجيل دخول على أي سيرفر: اللوحة تعمل من متصفحك مباشرة مع GitHub، وكل تعديل يُحفظ
           كـ commit في المستودع.
@@ -322,15 +424,8 @@ export default function AdminApp() {
 
       {!canWrite ? (
         <>
-          <p className="adminreadonly">وضع القراءة — الطابور معروض بدون تعديل. أدخل التوكن للتعديل والنشر.</p>
-          <form onSubmit={connect} className="adminbox" style={{ marginBottom: 12 }}>
-            <label htmlFor="tok2">توكن GitHub (fine-grained، Contents: Read and write على metro-masr)</label>
-            <input id="tok2" type="password" value={token} onChange={(e) => setToken(e.target.value)} placeholder="github_pat_..." autoComplete="off" dir="ltr" />
-            <button type="submit" disabled={!token.trim() || busy === "connect"}>
-              {busy === "connect" ? "جارٍ التحقق…" : "دخول"}
-            </button>
-            {error ? <p className="adminerr">{error}</p> : null}
-          </form>
+          <p className="adminreadonly">وضع القراءة — الطابور معروض بدون تعديل. سجّل الدخول عشان تنشر أو تعدّل.</p>
+          {signInCard()}
         </>
       ) : null}
 
