@@ -55,7 +55,10 @@ jobs:
             for attempt in 1 2 3; do
               if git push origin HEAD:main; then exit 0; fi
               git fetch origin main
-              git reset --soft origin/main
+              # mixed, not soft: the run's own checkout is stale, and a soft
+              # reset would carry its old tree into the commit and undo work
+              # that landed while the run was going.
+              git reset origin/main
               git add public/wire
               git commit -m "chore(wire): update collected headlines [skip ci]" || true
             done
