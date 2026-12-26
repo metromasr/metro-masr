@@ -4,23 +4,23 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Home } from "./icons";
 import SearchForm from "./SearchForm";
-import { SECTIONS } from "@/lib/sections";
+import { SECTION_MAP, NAV_SLUGS } from "@/lib/sections";
 
 export default function NavBar() {
-  const pathname = usePathname() ?? "/";
-  const current = pathname.replace(/\/$/, "") || "/";
+  const pathname = usePathname();
 
   return (
     <nav className="nav" aria-label="أقسام الموقع">
       <div className="wrap in">
         <div className="items">
-          <Link href="/" className={current === "/" ? "on" : ""} aria-current={current === "/" ? "page" : undefined}>
+          <Link href="/" className={pathname === "/" ? "on" : ""} aria-current={pathname === "/" ? "page" : undefined}>
             <Home size={14} />
             الرئيسية
           </Link>
-          {SECTIONS.map((s) => {
+          {NAV_SLUGS.map((slug) => {
+            const s = SECTION_MAP[slug];
             const href = `/section/${s.slug}/`;
-            const active = current === `/section/${s.slug}`;
+            const active = pathname === href || pathname === href.slice(0, -1);
             return (
               <Link
                 key={s.slug}
@@ -32,8 +32,6 @@ export default function NavBar() {
               </Link>
             );
           })}
-          <Link href="/metro/" className={current === "/metro" ? "on" : ""}>خريطة المترو</Link>
-          <Link href="/wire/" className={current === "/wire" ? "on" : ""}>من المصادر</Link>
         </div>
 
         <SearchForm variant="nav" />

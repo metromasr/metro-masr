@@ -60,3 +60,14 @@ export function normalizeArabic(text: string) {
     .toLowerCase()
     .trim();
 }
+
+export function relativeTime(iso: string) {
+  const diffMs = Date.now() - new Date(iso).getTime();
+  const mins = Math.round(diffMs / 60000);
+  if (mins < 60) return `${toArabicDigits(Math.max(mins, 1))} دقيقة`;
+  const hours = Math.round(mins / 60);
+  if (hours < 24) return `${toArabicDigits(hours)} ساعة`;
+  const days = Math.round(hours / 24);
+  if (days < 30) return `${toArabicDigits(days)} يوم`;
+  return formatDate(iso);
+}

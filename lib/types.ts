@@ -14,4 +14,7 @@ export type Article = {
   body: string[];
   featured?: boolean;
   breaking?: boolean;
+  /** The outlet the headline came from, and its own page. */
+  source: string;
+  url: string;
 };

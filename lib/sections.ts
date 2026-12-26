@@ -50,3 +50,16 @@ export function sectionShort(slug: string) {
 export function isSectionSlug(slug: string): slug is SectionSlug {
   return Boolean(SECTION_MAP[slug]);
 }
+
+/** The order the mockup uses in the top navigation. */
+export const NAV_SLUGS: SectionSlug[] = [
+  "masr",
+  "economy",
+  "sports",
+  "tech",
+  "misc",
+  "culture",
+  "world",
+  "governorates",
+  "breaking",
+];

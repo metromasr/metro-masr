@@ -1,0 +1,30 @@
+import Link from "next/link";
+import { Chart } from "./icons";
+import { mostRead } from "@/lib/queries";
+import { asset } from "@/lib/asset";
+
+const numbers = ["١", "٢", "٣", "٤", "٥", "٦"];
+
+export default function MostRead() {
+  const items = mostRead(5);
+  return (
+    <section>
+      <div className="rhead">
+        <Link href="/most-read/" style={{ color: "inherit" }}>الأكثر قراءة</Link>
+        <span className="ic"><Chart size={15} /></span>
+      </div>
+      <div>
+        {items.map((item, i) => (
+          <Link key={item.slug} href={`/news/${item.slug}/`} className="mr-item">
+            <h4>
+              {item.title}
+              {item.titleRed ? ` ${item.titleRed}` : ""}
+            </h4>
+            <img src={asset(item.image)} alt="" loading="lazy" />
+            <span className="num">{numbers[i]}</span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
