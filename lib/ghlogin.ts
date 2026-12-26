@@ -88,3 +88,41 @@ export async function pollDevice(deviceCode: string): Promise<PollResult> {
       return { state: "pending" };
   }
 }
+
+export const CLIENT_ID = "Ov23liQwWhuwilX8JWOQ";
+
+// One tap: hand the browser to GitHub, come back with ?code=, swap it here.
+export function oauthStartUrl() {
+  if (typeof window === "undefined") return "#";
+  const redirect = `${window.location.origin}${window.location.pathname}`;
+  const state = Math.random().toString(36).slice(2) + Date.now().toString(36);
+  try {
+    window.sessionStorage.setItem("mm_oauth_state", state);
+  } catch {}
+  const q = new URLSearchParams({
+    client_id: CLIENT_ID,
+    redirect_uri: redirect,
+    scope: "public_repo",
+    state,
+    allow_signup: "false",
+  });
+  return `https://github.com/login/oauth/authorize?${q.toString()}`;
+}
+
+export async function exchangeCode(code: string): Promise<string> {
+  const r = await post("exchange", { code }, 15000);
+  if (r?.data?.access_token) return r.data.access_token as string;
+  throw new Error("تعذر إكمال الدخول. جرّب تاني.");
+}
+
+export function takeReturnedCode(): string {
+  if (typeof window === "undefined") return "";
+  const url = new URL(window.location.href);
+  const code = url.searchParams.get("code") || "";
+  if (code) {
+    url.searchParams.delete("code");
+    url.searchParams.delete("state");
+    window.history.replaceState({}, "", url.toString());
+  }
+  return code;
+}

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { clearToken, ghMe, ghRead, ghRepo, ghWrite, readToken, saveToken } from "@/lib/github";
-import { pollDevice, startDevice } from "@/lib/ghlogin";
+import { exchangeCode, oauthStartUrl, pollDevice, startDevice, takeReturnedCode } from "@/lib/ghlogin";
 
 type Ai = {
   v?: number;
@@ -79,6 +79,7 @@ export default function AdminApp() {
     note: "",
   });
   const [toast, setToast] = useState("");
+  const [oauthHref, setOauthHref] = useState("#");
   const [flow, setFlow] = useState<{
     phase: "idle" | "loading" | "waiting" | "done";
     code?: string;
@@ -89,6 +90,20 @@ export default function AdminApp() {
   }>({ phase: "idle" });
 
   useEffect(() => {
+    setOauthHref(oauthStartUrl());
+    // Coming back from GitHub with ?code= — finish the sign-in, then clean the URL.
+    const returned = takeReturnedCode();
+    if (returned) {
+      setBusy("connect");
+      setFlow({ phase: "loading" });
+      exchangeCode(returned)
+        .then((t) => finishSignIn(t))
+        .catch((err: any) => {
+          setError(err?.message || "تعذر إكمال الدخول. جرّب تاني.");
+          setFlow({ phase: "idle" });
+        })
+        .finally(() => setBusy(""));
+    }
     // read-only load first: the queue is public data, writes need the token
     loadAll("");
     const t = readToken();
@@ -385,30 +400,27 @@ export default function AdminApp() {
         </div>
       );
     }
+    if (flow.phase === "loading") {
+      return (
+        <div className="adminbox ghin">
+          <p className="ghstep">بندخّلك على GitHub…</p>
+          <p className="ghwait">لو الصفحة وقفت أكتر من ١٥ ثانية، اضغط إلغاء وجرّب تاني.</p>
+          <button type="button" onClick={() => { setFlow({ phase: "idle" }); setError(""); }}>إلغاء</button>
+        </div>
+      );
+    }
     return (
       <div className="adminbox ghin">
         <p className="ghstep">الدخول بحساب GitHub بتاع مترو مصر — دوسة واحدة، مفيش كود تكتبه.</p>
-        <button type="button" className="ghbtn" onClick={beginSignIn} disabled={flow.phase === "loading"}>
-          {flow.phase === "loading" ? "…" : "تسجيل الدخول بـ GitHub"}
-        </button>
+        <a className="ghbtn" href={oauthHref}>تسجيل الدخول بـ GitHub</a>
         {error ? <p className="adminerr">{error}</p> : null}
         <details className="ghalt">
-          <summary>طريقة تانية (مفتاح)</summary>
-          <form onSubmit={connect}>
-            <label htmlFor="tok">مفتاح GitHub</label>
-            <input
-              id="tok"
-              type="password"
-              value={token}
-              onChange={(e) => setToken(e.target.value)}
-              placeholder="github_pat_..."
-              autoComplete="off"
-              dir="ltr"
-            />
-            <button type="submit" disabled={!token.trim() || busy === "connect"}>
-              {busy === "connect" ? "جارٍ التحقق…" : "دخول"}
-            </button>
-          </form>
+          <summary>طريقة تانية (كود)</summary>
+          <p className="ghwait" style={{ marginTop: 6 }}>
+            لو الزر مش شغال:
+          </p>
+          <button type="button" onClick={beginSignIn} style={{ width: "100%", marginTop: 6 }}>اعرض كود الدخول</button>
+
         </details>
       </div>
     );
