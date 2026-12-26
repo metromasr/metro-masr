@@ -29,3 +29,4 @@ export default async (req) => {
   const text = await r.text();
   return new Response(text, { status: r.status, headers: CORS });
 };
+// deploy trigger: read GH_CLIENT_SECRET from env
