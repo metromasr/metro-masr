@@ -1647,7 +1647,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T04:43:38.293Z"
-   }
+   },
+   "image": "/wire/img/f6d27734fd1bd092.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a narrow street with damaged walls and rubble. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "1a06245d66d445b1",

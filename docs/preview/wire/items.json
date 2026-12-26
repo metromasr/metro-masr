@@ -183,9 +183,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "/wire/img/729585c98b10f589.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a stadium tunnel opening onto a floodlit pitch. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/729585c98b10f589.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "83202654b132a474",
@@ -201,9 +201,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "/wire/img/83202654b132a474.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "aircraft wings stacked in a factory hangar. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/83202654b132a474.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "076d1d109ca0954b",
@@ -231,9 +231,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "/wire/img/076d1d109ca0954b.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a poor neighbourhood street with laundry and small shops. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/076d1d109ca0954b.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk, united states. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "9b6793e32a685118",
@@ -1417,7 +1417,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T04:43:38.293Z"
-   }
+   },
+   "image": "/wire/img/f6d27734fd1bd092.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a narrow street with damaged walls and rubble. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "1a06245d66d445b1",
@@ -1445,9 +1448,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:31.957Z"
    },
-   "image": "/wire/img/1a06245d66d445b1.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a city skyline in haze seen across rooftops. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/1a06245d66d445b1.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk, iran. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "1b471e446dc44a08",
@@ -1474,7 +1477,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:31.957Z"
-   }
+   },
+   "image": "/wire/img/1b471e446dc44a08.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "an old cinema marquee at dusk with warm bulbs. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "f519ddcfb1568697",
@@ -1501,7 +1507,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
-   }
+   },
+   "image": "/wire/img/f519ddcfb1568697.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "green lettuce leaves on a market stall in daylight. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "95c236b1482bb6b4",
@@ -1528,7 +1537,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
-   }
+   },
+   "image": "wire/img/95c236b1482bb6b4.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a government building with tall stone columns, qatar. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "8e2d3f7dee6113dc",
@@ -1555,7 +1567,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
-   }
+   },
+   "image": "wire/img/8e2d3f7dee6113dc.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a government building with tall stone columns, israel, iran. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "ab8978f11e940d4f",
@@ -1582,7 +1597,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
-   }
+   },
+   "image": "wire/img/ab8978f11e940d4f.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk, egypt, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "f8d4091cbaf87d7c",
@@ -1690,7 +1708,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:33.226Z"
-   }
+   },
+   "image": "wire/img/27335fa982f00da4.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "571aa6c713db70e0",
@@ -1717,7 +1738,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:33.226Z"
-   }
+   },
+   "image": "wire/img/571aa6c713db70e0.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk, gaza, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "54dad6bcb38ac58c",
