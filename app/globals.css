@@ -101,7 +101,13 @@ button { font-family: inherit; }
 .strip .latest:hover { background: var(--ox2, #6d0603); }
 .strip .latest svg { flex: 0 0 auto; }
 
-.strip .ticker { flex: 1 1 auto; min-width: 0; overflow: hidden; position: relative; }
+.strip .ticker {
+  flex: 1 1 auto; min-width: 0; overflow: hidden; position: relative;
+  /* 8px: just enough to kill the sliver of a letter at the edge, too short to
+     leave a word looking half-erased. */
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 8px, #000 calc(100% - 8px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 8px, #000 calc(100% - 8px), transparent 100%);
+}
 .strip .ticker-track {
   display: inline-flex; align-items: center;
   white-space: nowrap; gap: 0;
