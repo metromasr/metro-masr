@@ -6,6 +6,8 @@ import { classify } from "./sectionizer.mjs";
 
 const FILE = new URL("../public/wire/items.json", import.meta.url);
 const data = JSON.parse(await readFile(FILE, "utf8"));
+const sources = JSON.parse(await readFile(new URL("../data/sources.json", import.meta.url), "utf8"));
+const sourceSection = new Map((sources.sources ?? []).map((s) => [s.id, s.section]));
 
 const counts = {};
 let published = 0;
@@ -20,7 +22,7 @@ for (const item of data.items) {
   if (item.ai && item.gate && item.gate.ok === false) {
     delete item.ai;
   }
-  const section = classify(item.title, item.section);
+  const section = classify(item.title, sourceSection.get(item.sourceId));
   item.section = section;
   item.status = "approved";
   item.auto = !!item.ai;
