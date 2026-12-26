@@ -469,7 +469,7 @@ export default function AdminApp() {
       </div>
 
       {toast ? <p className="admintoast">{toast}</p> : null}
-      {error ? <p className="adminerr">{error}</p> : null}
+      {error && me ? <p className="adminerr">{error}</p> : null}
 
       {tab === "queue" ? (
         <>
