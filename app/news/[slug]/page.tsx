@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       title: a.title,
       description,
-      images: [{ url: absolute(a.image) }],
+      images: [{ url: absolute(a.standIn) }],
       publishedTime: a.publishedAt,
       section: sectionLabel(a.section),
     },
@@ -81,10 +81,12 @@ export default async function ArticlePage({ params }: Props) {
               <span>{formatDate(article.publishedAt)} — {formatTime(article.publishedAt)}</span>
             </div>
 
-            <figure className="hero">
-              <img src={asset(article.image)} alt={article.imageAlt} />
-              <figcaption>صورة توضيحية — {sectionLabel(article.section)}</figcaption>
-            </figure>
+            {article.image ? (
+              <figure className="hero">
+                <img src={asset(article.image)} alt={article.imageAlt} />
+                <figcaption>{article.imageCredit}</figcaption>
+              </figure>
+            ) : null}
 
             <div
               style={{

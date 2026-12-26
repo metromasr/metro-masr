@@ -19,9 +19,16 @@ export default function ArticleCard({
 }) {
   const stamp = time === "relative" ? relativeTime(article.publishedAt) : formatDate(article.publishedAt);
 
+  const picture = showImage ? article.image : null;
+
   return (
-    <Link href={`/news/${article.slug}/`} className={`acard ${variant}`}>
-      {showImage ? <img src={asset(article.image)} alt={article.imageAlt} loading="lazy" /> : null}
+    <Link href={`/news/${article.slug}/`} className={`acard ${variant}${picture ? "" : " noimg"}`}>
+      {picture ? (
+        <span className="pic">
+          <img src={asset(picture)} alt={article.imageAlt} loading="lazy" />
+          <i>{article.imageCredit || "صورة توضيحية"}</i>
+        </span>
+      ) : null}
       <div>
         <div className="meta">
           <span className="kick">{sectionLabel(article.section)}</span>

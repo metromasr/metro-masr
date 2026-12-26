@@ -20,7 +20,7 @@ export default function MostRead() {
               {item.title}
               {item.titleRed ? ` ${item.titleRed}` : ""}
             </h4>
-            <img src={asset(item.image)} alt="" loading="lazy" />
+            {item.image ? <img src={asset(item.image)} alt="" loading="lazy" /> : null}
             <span className="num">{numbers[i]}</span>
           </Link>
         ))}

@@ -7,7 +7,10 @@ export type Article = {
   author: string;
   publishedAt: string;
   readingMinutes: number;
-  image: string;
+  /** The item's own image, or null when the source carried none. */
+  image: string | null;
+  /** Illustrative picture for this section, used by the lead and the section cards only. */
+  standIn: string;
   imageAlt: string;
   imageCredit: string;
   tags: string[];

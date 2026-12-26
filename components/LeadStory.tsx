@@ -29,7 +29,7 @@ export default function LeadStory({ slides }: { slides: Article[] }) {
       <div className="leadmedia">
         <div className="leadimg">
           <div className="frame">
-            <img src={asset(s.image)} alt={s.imageAlt} />
+            <img src={asset(s.image ?? s.standIn)} alt={s.imageAlt} />
             <div className="cap">{s.imageCredit}</div>
             <div className="nav-arrows">
               <button type="button" onClick={() => go(-1)} aria-label="الخبر السابق">

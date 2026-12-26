@@ -1,0 +1,52 @@
+name: illustrate
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/20 * * * *"
+  push:
+    paths:
+      - "scripts/illustrate.mjs"
+      - ".github/workflows/illustrate.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: illustrate
+  cancel-in-progress: false
+
+jobs:
+  illustrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Draw an illustration for headlines that have none
+        env:
+          ILLUSTRATE_BUDGET_MS: "900000"
+          ILLUSTRATE_LIMIT: "18"
+        run: node scripts/illustrate.mjs
+
+      - name: Rebuild the preview so new pictures show up
+        run: |
+          npm ci --no-audit --no-fund
+          BASE_PATH=/metro-masr/preview npm run build
+          rm -rf docs/preview
+          cp -r out docs/preview
+
+      - name: Commit
+        run: |
+          git config user.name "metro-masr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/wire docs/preview
+          if git diff --quiet --cached; then
+            echo "no changes"
+          else
+            git commit -m "chore(images): illustrative picture for new headlines [skip ci]"
+            git push
+          fi

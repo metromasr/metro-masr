@@ -566,3 +566,23 @@ button { font-family: inherit; }
 @media (max-width: 760px) {
   .lead .frame img, .leadimg img { aspect-ratio: 16 / 11; }
 }
+
+/* a row with no picture of its own: text only, aligned to the same edge */
+.acard.slim.noimg { grid-template-columns: 1fr; }
+.acard.noimg .meta { margin-bottom: 4px; }
+.mr-item.noimg { grid-template-columns: 1fr 26px; }
+
+/* a generated or illustrative picture, always labelled */
+.pic { position: relative; display: block; }
+.pic i {
+  position: absolute;
+  inset-inline-start: 4px;
+  bottom: 4px;
+  font-style: normal;
+  font-size: 8.5px;
+  line-height: 1;
+  padding: 3px 5px;
+  background: rgba(20, 17, 14, .72);
+  color: #f3ead9;
+  letter-spacing: .01em;
+}

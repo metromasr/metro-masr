@@ -26,7 +26,7 @@ export default function SectionCards() {
               {article.title}
               {article.titleRed ? ` ${article.titleRed}` : ""}
             </h3>
-            <img src={asset(article.image)} alt={article.imageAlt} loading="lazy" />
+            <img src={asset(article.image ?? article.standIn)} alt={article.imageAlt} loading="lazy" />
             <span className="more">
               اقرأ المزيد <ArrowLeft size={11} />
             </span>

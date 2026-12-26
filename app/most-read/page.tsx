@@ -29,7 +29,7 @@ export default function MostReadPage() {
         <div className="reslist">
           {items.map((a, i) => (
             <Link key={a.slug} href={`/news/${a.slug}/`} className="acard slim">
-              <img src={asset(a.image)} alt={a.imageAlt} loading="lazy" />
+              {a.image ? <img src={asset(a.image)} alt={a.imageAlt} loading="lazy" /> : null}
               <div>
                 <div className="meta">
                   <span className="num" style={{ display: "inline-grid", placeItems: "center", width: 20, height: 20, borderRadius: "50%", border: "1.5px solid var(--ox)", color: "var(--ox)", fontSize: 11, fontWeight: 800 }}>
