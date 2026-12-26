@@ -22,7 +22,7 @@ function toArticle(story: Story): Article {
     readingMinutes: 1,
     image: story.image,
     standIn: imageFor(story.section),
-    imageAlt: `صورة مولدة بالذكاء الاصطناعي — ${sectionLabel(story.section)}`,
+    imageAlt: `صورة توضيحية — ${sectionLabel(story.section)}`,
     imageCredit: story.imageCredit,
     tags: [],
     body: [],

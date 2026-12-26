@@ -5,7 +5,7 @@ import ArticleCard from "@/components/ArticleCard";
 import SortableList from "@/components/SortableList";
 import WireFeed from "@/components/WireFeed";
 import { SECTIONS } from "@/lib/sections";
-import { allArticles, byNewest, bySection, toArabicDigits } from "@/lib/queries";
+import { bySection, toArabicDigits } from "@/lib/queries";
 import { absolute } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -33,9 +33,7 @@ export default async function SectionPage({ params }: Props) {
   const section = SECTIONS.find((s) => s.slug === slug);
   if (!section) notFound();
 
-  // "عاجل" is the newest news, not a separate pile of items, so its front can
-  // never be empty while the site has stories at all.
-  const articles = slug === "breaking" ? allArticles().sort(byNewest) : bySection(slug);
+  const articles = bySection(slug);
   const [lead, ...rest] = articles;
 
   return (

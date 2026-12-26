@@ -26,7 +26,7 @@ export default function ArticleCard({
       {picture ? (
         <span className="pic">
           <img src={asset(picture)} alt={article.imageAlt} loading="lazy" />
-          <i>{article.imageCredit || "صورة مولدة بالذكاء الاصطناعي"}</i>
+          <i>{article.imageCredit || "صورة توضيحية"}</i>
         </span>
       ) : null}
       <div>

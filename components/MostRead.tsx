@@ -15,7 +15,7 @@ export default function MostRead() {
       </div>
       <div>
         {items.map((item, i) => (
-          <Link key={item.slug} href={`/news/${item.slug}/`} className={`mr-item${item.image ? "" : " noimg"}`}>
+          <Link key={item.slug} href={`/news/${item.slug}/`} className="mr-item">
             <span className="num">{numbers[i]}</span>
             {item.image ? <img src={asset(item.image)} alt="" loading="lazy" /> : null}
             <h4>

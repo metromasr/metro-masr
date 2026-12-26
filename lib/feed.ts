@@ -77,7 +77,7 @@ function toStory(item: RawItem): Story | null {
     publishedAt,
     trust: typeof item.trust === "number" ? item.trust : 0,
     image: clean(item.image) || null,
-    imageCredit: clean(item.imageCredit) || "صورة مولدة بالذكاء الاصطناعي",
+    imageCredit: clean(item.imageCredit) || "صورة توضيحية",
   };
 }
 

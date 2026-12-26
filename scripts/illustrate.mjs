@@ -147,7 +147,7 @@ for (const item of items) {
   }
   try { execFileSync("rm", ["-f", tmp.pathname]); } catch {}
   item.image = `wire/img/${item.id}.jpg`;
-  item.imageCredit = "صورة مولدة بالذكاء الاصطناعي";
+  item.imageCredit = "صورة توضيحية";
   item.imagePrompt = prompt;
   made += 1;
   console.log(`made ${made}: ${item.id} ${item.title.slice(0, 40)}`);
