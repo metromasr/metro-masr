@@ -29,7 +29,10 @@ export default function WireFeed({
 
   useEffect(() => {
     let alive = true;
-    fetch(`${SITE.basePath}/wire/items.json`, { cache: "no-store" })
+    // Work out the site root from the address itself: the build-time base path
+    // is not always present in the browser bundle.
+    const base = SITE.basePath || (window.location.pathname.startsWith("/metro-masr") ? "/metro-masr" : "");
+    fetch(`${base}/wire/items.json`, { cache: "no-store" })
       .then((r) => r.json())
       .then((d) => {
         if (!alive) return;
