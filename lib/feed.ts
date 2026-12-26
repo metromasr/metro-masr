@@ -76,8 +76,18 @@ function toStory(item: RawItem): Story | null {
     section: (isSectionSlug(section) ? section : "misc") as SectionSlug,
     publishedAt,
     trust: typeof item.trust === "number" ? item.trust : 0,
-    image: clean(item.image) || null,
-    imageCredit: clean(item.imageCredit) || "صورة توضيحية",
+    image: (() => {
+      const image = clean(item.image);
+      if (!image) return null;
+      // the collector stores a repo-relative path; the page needs a root-relative one
+      return image.startsWith("/") ? image : `/${image}`;
+    })(),
+    // anything generated must say so, including pictures labelled before the
+    // wording was corrected
+    imageCredit: (() => {
+      const credit = clean(item.imageCredit);
+      return !credit || credit === "صورة توضيحية" ? "صورة مولدة بالذكاء الاصطناعي" : credit;
+    })(),
   };
 }
 
