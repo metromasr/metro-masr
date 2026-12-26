@@ -9,7 +9,7 @@
    "url": "https://www.bbc.com/arabic/articles/cwm22l6gp1zdo?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "tech",
    "language": "ar",
    "publishedAt": "2026-12-26T01:01:57.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -24,7 +24,8 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:48.297Z"
    },
-   "status": "approved"
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "311e14991c0e8891",
@@ -32,7 +33,7 @@
    "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a2%d9%84%d8%a9-%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%8a%d8%a9-%d8%ac%d9%88%d8%a7%d8%b1%d8%a8-%d9%87%d8%af%d8%a7%d9%8a%d8%a7-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "misc",
    "language": "ar",
    "publishedAt": "2026-12-25T23:25:00.000Z",
    "discoveredAt": "2026-12-26T03:12:37.992Z",
@@ -46,7 +47,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:12:43.401Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "474b3fe88613d6ed",
@@ -54,7 +57,7 @@
    "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%83%d9%88%d8%a8%d8%a7-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%aa%d8%b1%d9%85%d8%a8-%d9%85%d8%a7%d8%b0%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T22:40:29.000Z",
    "discoveredAt": "2026-12-26T03:12:37.992Z",
@@ -68,7 +71,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:12:43.401Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "d186b4544b9295cf",
@@ -91,7 +96,8 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:48.297Z"
    },
-   "status": "approved"
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "c9f5a6d647be4da6",
@@ -122,7 +128,7 @@
    "url": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T21:52:53.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -136,7 +142,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:12:43.401Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "59f92f300b731e11",
@@ -144,7 +152,7 @@
    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261225-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D9%88%D9%82%D9%88%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-%D8%AA%D8%B9%D8%B2-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AD%D8%B1%D8%A8",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T21:51:27.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -157,7 +165,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:35:36.053Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "b58f956c6d49e828",
@@ -165,7 +175,7 @@
    "url": "https://www.dw.com/ar/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D9%87%D9%85-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A8%D8%B4%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A7-%D9%85%D9%86-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7/a-80296500?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "masr",
    "language": "ar",
    "publishedAt": "2026-12-25T21:48:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -178,7 +188,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:35:36.053Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "2d9ab9057bd8f206",
@@ -199,7 +211,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:35:36.053Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "09f591c24c845478",
@@ -212,7 +226,9 @@
    "publishedAt": "2026-12-25T21:28:26.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "49c8baf0839f31d4",
@@ -220,7 +236,7 @@
    "url": "https://www.aljazeera.net/sport/2026/12/26/%d9%85%d9%8a%d8%b1%d9%83%d8%a7%d8%aa%d9%88-%d8%a7%d9%84%d8%b4%d8%aa%d8%a7%d8%a1-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T21:12:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -234,7 +250,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:49.387Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "ac8eef3bd7c42015",
@@ -256,7 +274,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:49.387Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "8b258d3477cf13a3",
@@ -278,7 +298,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:49.387Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "6cf9097fe5eea0a3",
@@ -300,7 +322,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:49.387Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "dd726fa02e2db375",
@@ -321,7 +345,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:33:26.621Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "71b66543127cbbe9",
@@ -329,7 +355,7 @@
    "url": "https://www.aljazeera.net/lifestyle/2026/12/26/%d9%83%d9%8a%d9%81-%d9%8a%d8%b3%d8%aa%d9%81%d9%8a%d8%af-%d8%a3%d8%a8%d9%86%d8%a7%d8%a4%d9%86%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "tech",
    "language": "ar",
    "publishedAt": "2026-12-25T20:17:02.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -343,7 +369,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:12:44.678Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "0b407ee19cf0ace9",
@@ -351,7 +379,7 @@
    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261225-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%B7%D9%84%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%D8%B3-%D8%A8%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T20:14:25.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -365,7 +393,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:12:44.678Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "1d99faa244d21aa1",
@@ -373,7 +403,7 @@
    "url": "https://www.aljazeera.net/sport/2026/12/26/%d9%81%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d9%88%d8%b1%d9%8a%d8%b3-%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b1%d9%85%d8%a7%d9%86?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T20:00:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -387,7 +417,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:12:44.678Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "721b4d9289da58d5",
@@ -409,7 +441,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:12:44.678Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "9f7a49bea9599f59",
@@ -417,7 +451,7 @@
    "url": "https://www.bbc.com/arabic/articles/ck200eedd6w0o?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "culture",
    "language": "ar",
    "publishedAt": "2026-12-25T19:51:29.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -430,7 +464,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:35:37.086Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "75b88d463785036e",
@@ -451,7 +487,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:35:37.086Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "685752596fe423b2",
@@ -459,7 +497,7 @@
    "url": "https://www.bbc.com/arabic/articles/c6y99ql39z95o?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "tech",
    "language": "ar",
    "publishedAt": "2026-12-25T19:19:49.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
@@ -472,7 +510,9 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T01:35:37.086Z"
-   }
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "bdb062bb3dbb4637",
@@ -480,12 +520,14 @@
    "url": "https://www.aljazeera.net/sport/2026/12/26/%d9%81%d8%a7%d8%b1-%d8%af%d9%88%d8%b1%d9%8a-%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d8%b3%d9%8a%d8%aa%d9%8a?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T19:19:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "2ecc2e1803ab53e2",
@@ -493,12 +535,14 @@
    "url": "https://www.aljazeera.net/news/2026/12/26/%d8%aa%d9%88%d9%86%d8%b3-%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%a8%d9%80205-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T19:14:50.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "71237b594c2a57bc",
@@ -511,7 +555,9 @@
    "publishedAt": "2026-12-25T19:00:09.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "9c8c348279c69e0b",
@@ -519,12 +565,14 @@
    "url": "https://www.dw.com/ar/%D8%AE%D9%85%D8%B3-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-2027/a-80288777?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "economy",
    "language": "ar",
    "publishedAt": "2026-12-25T18:53:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "b67eb6d896778c42",
@@ -532,12 +580,14 @@
    "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%ac%d9%88%d9%87%d8%b1-%d9%86%d8%a8%d9%8a%d9%84-%d9%87%d8%a7%d9%86%d9%8a-%d8%a3%d8%a8%d9%88-%d8%b1%d9%8a%d8%af%d8%a9-%d9%85%d8%b5%d8%b1?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "economy",
    "language": "ar",
    "publishedAt": "2026-12-25T18:45:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "cd8121ee1dae6c24",
@@ -550,7 +600,9 @@
    "publishedAt": "2026-12-25T18:14:36.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "f927cd909bcc432c",
@@ -558,12 +610,14 @@
    "url": "https://www.aljazeera.net/sport/2026/12/26/162-%d8%b9%d9%82%d9%88%d8%a8%d8%a9-%d9%84%d8%a3%d9%86%d8%af%d9%8a%d8%a9-%d8%a8%d9%84%d8%af-%d9%88%d8%a7%d8%ad%d8%af-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%aa%d8%b1%d8%a7%d9%83%d9%85?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T18:10:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "118fcf4341a64855",
@@ -571,12 +625,14 @@
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%AA%D9%87%D9%85-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%85%D8%AC%D8%A7%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A8%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%85%D8%B3%D9%84%D8%AD",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "culture",
    "language": "ar",
    "publishedAt": "2026-12-25T18:03:10.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "f6d27734fd1bd092",
@@ -589,7 +645,9 @@
    "publishedAt": "2026-12-25T18:02:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "1a06245d66d445b1",
@@ -602,7 +660,9 @@
    "publishedAt": "2026-12-25T18:02:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "1b471e446dc44a08",
@@ -610,12 +670,14 @@
    "url": "https://www.aljazeera.net/culture/2026/12/25/%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%b1%d8%ad%d9%8a%d9%84%d9%87-%d8%a7%d9%84%d9%8062-%d8%a7%d9%84%d9%85%d8%b1%d8%a3%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ad%d9%8a%d9%84%d8%a9-%d9%81%d9%8a?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "culture",
    "language": "ar",
    "publishedAt": "2026-12-25T17:57:17.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "f519ddcfb1568697",
@@ -628,7 +690,9 @@
    "publishedAt": "2026-12-25T17:54:29.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "95c236b1482bb6b4",
@@ -636,12 +700,14 @@
    "url": "https://www.aljazeera.net/news/2026/12/25/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d9%82%d8%b7%d8%b1-%d8%aa%d9%88%d8%ac%d9%87-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T17:54:09.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "8e2d3f7dee6113dc",
@@ -649,12 +715,14 @@
    "url": "https://www.aljazeera.net/news/2026/12/25/%d9%88%d8%b2%d9%8a%d8%b1-%d8%af%d9%81%d8%a7%d8%b9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%8a%d8%b3%d8%b9%d9%89-%d9%84%d9%85%d9%84%d8%a7%d8%ad%d9%82%d8%a9?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T17:53:20.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "ab8978f11e940d4f",
@@ -662,12 +730,14 @@
    "url": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "masr",
    "language": "ar",
    "publishedAt": "2026-12-25T17:46:55.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "f8d4091cbaf87d7c",
@@ -675,12 +745,14 @@
    "url": "https://www.aljazeera.net/news/2026/12/25/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%a5%d8%b7%d8%a7%d8%ad%d8%a9-%d8%a8%d8%b7%d9%84%d8%a7%d9%84-%d8%b7%d9%84%d8%a7%d8%b3-%d9%88%d9%86%d8%ac%d9%84%d9%87-%d9%81%d9%8a-%d9%82%d8%a8%d8%b6%d8%a9?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T17:44:07.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "fa629963218aa611",
@@ -693,7 +765,9 @@
    "publishedAt": "2026-12-25T17:43:09.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "ed3d136f76a21aad",
@@ -706,7 +780,9 @@
    "publishedAt": "2026-12-25T17:39:56.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "27335fa982f00da4",
@@ -714,12 +790,14 @@
    "url": "https://www.aljazeera.net/sport/2026/12/25/%d9%84%d9%8a%d8%a8%d8%b1%d9%88%d9%86-%d8%ac%d9%8a%d9%85%d8%b3-%d8%b9%d9%82%d8%af-%d9%86%d8%a7%d9%8a%d9%83%d9%8a-%d8%af%d9%88%d8%b1%d8%a7%d9%86%d8%aa?traffic_source=rss",
    "sourceId": "aljazeera",
    "sourceName": "الجزيرة نت",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-25T17:35:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "571aa6c713db70e0",
@@ -732,7 +810,9 @@
    "publishedAt": "2026-12-25T17:28:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "54dad6bcb38ac58c",
@@ -740,12 +820,14 @@
    "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261225-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B5%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%84%D9%80-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A7%D9%8B-%D9%85%D9%86-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "masr",
    "language": "ar",
    "publishedAt": "2026-12-25T17:04:03.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "2072274e387a657c",
@@ -758,7 +840,9 @@
    "publishedAt": "2026-12-25T16:51:07.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "1215d40d00953439",
@@ -766,12 +850,14 @@
    "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%85%D9%86%D8%A7%D8%AE-%D8%B3%D9%81%D8%B1",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "transport",
    "language": "ar",
    "publishedAt": "2026-12-25T16:03:53.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "e4f27feabfd3e607",
@@ -784,7 +870,9 @@
    "publishedAt": "2026-12-25T16:03:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "3ee204fa137b4ed3",
@@ -792,12 +880,14 @@
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D8%AA%D8%B9%D8%B2-%D8%AA%D8%B4%D8%AA%D8%AF%D9%91-%D9%85%D8%A7-%D8%A3%D9%87%D9%85%D9%8A%D8%A9-%D9%82%D9%85%D8%A9-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B3",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T15:52:34.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "b08ea90ec801feb6",
@@ -805,12 +895,14 @@
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D8%BA%D9%85%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D9%81%D9%8A-%D9%83%D9%8A%D9%86%D8%B4%D8%A7%D8%B3%D8%A7",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "transport",
    "language": "ar",
    "publishedAt": "2026-12-25T15:42:23.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "760b654d426c14a6",
@@ -818,12 +910,14 @@
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%84%D8%A5%D8%AA%D8%A7%D8%AD%D8%A9-%D8%AF%D9%88%D8%A7%D8%A1-%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D8%B3%D8%B1%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D8%B1%D9%8A%D8%A7%D8%B3",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "economy",
    "language": "ar",
    "publishedAt": "2026-12-25T15:38:31.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "81ac4ead4ad945c9",
@@ -836,7 +930,9 @@
    "publishedAt": "2026-12-25T15:22:56.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "6ad66e9d9ffea25b",
@@ -849,7 +945,9 @@
    "publishedAt": "2026-12-25T15:15:01.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "4b1c8baf69a0ef2d",
@@ -862,7 +960,9 @@
    "publishedAt": "2026-12-25T15:14:43.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "7b1628de647ffd82",
@@ -875,7 +975,9 @@
    "publishedAt": "2026-12-25T15:04:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "233cb13978f6f267",
@@ -888,7 +990,9 @@
    "publishedAt": "2026-12-25T14:47:04.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "26c95753bbbdfea2",
@@ -896,12 +1000,14 @@
    "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261225-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%B3%D9%81%D9%8A%D8%B1-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%88%D8%AD%D9%84%D9%81-%D8%A7%D9%84%D9%86%D8%A7%D8%AA%D9%88-%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "culture",
    "language": "ar",
    "publishedAt": "2026-12-25T14:40:33.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "ee8757d258238ccb",
@@ -914,7 +1020,9 @@
    "publishedAt": "2026-12-25T14:33:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "86ba301bfa03862e",
@@ -922,12 +1030,14 @@
    "url": "https://www.dw.com/ar/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%AA%D9%88%D9%80-%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D9%84%D9%80-%D8%A7%D8%B3%D8%AA%D9%81%D8%B2%D8%A7%D8%B2-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%B6%D8%AF-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7/a-80295996?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "culture",
    "language": "ar",
    "publishedAt": "2026-12-25T13:59:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "03a62a03f0317faa",
@@ -940,7 +1050,9 @@
    "publishedAt": "2026-12-25T13:57:43.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "928a90b6bd8ff72f",
@@ -953,7 +1065,9 @@
    "publishedAt": "2026-12-25T13:37:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 88,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "3b16e5ed5c91c0f6",
@@ -966,7 +1080,9 @@
    "publishedAt": "2026-12-25T13:06:12.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "e16a56787ae638d0",
@@ -979,7 +1095,9 @@
    "publishedAt": "2026-12-25T12:55:06.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "227215db20cbbe95",
@@ -987,12 +1105,14 @@
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D9%8A%D8%B4-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D9%85%D9%86-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%89-%D8%AD%D9%83%D9%85-%D8%A8%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%BA%D9%8A%D8%A7%D8%A8%D9%8A%D9%8B%D8%A7",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T12:38:07.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "9892244133130cd1",
@@ -1000,12 +1120,14 @@
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%AA%D8%AA%D8%B5%D8%AF%D9%91%D8%B1-%D9%87%D9%84-%D9%8A%D8%BA%D9%8A%D9%91%D8%B1-%D8%B5%D8%B9%D9%88%D8%AF-%D9%85%D9%8A%D9%84%D9%88%D9%86%D8%B4%D9%88%D9%86-%D9%88%D9%84%D9%8A%D8%B3%D9%86%D8%A7%D8%B1-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T12:24:22.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "09e841476db022a4",
@@ -1013,12 +1135,14 @@
    "url": "https://www.dw.com/ar/%D8%A8%D8%B9%D8%AF-12-%D8%B9%D8%A7%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82%E2%80%A6-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A/a-80295669?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "transport",
    "language": "ar",
    "publishedAt": "2026-12-25T12:23:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "4f49cdc0913dab21",
@@ -1026,12 +1150,14 @@
    "url": "https://www.dw.com/ar/%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D9%8A%D9%88%D8%B6%D8%AD%D9%88%D9%86-%D8%AD%D8%AF%D9%88%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A9-%D9%88%D8%B2%D9%8A%D8%B1-%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%B3%D9%83%D8%B3%D9%88%D9%86%D9%8A%D8%A7-%D8%A3%D9%86%D9%87%D8%A7%D9%84%D8%AA-%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%A8%D8%AF%D9%8A%D9%84/a-80295211?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-25T12:21:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "72216381fdf2b518",
@@ -1044,7 +1170,9 @@
    "publishedAt": "2026-12-25T12:15:39.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "55edbef74a1dbf2e",
@@ -1057,7 +1185,9 @@
    "publishedAt": "2026-12-25T11:57:50.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "5dd0ef35671d5b4f",
@@ -1070,7 +1200,9 @@
    "publishedAt": "2026-12-25T11:33:50.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "22d5029f03d7c37f",
@@ -1083,7 +1215,9 @@
    "publishedAt": "2026-12-25T11:28:15.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "09120795d6b1ec17",
@@ -1096,7 +1230,9 @@
    "publishedAt": "2026-12-25T11:27:53.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "56e6a12997478e25",
@@ -1104,12 +1240,14 @@
    "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261225-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D9%82%D8%AA%D9%84%D9%89-%D9%83%D9%8A%D9%86%D8%B4%D8%A7%D8%B3%D8%A7-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA",
    "sourceId": "france24ar",
    "sourceName": "فرانس ٢٤ عربي",
-   "section": "world",
+   "section": "transport",
    "language": "ar",
    "publishedAt": "2026-12-25T11:23:30.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "163b7605d7857557",
@@ -1122,7 +1260,9 @@
    "publishedAt": "2026-12-25T11:11:47.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "93ff4da34be8f251",
@@ -1130,12 +1270,14 @@
    "url": "https://www.dw.com/ar/%D9%82%D9%8A%D9%88%D8%AF-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86/a-80294633?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "tech",
    "language": "ar",
    "publishedAt": "2026-12-25T10:05:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "22a515c68021b52c",
@@ -1148,7 +1290,9 @@
    "publishedAt": "2026-12-25T09:50:28.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "7a441cbc5a6bbf0e",
@@ -1161,7 +1305,9 @@
    "publishedAt": "2026-12-25T07:27:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "a963e5cd95fe77be",
@@ -1174,7 +1320,9 @@
    "publishedAt": "2026-12-25T07:23:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "55ac05b07043a2c9",
@@ -1182,12 +1330,14 @@
    "url": "https://www.dw.com/ar/%D9%81%D9%8A-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A3%D9%8A%D9%86-%D9%88%D9%83%D9%8A%D9%81-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9%D8%9F/a-80292872?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-24T21:26:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "1980897f4635c046",
@@ -1200,7 +1350,9 @@
    "publishedAt": "2026-12-24T21:08:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "e06fb4c4d0229f85",
@@ -1208,12 +1360,14 @@
    "url": "https://www.dw.com/ar/%D9%85%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%85%D8%B5%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9-%D8%B5%D8%AD%D9%81%D9%8A/a-80291226?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "masr",
    "language": "ar",
    "publishedAt": "2026-12-24T19:05:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "12ff1d8fb9dff99b",
@@ -1226,7 +1380,9 @@
    "publishedAt": "2026-12-24T17:08:40.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "3ac3e8aeef87b9a9",
@@ -1234,12 +1390,14 @@
    "url": "https://www.bbc.com/arabic/watch/cr2kk09498wqo?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "culture",
    "language": "ar",
    "publishedAt": "2026-12-24T16:51:44.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "2ae3104119eb08b9",
@@ -1252,7 +1410,9 @@
    "publishedAt": "2026-12-24T16:48:22.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 83,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "88ed02672f3860a6",
@@ -1260,12 +1420,14 @@
    "url": "https://www.dw.com/ar/%D9%87%D8%AF%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A8%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D8%AE%D8%B4%D8%A8-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%88%D8%AE%D9%8A%D9%88%D8%B7-%D8%A7%D9%84%D8%AA%D8%B7%D8%B1%D9%8A%D8%B2-%D9%8A%D8%AA%D8%AD%D8%AF%D9%91%D9%8A%D8%A7%D9%86-%D8%B1%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9/a-80281954?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "misc",
    "language": "ar",
    "publishedAt": "2026-12-24T14:15:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "d61bfb670429c704",
@@ -1278,7 +1440,9 @@
    "publishedAt": "2026-12-24T07:55:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "42699f8bff83d7de",
@@ -1291,7 +1455,9 @@
    "publishedAt": "2026-12-24T06:43:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "c282f2dadbf6d567",
@@ -1304,7 +1470,9 @@
    "publishedAt": "2026-12-24T06:41:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "55a73def4d099241",
@@ -1317,7 +1485,9 @@
    "publishedAt": "2026-12-24T05:59:07.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "eccdc4162aaec679",
@@ -1325,12 +1495,14 @@
    "url": "https://www.madamasr.com/2026/12/23/news/u/%d8%aa%d8%ad%d9%88%d9%8f%d9%91%d9%84-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%84%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d9%85%d8%b9%d9%8a%d8%b4%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b7%d9%86-%d9%882",
    "sourceId": "madamasr",
    "sourceName": "مدى مصر",
-   "section": "masr",
+   "section": "economy",
    "language": "ar",
    "publishedAt": "2026-12-23T17:46:41.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 83,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "68f574fb10ffcfc7",
@@ -1343,7 +1515,9 @@
    "publishedAt": "2026-12-23T17:15:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "287cdbf772e7e4f6",
@@ -1356,7 +1530,9 @@
    "publishedAt": "2026-12-23T07:13:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "6bb76f8b48f00a45",
@@ -1369,7 +1545,9 @@
    "publishedAt": "2026-12-22T18:45:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "5c3be6933d448987",
@@ -1382,7 +1560,9 @@
    "publishedAt": "2026-12-22T16:43:11.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 83,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "c88ff97833074d56",
@@ -1390,12 +1570,14 @@
    "url": "https://www.madamasr.com/2026/12/22/feature/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%a4%d8%ac%d9%84%d8%a9",
    "sourceId": "madamasr",
    "sourceName": "مدى مصر",
-   "section": "masr",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-22T16:29:20.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 83,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "34660d0ab29755b5",
@@ -1408,7 +1590,9 @@
    "publishedAt": "2026-12-22T13:20:59.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "575bbeda734e2d59",
@@ -1421,7 +1605,9 @@
    "publishedAt": "2026-12-22T06:45:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "3115105a4847421f",
@@ -1434,7 +1620,9 @@
    "publishedAt": "2026-12-22T06:12:01.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "01fe0a166d55227a",
@@ -1442,12 +1630,14 @@
    "url": "https://www.madamasr.com/2026/12/21/news/u/%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%88%d9%86-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1-%d9%85%d9%8a%d8%a7%d9%87-%d8%b3%d8%a7%d8%ae%d9%86%d8%a9-%d9%84%d9%84%d8%a8%d9%8a%d8%b9",
    "sourceId": "madamasr",
    "sourceName": "مدى مصر",
-   "section": "masr",
+   "section": "misc",
    "language": "ar",
    "publishedAt": "2026-12-21T18:34:24.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 83,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "b2f190e2b5d82d3f",
@@ -1455,12 +1645,14 @@
    "url": "https://www.dw.com/ar/dw-%D8%AA%D8%AA%D8%AD%D9%82%D9%82-%D9%83%D9%8A%D9%81-%D9%8A%D9%85%D9%83%D9%86%D9%86%D9%8A-%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%B5%D9%8A%D8%AF%D9%8A%D9%86%D8%9F/a-80157827?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "tech",
    "language": "ar",
    "publishedAt": "2026-12-21T17:52:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "5c21273eeae791d6",
@@ -1473,7 +1665,9 @@
    "publishedAt": "2026-12-21T17:17:53.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 83,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "2ebd2942a0d42f40",
@@ -1486,7 +1680,9 @@
    "publishedAt": "2026-12-21T14:12:54.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 83,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "b444328ab117e30c",
@@ -1499,7 +1695,9 @@
    "publishedAt": "2026-12-21T13:13:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "2ee4a65a2f73c5ae",
@@ -1507,12 +1705,14 @@
    "url": "https://www.dw.com/ar/%D8%B2%D9%81%D8%A7%D9%81-%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A-%D9%88%D9%83%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%AF%D8%AE%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%82%D9%81%D8%B5-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A/a-80270170?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "economy",
    "language": "ar",
    "publishedAt": "2026-12-21T12:39:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "0a443f16601b005a",
@@ -1520,12 +1720,14 @@
    "url": "https://www.bbc.com/arabic/watch/c65yypl7rg4ro?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "masr",
    "language": "ar",
    "publishedAt": "2026-12-21T09:54:02.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "32be6ca50bbd0996",
@@ -1538,7 +1740,9 @@
    "publishedAt": "2026-12-20T13:19:13.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "db4d712416077f27",
@@ -1546,12 +1750,14 @@
    "url": "https://www.dw.com/ar/%D8%B2%D9%88%D8%AC%D8%A9-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AA%D9%81%D8%A7%D8%AC%D8%A6-%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D9%8A%D9%87%D8%A7-%D8%A8%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A9-%D8%AC%D8%B0%D8%A7%D8%A8%D8%A9-%D9%85%D9%86-%D8%B9%D8%A7%D9%84%D9%85-%D8%A8%D9%88%D9%83%D9%8A%D9%85%D9%88%D9%86/a-80266119?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "sports",
    "language": "ar",
    "publishedAt": "2026-12-20T07:35:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "573248d500bf08bc",
@@ -1559,12 +1765,14 @@
    "url": "https://www.dw.com/ar/%D8%A7%D9%84%D9%81%D9%8A%D8%A7%D8%BA%D8%B1%D8%A7-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A2%D9%81%D8%A7%D9%82%D8%A7-%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D9%85%D8%B1%D8%B6-%D9%86%D8%A7%D8%AF%D8%B1-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84/a-80262232?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "misc",
    "language": "ar",
    "publishedAt": "2026-12-20T07:32:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "261f2b53a183380e",
@@ -1577,7 +1785,9 @@
    "publishedAt": "2026-12-20T07:16:56.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "508adabbe9f36df5",
@@ -1585,12 +1795,14 @@
    "url": "https://www.dw.com/ar/%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B5%D9%8A%D9%86/a-80239737?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "tech",
    "language": "ar",
    "publishedAt": "2026-12-19T18:54:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "8f2dbb9448f1ef43",
@@ -1603,7 +1815,9 @@
    "publishedAt": "2026-12-19T15:56:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "aaba7249c2b0653c",
@@ -1616,7 +1830,9 @@
    "publishedAt": "2026-12-19T14:06:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "9e67215a7a88193b",
@@ -1629,7 +1845,9 @@
    "publishedAt": "2026-12-19T12:36:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "c70c012cf5c4d66b",
@@ -1642,7 +1860,9 @@
    "publishedAt": "2026-12-19T07:02:10.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "15330f19dcf05ef4",
@@ -1650,12 +1870,14 @@
    "url": "https://www.dw.com/ar/%D9%81%D9%8A%D8%B1%D9%88%D8%B3-%D8%BA%D8%A7%D9%85%D8%B6-%D9%8A%D9%86%D8%AA%D9%82%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%A8%D9%82%D8%A7%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9%D8%9F/a-80254815?maca=ara-rss-ar-all-1125-rdf",
    "sourceId": "dwarabic",
    "sourceName": "DW عربية",
-   "section": "world",
+   "section": "misc",
    "language": "ar",
    "publishedAt": "2026-12-19T06:56:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "5ff1b4a2adae9c2a",
@@ -1668,7 +1890,9 @@
    "publishedAt": "2026-12-18T17:07:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 89,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "27cafc67a418e9aa",
@@ -1676,12 +1900,14 @@
    "url": "https://www.bbc.com/arabic/articles/cw30g0l87n55o?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "politics",
    "language": "ar",
    "publishedAt": "2026-12-18T16:14:01.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "55e05b0f1a4d5200",
@@ -1694,7 +1920,9 @@
    "publishedAt": "2026-12-17T14:48:18.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "6c803fe4d24f9ee4",
@@ -1702,12 +1930,15 @@
    "url": "https://www.bbc.com/arabic/articles/c85y1vxvp2g6o?at_medium=RSS&at_campaign=rss",
    "sourceId": "bbcarabic",
    "sourceName": "بي بي سي عربي",
-   "section": "world",
+   "section": "masr",
    "language": "ar",
    "publishedAt": "2026-12-12T07:36:51.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   }
- ]
+ ],
+ "publishedAt": "2026-12-26T03:19:02.671Z"
 }

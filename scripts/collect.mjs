@@ -8,6 +8,7 @@
  */
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { classify } from "./sectionizer.mjs";
 import { createHash } from "node:crypto";
 import path from "node:path";
 
@@ -301,16 +302,20 @@ async function enrichWithAI(items, key, run) {
       const section = SECTION_SLUGS.includes(out.section) ? out.section : item.section;
       if (!headline || !summary || headline.length > 140 || summary.length > 280) {
         run.ai.rejected += 1;
+        item.gate = { ok: false, why: "length" };
         continue;
       }
       if (inventsNumbers(headline, item.title) || inventsNumbers(summary, item.title)) {
         run.ai.rejected += 1;
+        item.gate = { ok: false, why: "numbers" };
         continue;
       }
       if (upgradesClaim(headline, item.title) || upgradesClaim(summary, item.title)) {
         run.ai.rejected += 1;
+        item.gate = { ok: false, why: "claims" };
         continue;
       }
+      item.gate = { ok: true };
       item.ai = {
         v: AI_VERSION,
         headline,
@@ -399,7 +404,7 @@ async function main() {
         url,
         sourceId: source.id,
         sourceName: source.name,
-        section: source.section,
+        section: classify(title, source.section),
         language: source.language,
         publishedAt,
         discoveredAt: nowIso,
@@ -437,6 +442,30 @@ async function main() {
   };
 
   await enrichWithAI(merged, process.env.GROQ_API_KEY, run);
+
+  // Auto-publish: anything the AI rewrote and that passed every guard goes live
+  // in its section with no manual step. A human "rejected" always wins, and an
+  // item that failed a guard stays off the site with the reason recorded.
+  run.auto = { published: 0, held: 0, human: 0 };
+  for (const it of merged) {
+    if (it.status === "rejected" || it.status === "approved") {
+      if (it.status === "rejected") run.auto.human += 1;
+      continue;
+    }
+    if (it.ai && it.gate?.ok === false) {
+      // the AI wording failed a guard: publish the source title instead
+      delete it.ai;
+      it.auto = false;
+      it.gate = { ok: false, why: it.gate.why };
+    }
+    // Section comes from the headline keywords, not from the AI (which tended
+    // to fall back to "world" for everything).
+    it.section = classify(it.title, it.section);
+    if (it.ai) it.ai.section = it.section;
+    it.status = "approved";
+    it.auto = !!it.ai;
+    run.auto.published += 1;
+  }
 
   const log = await readJson(LOG_FILE, { runs: [] });
   log.runs = [

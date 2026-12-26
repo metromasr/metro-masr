@@ -5,6 +5,7 @@ import ArticleCard from "@/components/ArticleCard";
 import Breaking from "@/components/Breaking";
 import LeadStory from "@/components/LeadStory";
 import MostRead from "@/components/MostRead";
+import WireFeed from "@/components/WireFeed";
 import Promo from "@/components/Promo";
 import SectionCards from "@/components/SectionCards";
 import { featured, latestExcept } from "@/lib/queries";

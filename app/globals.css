@@ -544,3 +544,10 @@ button { font-family: inherit; }
 .ghalt form { display: grid; gap: 8px; margin-top: 8px; }
 .ghalt input { border: 1px solid var(--line); background: #fbf6ea; padding: 9px 10px; font: inherit; font-size: 14px; width: 100%; }
 .ghalt button { background: var(--ox); color: #fff; border: 0; padding: 11px; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
+
+/* approved items from the collector, inside a section */
+.wirefeed ul { list-style: none; margin: 0; padding: 0; }
+.wirefeed li { border-bottom: 1px solid var(--line); padding: 10px 0; display: flex; gap: 10px; align-items: baseline; justify-content: space-between; }
+.wirefeed a { color: var(--ink); text-decoration: none; font-size: 16px; }
+.wirefeed a:hover { color: var(--ox); }
+.wirefeed .src { color: var(--faint); font-size: 12px; white-space: nowrap; }

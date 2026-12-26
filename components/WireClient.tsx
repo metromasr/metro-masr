@@ -68,8 +68,8 @@ export default function WireClient() {
   const items = useMemo(() => {
     if (!data) return [];
     const visible = data.items
-      .filter((i: any) => i.status !== "rejected")
-      .sort((a: any, b: any) => (b.status === "approved" ? 1 : 0) - (a.status === "approved" ? 1 : 0));
+      .filter((i: any) => i.status === "approved")
+      ;
     const withSection = visible.map((i) => ({ ...i, section: i.ai?.section ?? i.section }));
     return filter === "all" ? withSection : withSection.filter((i) => i.section === filter);
   }, [data, filter]);

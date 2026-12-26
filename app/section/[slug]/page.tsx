@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Chrome from "@/components/Chrome";
 import ArticleCard from "@/components/ArticleCard";
 import SortableList from "@/components/SortableList";
+import WireFeed from "@/components/WireFeed";
 import { SECTIONS } from "@/lib/sections";
 import { bySection, toArabicDigits } from "@/lib/queries";
 import { absolute } from "@/lib/site";
@@ -69,6 +70,7 @@ export default async function SectionPage({ params }: Props) {
             ) : null}
           </>
         )}
+        <WireFeed slug={section.slug} limit={8} heading={`آخر أخبار ${section.label} من المصادر`} />
         <div style={{ height: 26 }} />
       </div>
     </Chrome>

@@ -1,0 +1,69 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { SITE } from "@/lib/site";
+
+type WireItem = {
+  id: string;
+  title: string;
+  url: string;
+  sourceName: string;
+  publishedAt: string | null;
+  status?: string;
+  ai?: { headline: string; summary: string; section: string };
+};
+
+// Approved items from the automatic collector, shown inside a section.
+// The data file is read in the browser, so a newly published item shows up
+// without waiting for a rebuild, and a rejected one disappears the same way.
+export default function WireFeed({
+  slug,
+  limit = 6,
+  heading = "من المصادر",
+}: {
+  slug?: string;
+  limit?: number;
+  heading?: string;
+}) {
+  const [items, setItems] = useState<WireItem[] | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    fetch(`${SITE.basePath}/wire/items.json`, { cache: "no-store" })
+      .then((r) => r.json())
+      .then((d) => {
+        if (!alive) return;
+        const all: WireItem[] = (d.items ?? []).filter((i: WireItem) => i.status === "approved");
+        const list = slug ? all.filter((i) => (i.ai?.section ?? "") === slug) : all;
+        setItems(
+          list
+            .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""))
+            .slice(0, limit)
+        );
+      })
+      .catch(() => alive && setItems([]));
+    return () => {
+      alive = false;
+    };
+  }, [slug, limit]);
+
+  if (!items || items.length === 0) return null;
+
+  return (
+    <section className="wirefeed">
+      <div className="pagehead" style={{ borderBottomWidth: 1, marginTop: 18 }}>
+        <h1 style={{ fontSize: 20 }}>{heading}</h1>
+      </div>
+      <ul>
+        {items.map((it) => (
+          <li key={it.id}>
+            <a href={it.url} target="_blank" rel="noopener noreferrer nofollow">
+              <b>{it.ai?.headline || it.title}</b>
+            </a>
+            <span className="src">{it.sourceName}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
