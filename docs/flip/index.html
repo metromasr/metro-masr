@@ -17,7 +17,6 @@
   @font-face { font-family: "Plex"; src: url("fonts/IBMPlexSansArabic-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
 
   :root {
-    --paper: #efe6d3;
     --ink: #14110e;
     --ox: #a01a1a;
     --soft: #4a433a;
@@ -26,6 +25,7 @@
     --display: "Amiri", "Times New Roman", serif;
     --head: "Almarai", "Segoe UI", sans-serif;
     --body: "Plex", "Segoe UI", system-ui, sans-serif;
+    --paper: radial-gradient(120% 60% at 50% 0%, #f8f0e0 0%, #efe5d1 55%, #e6d9c0 100%);
   }
 
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -44,23 +44,58 @@
     display: grid;
     grid-template-rows: 1fr auto;
     padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
-    background: #141110;
   }
 
   .stage {
     position: relative;
     margin: 6px 10px;
     min-height: 0;
+    -webkit-perspective: 1500px;
+    perspective: 1500px;
+    -webkit-perspective-origin: 88% 50%;
+    perspective-origin: 88% 50%;
+    touch-action: none;
   }
 
-  #book { width: 100%; height: 100%; }
+  .stack {
+    position: absolute; inset: 0;
+    background: var(--paper);
+    box-shadow: 0 14px 34px rgba(0,0,0,.5);
+    overflow: hidden;
+  }
+  .stack .page { position: absolute; inset: 0; }
 
-  /* the library's own chrome, restyled to nothing: no frame, no branding */
-  #book .stf__wrapper { background: transparent; box-shadow: none; }
-  #book .stf__block { background: transparent; }
+  .shade {
+    position: absolute; inset: 0; pointer-events: none;
+    background: #0b0908; opacity: 0; will-change: opacity;
+  }
+
+  .leaf {
+    position: absolute; inset: 0;
+    transform-origin: right center;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+  }
+  .face {
+    position: absolute; inset: 0;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    background: var(--paper);
+    box-shadow: 0 10px 26px rgba(0,0,0,.32);
+  }
+  .face.back {
+    transform: rotateY(180deg);
+    background: linear-gradient(to left, #e6d8bd, #f1e7d4 50%, #e2d3b6);
+  }
+  .edge {
+    position: absolute; inset: 0; pointer-events: none; z-index: 3;
+    background: linear-gradient(to left, rgba(0,0,0,.45), rgba(0,0,0,.12) 30%, rgba(255,255,255,.24) 58%, rgba(0,0,0,0) 100%);
+    opacity: 0; will-change: opacity;
+  }
 
   .page {
-    background: radial-gradient(120% 60% at 50% 0%, #f8f0e0 0%, #efe5d1 55%, #e6d9c0 100%);
+    background: var(--paper);
     overflow: hidden;
   }
   .sheet {
@@ -76,7 +111,7 @@
   }
   .mast b { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1; }
   .mast b span { color: var(--ox); }
-  .mast .d { font-size: 9.5px; color: var(--faint); letter-spacing: .02em; text-align: left; line-height: 1.5; }
+  .mast .d { font-size: 9.5px; color: var(--faint); text-align: left; line-height: 1.5; }
   .mast .d b { display: block; font-family: var(--body); font-size: 9.5px; color: var(--soft); font-weight: 700; }
 
   .strip {
@@ -89,7 +124,6 @@
   .strip .tag { color: var(--ox); font-weight: 800; }
   .strip .sep { color: var(--line); }
 
-  /* ---- lead ---- */
   .lead { padding: 10px 0 9px; border-bottom: 1px solid var(--ink); }
   .lead .k { display: inline-flex; align-items: center; gap: 6px; font-size: 9.5px; font-weight: 800; color: var(--ox); }
   .lead .k::after { content: ""; width: 18px; height: 1px; background: var(--ox); opacity: .5; }
@@ -99,16 +133,14 @@
     font-size: 25px; line-height: 1.26; font-weight: 700;
   }
   .lead .fig { margin: 9px 0 0; border: 1px solid var(--ink); overflow: hidden; background: #ddd0b6; }
-  .lead .fig img { display: block; width: 100%; aspect-ratio: 16 / 6.6; object-fit: cover; filter: grayscale(.35) sepia(.18) contrast(1.02); }
+  .lead .fig img { display: block; width: 100%; aspect-ratio: 16 / 6.6; object-fit: cover; }
   .lead .fig figcaption { font-size: 8.5px; color: var(--faint); padding: 3px 6px; border-top: 1px solid var(--line); background: rgba(255,255,255,.35); }
   .lead .dek { margin: 8px 0 0; font-size: 12px; line-height: 1.7; color: var(--soft); }
 
-  /* ---- second story ---- */
   .second { padding: 9px 0 8px; border-bottom: 1px solid var(--line); }
   .second h2 { margin: 5px 0 0; font-family: var(--head); font-size: 16px; line-height: 1.5; font-weight: 800; }
   .second p { margin: 5px 0 0; font-size: 11.5px; line-height: 1.65; color: var(--soft); }
 
-  /* ---- two briefs, two columns ---- */
   .briefs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--line); }
   .brief { padding: 8px 0 8px 9px; }
   .brief + .brief { padding: 8px 9px 8px 0; border-inline-start: 1px solid var(--line); }
@@ -130,7 +162,6 @@
   .pf b { font-family: var(--display); font-size: 12px; color: var(--ink); font-weight: 700; }
   .pf .n { font-weight: 700; color: var(--soft); }
 
-  /* ---- controls ---- */
   .bar {
     display: flex; align-items: center; justify-content: center; gap: 12px;
     padding: 4px 0 10px; color: #cfc4b2; font-size: 11px;
@@ -153,13 +184,20 @@
 
   .loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--soft); font-size: 13px; }
 
-  @media (prefers-reduced-motion: reduce) { .leaf { transition: none !important; } }
 </style>
 </head>
 <body>
 <div class="app">
-  <div class="stage">
-    <div id="book"><div class="loading" id="loading">جارٍ تحميل الصفحات…</div></div>
+  <div class="stage" id="stage">
+    <div class="stack" id="stack"></div>
+    <div class="shade" id="shade"></div>
+    <div class="leaf" id="leaf">
+      <div class="face front">
+        <div class="page"><div class="loading" id="loading">جارٍ تحميل الصفحات…</div></div>
+      </div>
+      <div class="face back"></div>
+      <div class="edge" id="edge"></div>
+    </div>
     <div class="hint" id="hint">اسحب الصفحة لتقلبها</div>
   </div>
 
@@ -170,12 +208,17 @@
   </div>
 </div>
 
-<script src="vendor/page-flip.browser.js"></script>
 <script>
 (() => {
-  const bookEl = document.getElementById("book");
+  const stage = document.getElementById("stage");
+  const leaf = document.getElementById("leaf");
+  const front = leaf.querySelector(".face.front");
+  const stack = document.getElementById("stack");
+  const shade = document.getElementById("shade");
+  const edge = document.getElementById("edge");
   const counter = document.getElementById("counter");
   const hint = document.getElementById("hint");
+  const loading = document.getElementById("loading");
   const btnPrev = document.getElementById("prev");
   const btnNext = document.getElementById("next");
 
@@ -198,7 +241,8 @@
 
   const PER_PAGE = 5;
   const pages = [];
-  let flip = null;
+  let index = 0;
+  let stageW = 320;
 
   function sourceLine(story) {
     return `<div class="src"><span>${esc(story.source)}</span><span>·</span><a href="${esc(story.url)}" target="_blank" rel="noopener noreferrer nofollow">اقرأ في المصدر ↗</a></div>`;
@@ -242,7 +286,7 @@
     const [lead, second, ...briefs] = page;
     const d = new Date();
     const dateLine = `${DAYS[d.getDay()]} ${ar(d.getDate())} ${MONTHS[d.getMonth()]} ${ar(d.getFullYear())}`;
-    return `<div class="page"><div class="sheet">
+    return `<div class="sheet">
       <header class="mast">
         <b>مترو <span>مصر</span></b>
         <span class="d"><b>${dateLine}</b>العدد الأول</span>
@@ -260,107 +304,204 @@
         <b>مترو مصر .. دائمًا معك</b>
         <span class="n">صفحة ${ar(pageIndex + 1)} من ${ar(total)}</span>
       </footer>
-    </div></div>`;
+    </div>`;
   }
 
-  function updateControls() {
-    if (!flip) return;
-    const index = flip.getCurrentPageIndex();
-    const total = flip.getPageCount();
+  let progress = 0;          // 0 = flat on the spine, 1 = fully turned over
+  let turning = false;
+  let anims = [];
+  const TURN_MS = 520;
+
+  function render(p) {
+    progress = p;
+    leaf.style.transform = `rotateY(${-180 * p}deg)`;
+    edge.style.opacity = String(Math.min(1, p * 1.15));
+    shade.style.opacity = String(p * 0.42);
+  }
+
+  function stopAnims() {
+    for (let i = 0; i < anims.length; i++) { try { anims[i].cancel(); } catch (e) {} }
+    anims = [];
+  }
+
+  function paint() {
+    const total = pages.length;
+    front.innerHTML = pageHTML(pages[index], index, total);
+    stack.innerHTML = index + 1 < total
+      ? `<div class="page">${pageHTML(pages[index + 1], index + 1, total)}</div>`
+      : "";
     counter.textContent = `صفحة ${ar(index + 1)} من ${ar(total)}`;
-    btnPrev.disabled = index <= 0;
+    btnPrev.disabled = index === 0;
     btnNext.disabled = index >= total - 1;
+    stopAnims();
+    leaf.style.transform = "";
+    render(0);
   }
 
-  function mount() {
-    bookEl.innerHTML = pages.map((page, i) => pageHTML(page, i, pages.length)).join("");
-
-    // size the sheet to the space it actually has, so the page fills the screen
-    const rect = bookEl.getBoundingClientRect();
-    flip = new St.PageFlip(bookEl, {
-      width: Math.max(280, Math.round(rect.width)),
-      height: Math.max(420, Math.round(rect.height)),
-      size: "stretch",
-      minWidth: 280,
-      maxWidth: 620,
-      minHeight: 420,
-      maxHeight: 1200,
-      drawShadow: true,
-      flippingTime: 800,
-      usePortrait: true,
-      showCover: false,
-      mobileScrollSupport: false,
-      maxShadowOpacity: 0.32,
-      swipeDistance: 12,
-      showPageCorners: false,
-      disableFlipByClick: true,
-      useMouseEvents: false,
-    });
-
-    flip.loadFromHTML(bookEl.querySelectorAll(".page"));
-    flip.on("flip", updateControls);
-    updateControls();
-
-    // One sheet at a time: ignore input while a turn is still running, so a
-    // quick second gesture cannot skip a page.
-    let busyUntil = 0;
-    const turnTo = (target) => {
-      if (performance.now() < busyUntil) return;
-      if (target < 0 || target > flip.getPageCount() - 1) return;
-      if (target === flip.getCurrentPageIndex()) return;
-      busyUntil = performance.now() + 900;
-      flip.turnToPage(target);
-    };
-    const nextPage = () => turnTo(flip.getCurrentPageIndex() + 1);
-    const prevPage = () => turnTo(flip.getCurrentPageIndex() - 1);
-    btnNext.addEventListener("click", nextPage);
-    btnPrev.addEventListener("click", prevPage);
-
-    // The library draws the turn; the gesture is read here so a drag always
-    // lands on the page it was heading for.
-    let drag = null;
-    const onDown = (event) => {
-      const point = event.touches ? event.touches[0] : event;
-      drag = { x: point.clientX, y: point.clientY, moved: false, dir: 0 };
-    };
-    const onMove = (event) => {
-      if (!drag) return;
-      const point = event.touches ? event.touches[0] : event;
-      const dx = point.clientX - drag.x;
-      const dy = point.clientY - drag.y;
-      if (!drag.moved) {
-        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
-        if (Math.abs(dy) > Math.abs(dx)) { drag = null; return; }
-        drag.moved = true;
-        drag.dir = dx < 0 ? 1 : -1;
+  /**
+   * Swing the sheet from wherever it is now to `to` (0 flat, 1 turned over).
+   * Driven by the Web Animations API instead of a CSS transition: iOS Safari
+   * drops CSS transitions on this kind of 3D transform in some cases, and a
+   * phone with Reduce Motion on skips them outright, which is what made the
+   * page look like it jumped to the next one with no turn.
+   */
+  function swing(to, ms) {
+    return new Promise((resolve) => {
+      const from = progress;
+      if (Math.abs(to - from) < 0.002 || typeof leaf.animate !== "function") {
+        stopAnims();
+        leaf.style.transform = "";
+        render(to);
+        resolve();
+        return;
       }
-      if (event.cancelable) event.preventDefault();
-    };
-    const onUp = () => {
-      if (!drag) return;
-      const dir = drag.dir;
-      const moved = drag.moved;
-      drag = null;
-      if (!moved) return;
-      if (dir > 0) nextPage();
-      else prevPage();
-    };
-
-    bookEl.addEventListener("pointerdown", onDown);
-    bookEl.addEventListener("pointermove", onMove, { passive: false });
-    bookEl.addEventListener("pointerup", onUp);
-    bookEl.addEventListener("pointercancel", onUp);
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "ArrowLeft") nextPage();
-      if (event.key === "ArrowRight") prevPage();
+      stopAnims();
+      leaf.style.transform = "";
+      const options = { duration: ms, easing: "cubic-bezier(.32,.72,.18,1)", fill: "both" };
+      const sheet = leaf.animate(
+        [{ transform: `rotateY(${-180 * from}deg)` }, { transform: `rotateY(${-180 * to}deg)` }],
+        options
+      );
+      const lip = edge.animate(
+        [{ opacity: String(Math.min(1, from * 1.15)) }, { opacity: String(Math.min(1, to * 1.15)) }],
+        options
+      );
+      const dim = shade.animate(
+        [{ opacity: String(from * 0.42) }, { opacity: String(to * 0.42) }],
+        options
+      );
+      anims = [sheet, lip, dim];
+      let landed = false;
+      const settle = () => {
+        if (landed) return;
+        landed = true;
+        stopAnims();
+        leaf.style.transform = "";
+        render(to);
+        resolve();
+      };
+      sheet.finished.then(settle, () => {});
+      setTimeout(settle, ms + 300);   // a dropped frame must never strand the book
     });
-
-    window.__state = () => ({ index: flip.getCurrentPageIndex(), total: flip.getPageCount() });
-    window.__turn = (direction) => (direction === "back" ? flip.flipPrev() : flip.flipNext());
-    window.__flipTo = (i) => flip.turnToPage(i);
-
-    setTimeout(() => hint.classList.add("gone"), 6000);
   }
+
+  async function land(direction) {
+    if (turning) return;
+    turning = true;
+    const forward = direction === "forward";
+    await swing(forward ? 1 : 0, TURN_MS);
+    if (forward) index = Math.min(index + 1, pages.length - 1);
+    else index = Math.max(0, index - 1);
+    paint();
+    turning = false;
+  }
+
+  function liftPrevious() {
+    if (turning || index <= 0) return false;
+    front.innerHTML = pageHTML(pages[index - 1], index - 1, pages.length);
+    stack.innerHTML = `<div class="page">${pageHTML(pages[index], index, pages.length)}</div>`;
+    stopAnims();
+    leaf.style.transform = "";
+    render(1);
+    return true;
+  }
+
+  let drag = null;
+  let frame = 0;
+
+  function onDown(event) {
+    if (turning || pages.length < 2) return;
+    const point = event.touches ? event.touches[0] : event;
+    drag = { x: point.clientX, y: point.clientY, started: false, dir: null };
+    hint.classList.add("gone");
+  }
+
+  function onMove(event) {
+    if (!drag) return;
+    const point = event.touches ? event.touches[0] : event;
+    const dx = point.clientX - drag.x;
+    const dy = point.clientY - drag.y;
+
+    if (!drag.started) {
+      if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+      if (Math.abs(dy) > Math.abs(dx)) { drag = null; return; }
+      drag.started = true;
+      if (dx < 0) {
+        if (index >= pages.length - 1) { drag = null; return; }
+        drag.dir = "forward";
+        stopAnims();
+        leaf.style.transform = "";
+        render(0);
+      } else {
+        if (!liftPrevious()) { drag = null; return; }
+        drag.dir = "backward";
+      }
+    }
+    if (event.cancelable) event.preventDefault();
+
+    const travel = stageW * 0.8;
+    const p = drag.dir === "forward"
+      ? Math.max(0, Math.min(1, -dx / travel))
+      : Math.max(0, Math.min(1, 1 - dx / travel));
+    if (!frame) frame = requestAnimationFrame(() => { frame = 0; render(p); });
+  }
+
+  function onUp() {
+    if (!drag) return;
+    const dir = drag.dir;
+    drag = null;
+    if (!dir) return;
+    land(dir);
+  }
+
+  stage.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse") { try { stage.setPointerCapture(event.pointerId); } catch (e) {} }
+    onDown(event);
+  });
+  stage.addEventListener("pointermove", onMove, { passive: false });
+  stage.addEventListener("pointerup", onUp);
+  stage.addEventListener("pointercancel", onUp);
+
+  function goNext() {
+    if (turning || index >= pages.length - 1) return;
+    stopAnims();
+    leaf.style.transform = "";
+    render(0);
+    land("forward");
+  }
+  function goPrev() {
+    if (turning || index <= 0) return;
+    if (liftPrevious()) land("backward");
+  }
+
+  btnNext.addEventListener("click", goNext);
+  btnPrev.addEventListener("click", goPrev);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") goNext();
+    if (event.key === "ArrowRight") goPrev();
+  });
+  addEventListener("resize", () => { stageW = stage.clientWidth || 320; });
+  stageW = stage.clientWidth || 320;
+
+  window.__state = () => ({ index, total: pages.length, turning, progress, anims: anims.length });
+  window.__next = goNext;
+  window.__anim = () => anims.map((a) => ({ t: Math.round(a.currentTime || 0), s: a.playState }));
+  window.__prev = goPrev;
+  window.__flip = (p) => { stopAnims(); leaf.style.transform = ""; render(p); };
+  window.__flipBack = (q) => {
+    if (!liftPrevious()) return;
+    stopAnims();
+    leaf.style.transform = "";
+    render(1 - q);
+  };
+  window.__angle = () => {
+    const m = getComputedStyle(leaf).transform;
+    if (!m || m === "none") return 0;
+    const nums = m.replace(/^matrix(3d)?\(|\)$/g, "").split(",").map(Number);
+    return m.startsWith("matrix3d")
+      ? Math.round((Math.atan2(-nums[1], nums[0]) * 180) / Math.PI)
+      : Math.round((Math.atan2(nums[1], nums[0]) * 180) / Math.PI);
+  };
 
   const SOURCES = [
     "https://raw.githubusercontent.com/metromasr/metro-masr/main/public/wire/items.json",
@@ -391,10 +532,11 @@
         image: i.image || null,
       }));
       for (let i = 0; i < stories.length; i += PER_PAGE) pages.push(stories.slice(i, i + PER_PAGE));
-      if (!pages.length) { bookEl.innerHTML = '<div class="loading">لا توجد أخبار الآن.</div>'; return; }
-      mount();
+      if (!pages.length) { loading.textContent = "لا توجد أخبار الآن."; return; }
+      paint();
+      setTimeout(() => hint.classList.add("gone"), 6000);
     })
-    .catch(() => { bookEl.innerHTML = '<div class="loading">تعذّر تحميل الأخبار.</div>'; });
+    .catch(() => { loading.textContent = "تعذّر تحميل الأخبار."; });
 })();
 </script>
 </body>
