@@ -1,6 +1,57 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-26T12:35:47.507Z",
+   "sources": [
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 1
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 9
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 2
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 50,
+     "kept": 0
+    }
+   ],
+   "added": 12,
+   "duplicates": 83,
+   "rejected": 14,
+   "ai": {
+    "model": "openai/gpt-oss-120b",
+    "queued": 12,
+    "ok": 7,
+    "failed": 0,
+    "rejected": 0,
+    "missing": 5
+   },
+   "auto": {
+    "published": 12,
+    "held": 0,
+    "human": 1
+   },
+   "finishedAt": "2026-12-26T12:35:51.904Z",
+   "total": 195
+  },
+  {
    "startedAt": "2026-12-26T07:07:05.904Z",
    "sources": [
     {
@@ -544,54 +595,54 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-26T07:07:05.904Z",
+  "startedAt": "2026-12-26T12:35:47.507Z",
   "sources": [
    {
     "id": "madamasr",
     "name": "مدى مصر",
     "ok": true,
     "fetched": 10,
-    "kept": 0
+    "kept": 1
    },
    {
     "id": "aljazeera",
     "name": "الجزيرة نت",
     "ok": true,
     "fetched": 25,
-    "kept": 6
+    "kept": 9
    },
    {
     "id": "france24ar",
     "name": "فرانس ٢٤ عربي",
     "ok": true,
     "fetched": 24,
-    "kept": 0
+    "kept": 2
    },
    {
     "id": "dwarabic",
     "name": "DW عربية",
     "ok": true,
-    "fetched": 48,
-    "kept": 2
+    "fetched": 50,
+    "kept": 0
    }
   ],
-  "added": 8,
+  "added": 12,
   "duplicates": 83,
-  "rejected": 16,
+  "rejected": 14,
   "ai": {
    "model": "openai/gpt-oss-120b",
    "queued": 12,
    "ok": 7,
    "failed": 0,
-   "rejected": 2,
-   "missing": 3
+   "rejected": 0,
+   "missing": 5
   },
   "auto": {
-   "published": 8,
+   "published": 12,
    "held": 0,
    "human": 1
   },
-  "finishedAt": "2026-12-26T07:07:10.726Z",
-  "total": 128
+  "finishedAt": "2026-12-26T12:35:51.904Z",
+  "total": 195
  }
 }
