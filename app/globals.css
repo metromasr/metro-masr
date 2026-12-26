@@ -606,3 +606,23 @@ button { font-family: inherit; }
   color: #f3ead9;
   letter-spacing: .01em;
 }
+
+/* ---------- Request Desktop Site on a phone ----------
+   Safari sends a desktop user agent but keeps the narrow layout viewport, so the
+   max-width rules above still fire. When the head script marks the document as a
+   desktop, put the wide layout back explicitly; the sheet scrolls sideways. */
+html[data-desk] .sheet { border: 1px solid #0d0b0a; }
+html[data-desk] .wrap { padding: 0 22px; }
+html[data-desk] .strip .in { gap: 14px; height: 42px; font-size: 11.5px; }
+html[data-desk] .strip .soc, html[data-desk] .strip .weather { display: flex; }
+html[data-desk] .body { grid-template-columns: 296px minmax(0, 1fr) 296px; padding: 18px 0 26px; }
+html[data-desk] .lead { grid-template-columns: 1fr 1fr; gap: 22px; }
+html[data-desk] .leadmedia { order: 0; margin-bottom: 0; }
+html[data-desk] .lead h2 { font-size: 32px; }
+html[data-desk] .cards { grid-template-columns: repeat(3, 1fr); }
+html[data-desk] .card img { height: 122px; }
+html[data-desk] .promo img { height: 168px; }
+html[data-desk] .mast .art { display: block; }
+html[data-desk] .rail-right, html[data-desk] .rail-left { order: 0; }
+html[data-desk] .bottom .in { height: 52px; font-size: 15px; }
+html[data-desk] .footer .frow { grid-template-columns: 1fr 1fr 1fr; }
