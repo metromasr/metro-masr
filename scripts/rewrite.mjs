@@ -24,6 +24,12 @@ const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
 const MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
 const KEY = process.env.GROQ_API_KEY || "";
 const MAX_PER_RUN = Number(process.env.REWRITE_MAX || 12);
+// The free model quota is shared by every cycle of the day, so the batch size
+// learns: it shrinks when the provider says 429 and grows again after two
+// clean cycles. A daily ceiling stops an early burst eating the whole day.
+const DAILY_MAX = Number(process.env.REWRITE_DAILY_MAX || 240);
+const START_BATCH = Number(process.env.REWRITE_START_BATCH || 6);
+const BACKOFF_MS = Number(process.env.REWRITE_BACKOFF_MIN || 8) * 60 * 1000;
 const VERSION = 1;
 const MAX_SOURCE_CHARS = 3200;
 
@@ -198,12 +204,59 @@ async function main() {
     return;
   }
 
-  const queue = data.items
+  const now = Date.now();
+  const state = data.rewriteState || (data.rewriteState = { size: START_BATCH, dayKey: "", dayCount: 0, streak: 0, backoffUntil: 0 });
+  const dayKey = new Date().toISOString().slice(0, 10);
+  if (state.dayKey !== dayKey) {
+    state.dayKey = dayKey;
+    state.dayCount = 0;
+  }
+  const backlog = data.items
     .filter((it) => it.status === "approved")
-    .filter((it) => !it.rewrite || it.rewrite.v !== VERSION)
-    .slice(0, MAX_PER_RUN);
-
-  const run = { at: new Date().toISOString(), model: MODEL, queued: queue.length, done: 0, rejected: 0, failed: 0, reasons: {} };
+    .filter((it) => !it.rewrite || it.rewrite.v !== VERSION);
+  const budgetLeft = Math.max(0, DAILY_MAX - state.dayCount);
+  const waiting = now < (state.backoffUntil || 0);
+  const run = {
+    at: new Date().toISOString(),
+    model: MODEL,
+    batch: 0,
+    backlog: backlog.length,
+    budgetLeft,
+    queued: 0,
+    done: 0,
+    rejected: 0,
+    failed: 0,
+    reasons: {},
+    skipped: waiting ? "backoff" : budgetLeft === 0 ? "daily budget spent" : null,
+  };
+  if (run.skipped) {
+    // Learn from this cycle: a 429 halves the batch and parks the next attempt.
+  const rateLimited = Object.keys(run.reasons).some((r) => r.includes("429"));
+  if (rateLimited) {
+    state.size = Math.max(1, Math.floor(state.size / 2));
+    state.streak = 0;
+    state.backoffUntil = Date.now() + BACKOFF_MS;
+  } else if (run.done > 0 && run.failed === 0) {
+    state.streak = (state.streak || 0) + 1;
+    if (state.streak >= 2) {
+      state.size = Math.min(MAX_PER_RUN, state.size + 1);
+      state.streak = 0;
+    }
+  }
+  state.dayCount += run.done;
+  run.size = state.size;
+  run.dayCount = state.dayCount;
+  run.backlogAfter = Math.max(0, run.backlog - run.done);
+  run.rateLimited = rateLimited;
+  data.rewriteRun = run;
+    await writeFile(ITEMS_FILE, JSON.stringify(data, null, 1) + "\n");
+    console.log(JSON.stringify(run));
+    return;
+  }
+  const batch = Math.max(1, Math.min(state.size, MAX_PER_RUN, budgetLeft, backlog.length));
+  const queue = backlog.slice(0, batch);
+  run.batch = batch;
+  run.queued = queue.length;
 
   for (const item of queue) {
     const result = await callModel(item, names);
@@ -236,6 +289,24 @@ async function main() {
     run.done += 1;
   }
 
+  // Learn from this cycle: a 429 halves the batch and parks the next attempt.
+  const rateLimited = Object.keys(run.reasons).some((r) => r.includes("429"));
+  if (rateLimited) {
+    state.size = Math.max(1, Math.floor(state.size / 2));
+    state.streak = 0;
+    state.backoffUntil = Date.now() + BACKOFF_MS;
+  } else if (run.done > 0 && run.failed === 0) {
+    state.streak = (state.streak || 0) + 1;
+    if (state.streak >= 2) {
+      state.size = Math.min(MAX_PER_RUN, state.size + 1);
+      state.streak = 0;
+    }
+  }
+  state.dayCount += run.done;
+  run.size = state.size;
+  run.dayCount = state.dayCount;
+  run.backlogAfter = Math.max(0, run.backlog - run.done);
+  run.rateLimited = rateLimited;
   data.rewriteRun = run;
   await writeFile(ITEMS_FILE, JSON.stringify(data, null, 1) + "\n");
   console.log(JSON.stringify(run));
