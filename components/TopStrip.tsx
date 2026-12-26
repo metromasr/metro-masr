@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Bolt, Facebook, Instagram, Tiktok, XSocial, Youtube } from "./icons";
 import TopMeta from "./TopMeta";
 import { stripList } from "@/lib/queries";
+import { STRIP_MODE } from "@/lib/ui";
 
 /**
  * The urgent strip. It stays where it is on the page; what changed is the
@@ -11,9 +12,11 @@ import { stripList } from "@/lib/queries";
  */
 export default function TopStrip() {
   const items = stripList(8);
+  const still = STRIP_MODE === "static";
   // Two identical runs, so the loop has no seam. The second run is out of the
-  // tab order: a keyboard user meets each headline once.
-  const run = [...items, ...items];
+  // tab order: a keyboard user meets each headline once. The still version
+  // carries one run and does not move.
+  const run = still ? items : [...items, ...items];
 
   // A constant reading speed: about eleven characters a second, and never a
   // loop shorter than forty seconds.
@@ -30,10 +33,10 @@ export default function TopStrip() {
           عاجل
         </Link>
 
-        <div className="ticker">
+        <div className={still ? "ticker still" : "ticker"}>
           <div
             className="ticker-track"
-            style={{ animationDuration: `${seconds}s` }}
+            style={still ? undefined : { animationDuration: `${seconds}s` }}
           >
             {run.map((item, index) => (
               <Link

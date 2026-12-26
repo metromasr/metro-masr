@@ -70,6 +70,36 @@ export function breakingList(limit = 6, excludeIds: string[] = []): Article[] {
   return [...urgent, ...rest].slice(0, limit).map(toArticle);
 }
 
+// Words that carry no subject on their own. Dropped before comparing two
+// headlines, so two reports of one event meet.
+const STOPWORDS = new Set([
+  "في", "من", "على", "عن", "الى", "مع", "بعد", "قبل", "ان", "كان", "كانت",
+  "هذا", "هذه", "ذلك", "التي", "الذي", "ما", "لا", "لم", "قد", "كما", "بين",
+  "حتى", "كل", "او", "ثم", "هو", "هي", "اي", "عند", "لدى", "ضد", "خلال",
+  "دون", "نحو", "حول", "يوم", "اليوم", "امس", "غدا", "الان", "بسبب", "وسط",
+  "عدد", "مصادر", "تفاصيل", "جديد", "جديدة", "اخرى", "اخر",
+]);
+
+/** The subject words of a headline, with articles and filler removed. */
+function substance(headline: string): Set<string> {
+  const out = new Set<string>();
+  for (const raw of normalizeArabic(headline).split(/[^\p{L}\p{N}]+/u)) {
+    let word = raw;
+    if (word.length > 3 && word.startsWith("ال")) word = word.slice(2);
+    if (word.length < 3 || STOPWORDS.has(word) || STOPWORDS.has(raw)) continue;
+    out.add(word);
+  }
+  return out;
+}
+
+/** True when one headline's subject words are mostly the other's. */
+function nearDuplicate(a: Set<string>, b: Set<string>): boolean {
+  if (!a.size || !b.size) return false;
+  let shared = 0;
+  for (const word of a) if (b.has(word)) shared += 1;
+  return shared / Math.min(a.size, b.size) >= 0.6;
+}
+
 /**
  * The urgent strip. Fresh news only: nothing older than two days rides the
  * ticker, because an old story shown as urgent is a lie. Order is importance
@@ -88,13 +118,16 @@ export function stripList(limit = 8): Article[] {
   const weight = (story: Story) =>
     ts(story.publishedAt) + (story.section === "breaking" ? 6 * 3600 * 1000 : 0);
 
-  const seen = new Set<string>();
+  const seen: Set<string>[] = [];
   const picked: Story[] = [];
   for (const story of [...pool].sort((a, b) => weight(b) - weight(a))) {
     if (picked.length >= limit) break;
-    const key = normalizeArabic(story.headline).replace(/\s+/g, " ").trim();
-    if (seen.has(key)) continue;
-    seen.add(key);
+    const shape = substance(story.headline);
+    // Two outlets covering one event word the headline differently; the strip
+    // carries the event once, so compare what the headline is about rather
+    // than the exact words.
+    if (seen.some((other) => nearDuplicate(other, shape))) continue;
+    seen.push(shape);
     picked.push(story);
   }
   return picked.map(toArticle);

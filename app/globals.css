@@ -110,6 +110,13 @@ button { font-family: inherit; }
   transform: translateZ(0);
   backface-visibility: hidden;
 }
+.strip .ticker.still .ticker-track {
+  animation: none;
+  transform: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .strip .ticker:hover .ticker-track,
 .strip .ticker:focus-within .ticker-track { animation-play-state: paused; }
 .strip .tk {
