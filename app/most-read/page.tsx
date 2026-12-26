@@ -6,6 +6,7 @@ import { sectionLabel } from "@/lib/sections";
 import { formatDate } from "@/lib/queries";
 import { absolute } from "@/lib/site";
 import { asset } from "@/lib/asset";
+import { srcSet } from "@/lib/img";
 
 export const metadata: Metadata = {
   title: "الأكثر قراءة | مترو مصر",
@@ -29,7 +30,7 @@ export default function MostReadPage() {
         <div className="reslist">
           {items.map((a, i) => (
             <Link key={a.slug} href={`/news/${a.slug}/`} className="acard slim">
-              {a.image ? <img src={asset(a.image)} alt={a.imageAlt} loading="lazy" /> : null}
+              {a.image ? <img src={asset(a.image)} srcSet={srcSet(a.image)} sizes="120px" alt={a.imageAlt} loading="lazy" decoding="async" /> : null}
               <div>
                 <div className="meta">
                   <span className="num" style={{ display: "inline-grid", placeItems: "center", width: 20, height: 20, borderRadius: "50%", border: "1.5px solid var(--ox)", color: "var(--ox)", fontSize: 11, fontWeight: 800 }}>

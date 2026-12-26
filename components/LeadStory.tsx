@@ -6,6 +6,7 @@ import { ArrowLeft, ChevronLeft, ChevronRight } from "./icons";
 import { sectionLabel } from "@/lib/sections";
 import type { Article } from "@/lib/types";
 import { asset } from "@/lib/asset";
+import { srcSet } from "@/lib/img";
 
 export default function LeadStory({ slides }: { slides: Article[] }) {
   const [i, setI] = useState(0);
@@ -29,7 +30,7 @@ export default function LeadStory({ slides }: { slides: Article[] }) {
       <div className="leadmedia">
         <div className="leadimg">
           <div className="frame">
-            <img src={asset(s.image ?? s.standIn)} alt={s.imageAlt} />
+            <img src={asset(s.image ?? s.standIn)} srcSet={srcSet(s.image)} sizes="(max-width: 900px) 100vw, 760px" alt={s.imageAlt} fetchPriority="high" decoding="async" />
             <div className="cap">{s.imageCredit}</div>
             <div className="nav-arrows">
               <button type="button" onClick={() => go(-1)} aria-label="الخبر السابق">

@@ -3,6 +3,7 @@ import { ArrowLeft, Ball, Chip, Coins } from "./icons";
 import { bySection } from "@/lib/queries";
 import { sectionLabel } from "@/lib/sections";
 import { asset } from "@/lib/asset";
+import { srcSet } from "@/lib/img";
 
 const TRIPLE = [
   { slug: "sports", Icon: Ball },
@@ -31,7 +32,7 @@ export default function SectionCards({ exclude = [] }: { exclude?: string[] }) {
               {article.title}
               {article.titleRed ? ` ${article.titleRed}` : ""}
             </h3>
-            <img src={asset(article.image ?? article.standIn)} alt={article.imageAlt} loading="lazy" />
+            <img src={asset(article.image ?? article.standIn)} srcSet={srcSet(article.image)} sizes="(max-width: 640px) 100vw, 400px" alt={article.imageAlt} loading="lazy" decoding="async" />
             <span className="more">
               اقرأ المزيد <ArrowLeft size={11} />
             </span>

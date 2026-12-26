@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Chart } from "./icons";
 import { mostRead } from "@/lib/queries";
 import { asset } from "@/lib/asset";
+import { srcSet } from "@/lib/img";
 
 const numbers = ["١", "٢", "٣", "٤", "٥", "٦"];
 
@@ -18,7 +19,7 @@ export default function MostRead({ exclude = [] }: { exclude?: string[] }) {
         {items.map((item, i) => (
           <Link key={item.slug} href={`/news/${item.slug}/`} className="mr-item">
             <span className="num">{numbers[i]}</span>
-            {item.image ? <img src={asset(item.image)} alt={item.imageAlt || item.title} loading="lazy" /> : null}
+            {item.image ? <img src={asset(item.image)} srcSet={srcSet(item.image)} sizes="64px" alt={item.imageAlt || item.title} loading="lazy" decoding="async" /> : null}
             <h4>
               {item.title}
               {item.titleRed ? ` ${item.titleRed}` : ""}

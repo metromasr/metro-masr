@@ -3,6 +3,7 @@ import { sectionLabel } from "@/lib/sections";
 import { formatDate, relativeTime, toArabicDigits } from "@/lib/format";
 import type { Article } from "@/lib/types";
 import { asset } from "@/lib/asset";
+import { srcSet } from "@/lib/img";
 
 type Variant = "standard" | "big" | "slim";
 
@@ -25,7 +26,7 @@ export default function ArticleCard({
     <Link href={`/news/${article.slug}/`} className={`acard ${variant}${picture ? "" : " noimg"}`}>
       {picture ? (
         <span className="pic">
-          <img src={asset(picture)} alt={article.imageAlt} loading="lazy" />
+          <img src={asset(picture)} srcSet={srcSet(picture)} sizes="(max-width: 640px) 100vw, 320px" alt={article.imageAlt} loading="lazy" decoding="async" />
           <i>{article.imageCredit || "صورة من الخبر"}</i>
         </span>
       ) : null}

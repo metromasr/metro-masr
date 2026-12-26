@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Chrome from "@/components/Chrome";
+
+export const metadata: Metadata = {
+  title: "الصفحة غير موجودة | مترو مصر",
+  robots: { index: false, follow: false },
+};
 
 export default function NotFound() {
   return (

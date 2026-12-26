@@ -1,10 +1,11 @@
 import { asset } from "@/lib/asset";
+import { staticSrcSet } from "@/lib/img";
 import { ArrowLeft } from "./icons";
 
 export default function Promo() {
   return (
     <div className="promo">
-      <img src={asset("/img/pyramids.jpg")} alt="أهرامات الجيزة" />
+      <img src={asset("/img/pyramids.jpg")} srcSet={staticSrcSet("/img/pyramids.jpg")} sizes="(max-width: 900px) 100vw, 420px" alt="أهرامات الجيزة" loading="lazy" decoding="async" />
       <div className="ov">
         <b>
           مصر .. أرض

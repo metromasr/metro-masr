@@ -8,6 +8,8 @@ import { allArticles, formatDate, formatTime, getArticle, mostRead, related } fr
 import { sectionLabel } from "@/lib/sections";
 import { SITE, absolute } from "@/lib/site";
 import { asset } from "@/lib/asset";
+import { srcSet } from "@/lib/img";
+import { robotsMeta } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -26,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${a.title} | مترو مصر`,
     description,
     alternates: { canonical: absolute(`/news/${a.slug}/`) },
-    robots: a.dek ? { index: true, follow: true } : { index: false, follow: true },
+    robots: robotsMeta(),
     openGraph: {
       type: "article",
       title: a.title,
@@ -35,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: a.publishedAt,
       section: sectionLabel(a.section),
     },
-    twitter: { card: "summary", title: a.title, description },
+    twitter: { card: "summary_large_image", title: a.title, description, images: [absolute(a.image ?? "/og.jpg")] },
   };
 }
 
@@ -90,7 +92,7 @@ export default async function ArticlePage({ params }: Props) {
 
             {article.image ? (
               <figure className="hero">
-                <img src={asset(article.image)} alt={article.imageAlt} />
+                <img src={asset(article.image)} srcSet={srcSet(article.image)} sizes="(max-width: 900px) 100vw, 820px" alt={article.imageAlt} fetchPriority="high" decoding="async" />
                 <figcaption>{article.imageCredit}</figcaption>
               </figure>
             ) : null}

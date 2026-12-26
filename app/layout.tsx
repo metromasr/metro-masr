@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { SITE, absolute } from "@/lib/site";
+import { robotsMeta } from "@/lib/seo";
 import TopStrip from "@/components/TopStrip";
 
 const amiri = localFont({
@@ -91,7 +92,7 @@ export const metadata: Metadata = {
     icon: [{ url: `${SITE.basePath}/favicon.ico`, sizes: "48x48" }],
     shortcut: `${SITE.basePath}/favicon.ico`,
   },
-  robots: { index: true, follow: true },
+  robots: robotsMeta(),
   other: { "format-detection": "telephone=no" },
 };
 

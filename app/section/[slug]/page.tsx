@@ -23,7 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${section.label} | مترو مصر`,
     description: section.description,
-    alternates: { canonical: absolute(`/section/${section.slug}/`) },
+    // the breaking section has its own designed front at /breaking/
+    alternates: { canonical: absolute(section.slug === "breaking" ? "/breaking/" : `/section/${section.slug}/`) },
     openGraph: {
       title: `${section.label} | مترو مصر`,
       description: section.description,
