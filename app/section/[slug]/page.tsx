@@ -24,7 +24,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${section.label} | مترو مصر`,
     description: section.description,
     alternates: { canonical: absolute(`/section/${section.slug}/`) },
-    openGraph: { title: `${section.label} | مترو مصر`, description: section.description },
+    openGraph: {
+      title: `${section.label} | مترو مصر`,
+      description: section.description,
+      images: [{ url: absolute("/og.jpg") }],
+    },
   };
 }
 

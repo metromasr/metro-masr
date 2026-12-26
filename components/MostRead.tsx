@@ -7,8 +7,9 @@ const numbers = ["١", "٢", "٣", "٤", "٥", "٦"];
 
 export default function MostRead() {
   const items = mostRead(5);
+  if (!items.length) return null;
   return (
-    <section>
+    <section className="mostread-block">
       <div className="rhead">
         <Link href="/most-read/" style={{ color: "inherit" }}>الأكثر قراءة</Link>
         <span className="ic"><Chart size={15} /></span>

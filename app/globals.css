@@ -25,6 +25,10 @@
 
 * { box-sizing: border-box; }
 
+/* the wide layout must be reachable when a phone asks for the desktop site */
+html[data-desk] { overflow-x: auto; }
+html[data-desk] .sheet { min-width: 1240px; }
+
 html { -webkit-text-size-adjust: 100%; }
 
 body {
@@ -152,7 +156,8 @@ button { font-family: inherit; }
   text-shadow: 0 1px 0 rgba(239, 230, 211, 0.7);
 }
 .brand { text-align: center; padding: 2px 0 0; }
-.brand h1 {
+.brand .brandname {
+  display: block; text-decoration: none; color: inherit;
   font-family: var(--font-amiri), serif;
   font-weight: 700;
   font-size: clamp(58px, 7.6vw, 104px);
@@ -161,9 +166,10 @@ button { font-family: inherit; }
   margin: 0;
   text-shadow: 0 2px 0 rgba(239, 230, 211, 0.85);
 }
-.brand h1 .red { color: var(--ox); }
+.brand .brandname .red { color: var(--ox); }
 .brand .latin {
-  font-family: var(--font-amiri), serif;
+  font-family: var(--font-almarai), sans-serif;
+  font-weight: 600;
   font-size: 14px; letter-spacing: 4px; color: var(--soft);
   margin-top: 2px;
 }
@@ -206,16 +212,25 @@ button { font-family: inherit; }
 /* ---------- body ---------- */
 .body { display: grid; grid-template-columns: 296px minmax(0, 1fr) 296px; gap: 22px; padding: 18px 0 26px; }
 .rail { min-width: 0; }
+.rail:empty { display: none; }
+.body:has(.rail-right:empty) { grid-template-columns: minmax(0, 1fr) 296px; }
+.body:has(.rail-left:empty) { grid-template-columns: 296px minmax(0, 1fr); }
+.body:has(.rail-right:empty):has(.rail-left:empty) { grid-template-columns: minmax(0, 1fr); }
 .rhead {
   display: flex; align-items: center; justify-content: space-between;
   background: var(--ox); color: #fff; padding: 8px 12px;
   font-weight: 800; font-size: 15px;
 }
 .rhead .ic { opacity: 0.95; }
+.rhead.plain { background: var(--ink); }
+.rsub {
+  font-size: 10.5px; color: var(--faint);
+  padding: 6px 0 7px; border-bottom: 1px solid var(--line); margin-bottom: 2px;
+}
 
 .mostread { border-bottom: 0; }
 .mr-item {
-  display: grid; grid-template-columns: 22px 64px minmax(0, 1fr); gap: 9px; align-items: center;
+  display: grid; grid-template-columns: 22px auto minmax(0, 1fr); gap: 9px; align-items: center;
   padding: 9px 0; border-bottom: 1px solid var(--line);
 }
 .mr-item .num {
@@ -271,7 +286,7 @@ button { font-family: inherit; }
 .lead { display: grid; grid-template-columns: 1fr 1.02fr; gap: 18px; align-items: start; }
 .leadtxt { min-width: 0; }
 .kick { background: var(--ox); color: #fff; padding: 7px 13px; font-weight: 800; font-size: 14px; }
-.lead h2 {
+.lead h1 {
   font-family: var(--font-almarai), sans-serif;
   font-weight: 800;
   font-size: clamp(25px, 2.5vw, 35px);
@@ -279,7 +294,7 @@ button { font-family: inherit; }
   margin: 12px 0 0;
   letter-spacing: -0.3px;
 }
-.lead h2 .red { color: var(--ox); }
+.lead h1 .red { color: var(--ox); }
 .lead .dek { font-size: 15px; line-height: 1.85; color: var(--soft); margin-top: 10px; }
 .cta {
   display: inline-flex; align-items: center; gap: 7px;
@@ -353,7 +368,8 @@ button { font-family: inherit; }
   .mast .art { display: none; }
   .mast .grid3 { grid-template-columns: 1fr; gap: 8px; }
   .pulse, .motto { display: none; }
-  .brand h1 { font-size: clamp(54px, 15vw, 76px); }
+  .brand .brandname {
+  display: block; text-decoration: none; color: inherit; font-size: clamp(54px, 15vw, 76px); }
   .nav .search { display: none; }
   .nav a { padding: 0 11px; font-size: 12.5px; }
 }
@@ -362,10 +378,18 @@ button { font-family: inherit; }
   .wrap { padding: 0 14px; }
   .strip .in { gap: 10px; height: 38px; font-size: 10.5px; }
   .strip .soc, .strip .weather { display: none; }
+  /* phone order follows the mockup: lead, most-read, section cards, urgent, newsletter */
   .body { grid-template-columns: 1fr; padding: 14px 0 20px; }
+  .rail, .maincol { display: contents; }
+  .lead { order: 1; }
+  .mostread-block { order: 2; margin-top: 6px; }
+  .cards { order: 3; }
+  .breaking { order: 4; }
+  .news { order: 5; }
+  .promo { order: 6; margin-top: 4px; }
   .lead { grid-template-columns: 1fr; gap: 0; }
   .leadmedia { order: -1; margin-bottom: 14px; }
-  .lead h2 { font-size: 27px; }
+  .lead h1 { font-size: 27px; }
   .cards { grid-template-columns: 1fr; }
   .card img { height: 150px; }
   .promo img { height: 150px; }
@@ -582,7 +606,7 @@ button { font-family: inherit; }
 /* a row with no picture of its own: text only, aligned to the same edge */
 .acard.slim.noimg { grid-template-columns: 1fr; }
 .acard.noimg .meta { margin-bottom: 4px; }
-.mr-item.noimg { grid-template-columns: 26px minmax(0, 1fr); }
+.mr-item.noimg { grid-template-columns: 22px minmax(0, 1fr); }
 
 /* a generated or illustrative picture, always labelled */
 .pic { position: relative; display: block; }
@@ -598,3 +622,23 @@ button { font-family: inherit; }
   color: #f3ead9;
   letter-spacing: .01em;
 }
+
+/* ---------- Request Desktop Site on a phone ----------
+   Safari sends a desktop user agent but keeps the narrow layout viewport, so the
+   max-width rules above still fire. When the head script marks the document as a
+   desktop, put the wide layout back explicitly; the sheet scrolls sideways. */
+html[data-desk] .sheet { border: 1px solid #0d0b0a; }
+html[data-desk] .wrap { padding: 0 22px; }
+html[data-desk] .strip .in { gap: 14px; height: 42px; font-size: 11.5px; }
+html[data-desk] .strip .soc, html[data-desk] .strip .weather { display: flex; }
+html[data-desk] .body { grid-template-columns: 296px minmax(0, 1fr) 296px; padding: 18px 0 26px; }
+html[data-desk] .lead { grid-template-columns: 1fr 1fr; gap: 22px; }
+html[data-desk] .leadmedia { order: 0; margin-bottom: 0; }
+html[data-desk] .lead h1 { font-size: 32px; }
+html[data-desk] .cards { grid-template-columns: repeat(3, 1fr); }
+html[data-desk] .card img { height: 122px; }
+html[data-desk] .promo img { height: 168px; }
+html[data-desk] .mast .art { display: block; }
+html[data-desk] .rail-right, html[data-desk] .rail-left { order: 0; }
+html[data-desk] .bottom .in { height: 52px; font-size: 15px; }
+html[data-desk] .footer .frow { grid-template-columns: 1fr 1fr 1fr; }
