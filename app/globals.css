@@ -587,7 +587,7 @@ button { font-family: inherit; }
 /* a row with no picture of its own: text only, aligned to the same edge */
 .acard.slim.noimg { grid-template-columns: 1fr; }
 .acard.noimg .meta { margin-bottom: 4px; }
-.mr-item.noimg { grid-template-columns: 26px minmax(0, 1fr); }
+.mr-item.noimg { grid-template-columns: 22px minmax(0, 1fr); }
 
 /* a generated or illustrative picture, always labelled */
 .pic { position: relative; display: block; }
