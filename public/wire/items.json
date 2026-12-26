@@ -2059,7 +2059,10 @@
    "gate": {
     "ok": false,
     "why": "numbers"
-   }
+   },
+   "image": "/wire/img/2072274e387a657c.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a flooded street under a dark storm sky. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "1215d40d00953439",
