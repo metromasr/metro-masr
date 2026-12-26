@@ -197,9 +197,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "/wire/img/af54cd52f3cdbcda.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a wheat field under a hot hazy sky. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/af54cd52f3cdbcda.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "580201c8ce72c619",
@@ -215,9 +215,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "/wire/img/580201c8ce72c619.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a woman in a bright patterned dress walking a city street seen from behind. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/580201c8ce72c619.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "fce262e6d3e4a405",
@@ -233,9 +233,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "/wire/img/fce262e6d3e4a405.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a crowded aid distribution line in a dusty street. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/fce262e6d3e4a405.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "6fb4e90b1207e3e8",
@@ -250,7 +250,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/6fb4e90b1207e3e8.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a conference table with empty chairs and flags. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "3b0ef1cf0685b804",
@@ -2008,9 +2011,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:33.226Z"
    },
-   "image": "/wire/img/54dad6bcb38ac58c.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a dirt road through dry grassland at dawn. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/54dad6bcb38ac58c.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "2072274e387a657c",
