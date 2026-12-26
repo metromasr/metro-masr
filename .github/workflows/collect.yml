@@ -24,34 +24,6 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Decide whether this run may push (batch wire commits)
-        id: window
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          # The collector runs every 5 minutes but the repo only takes a wire
-          # commit every ~15. Each push to main costs a Pages build, and the
-          # branch build is capped at about 10 an hour, so 12 commits an hour
-          # was pushing the site's own deploys out of the queue.
-          now=$(date +%s)
-          last=$(curl -sf -H "Authorization: Bearer $GITHUB_TOKEN" \
-            "https://api.github.com/repos/$GITHUB_REPOSITORY/commits?path=public/wire/items.json&per_page=1" \
-            | jq -r '.[0].commit.committer.date // empty')
-          if [ -n "$last" ]; then
-            lastts=$(date -d "$last" +%s)
-            elapsed=$(( now - lastts ))
-          else
-            elapsed=999999
-          fi
-          echo "last wire commit: ${last:-none} (${elapsed}s ago)"
-          if [ "$elapsed" -ge 780 ]; then
-            echo "commit=true" >> "$GITHUB_OUTPUT"
-            echo "this run will commit"
-          else
-            echo "commit=false" >> "$GITHUB_OUTPUT"
-            echo "batching: keeping this run out of the repo"
-          fi
-
       - name: Collect headlines from registered feeds
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -79,7 +51,6 @@ jobs:
           cat public/wire/keycheck.json
 
       - name: Write our own headline, summary and body
-        if: steps.window.outputs.commit == 'true'
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: openai/gpt-oss-120b
@@ -88,7 +59,6 @@ jobs:
 
       - name: Commit changed JSON
         id: commit
-        if: steps.window.outputs.commit == 'true'
         run: |
           git config user.name "metro-masr-bot"
           git config user.email "actions@users.noreply.github.com"
