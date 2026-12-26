@@ -1541,7 +1541,10 @@
    "gate": {
     "ok": false,
     "why": "numbers"
-   }
+   },
+   "image": "/wire/img/1215d40d00953439.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "an airport apron in heavy snow with a grounded plane. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "e4f27feabfd3e607",
@@ -1586,7 +1589,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/b08ea90ec801feb6.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a flooded street with houses and palm trees under grey sky. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "760b654d426c14a6",
@@ -2099,7 +2105,10 @@
    "trust": 83,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/2ae3104119eb08b9.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a crowded Egyptian street market in warm afternoon light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "88ed02672f3860a6",
@@ -2114,7 +2123,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/88ed02672f3860a6.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "olive wood carvings and embroidery laid on a market table. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "d61bfb670429c704",
@@ -2324,7 +2336,10 @@
    "trust": 83,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/01fe0a166d55227a.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "tents in a dusty camp with water containers in the foreground. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "b2f190e2b5d82d3f",
