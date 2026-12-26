@@ -4,7 +4,7 @@
 // approving in their own browser and stays in this browser's storage.
 
 export const RELAY =
-  process.env.NEXT_PUBLIC_GH_RELAY || "https://metro-masr-relay.vercel.app";
+  process.env.NEXT_PUBLIC_GH_RELAY || "https://metro-masr-relay.netlify.app";
 
 export type DeviceStart = {
   device_code: string;
@@ -16,7 +16,7 @@ export type DeviceStart = {
 };
 
 export async function startDevice(): Promise<DeviceStart> {
-  const res = await fetch(`${RELAY}/api/device`, {
+  const res = await fetch(`${RELAY}/.netlify/functions/device`, {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: "{}",
@@ -24,6 +24,9 @@ export async function startDevice(): Promise<DeviceStart> {
   const data = await res.json();
   if (!res.ok || !data.device_code) {
     throw new Error(data.error_description || data.error || "تعذر بدء الدخول");
+  }
+  if (!data.verification_uri_complete) {
+    data.verification_uri_complete = `${data.verification_uri}?user_code=${encodeURIComponent(data.user_code)}`;
   }
   return data as DeviceStart;
 }
@@ -36,7 +39,7 @@ export type PollResult =
   | { state: "error"; message: string };
 
 export async function pollDevice(deviceCode: string): Promise<PollResult> {
-  const res = await fetch(`${RELAY}/api/token`, {
+  const res = await fetch(`${RELAY}/.netlify/functions/token`, {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ device_code: deviceCode }),
