@@ -28,7 +28,7 @@ export default function TopStrip() {
           عاجل
         </Link>
 
-        <StripTicker items={items} seconds={seconds} />
+        <StripTicker items={items} />
 
         <div className="soc">
           <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك"><Facebook /></a>

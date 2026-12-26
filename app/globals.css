@@ -109,30 +109,19 @@ button { font-family: inherit; }
   mask-image: linear-gradient(to right, transparent 0, #000 8px, #000 calc(100% - 8px), transparent 100%);
 }
 .strip .ticker-track {
-  display: inline-flex; align-items: center;
-  white-space: nowrap; gap: 0;
-  animation: tick 60s linear infinite;
-  /* after the shorthand, which would reset it to zero */
-  animation-delay: var(--strip-phase, 0ms);
+  display: flex;
+  width: 100%;
   will-change: transform;
-  transform: translateZ(0);
-  backface-visibility: hidden;
 }
-.strip .ticker:hover .ticker-track,
-.strip .ticker:focus-within .ticker-track { animation-play-state: paused; }
 .strip .tk {
-  display: inline-flex; align-items: center;
+  flex: 0 0 100%;
+  width: 100%;
+  display: flex; align-items: center; gap: 10px;
   color: #ece3d4; text-decoration: none;
   font-size: 13px; line-height: 1; padding: 4px 0;
-  white-space: nowrap;
+  white-space: nowrap; overflow: hidden;
 }
-.strip .tk:hover .tk-t { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-.strip .tk:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-.strip .tk-sep {
-  display: inline-block; width: 5px; height: 5px; margin: 0 18px;
-  background: var(--ox); transform: rotate(45deg); flex: 0 0 auto;
-}
-@keyframes tick { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(50%, 0, 0); } }
+.strip .tk-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .strip .weather { display: flex; align-items: center; gap: 7px; white-space: nowrap; color: #f0e7d7; }
 .strip .weather b { font-weight: 700; }
 @media (prefers-reduced-motion: reduce) {

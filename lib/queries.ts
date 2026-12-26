@@ -101,6 +101,20 @@ function nearDuplicate(a: Set<string>, b: Set<string>): boolean {
 }
 
 /**
+ * A strip headline has to fit the bar whole. At phone width that is about 44
+ * characters; anything longer is cut at a word boundary and closed with an
+ * ellipsis, so the design never slices a word.
+ */
+function shortForStrip(title: string, limit = 44): string {
+  const text = title.replace(/\s+/g, " ").trim();
+  if (text.length <= limit) return text;
+  const cut = text.slice(0, limit - 1);
+  const space = cut.lastIndexOf(" ");
+  const base = space > 20 ? cut.slice(0, space) : cut;
+  return base.replace(/[،,.:؛\s]+$/, "") + "…";
+}
+
+/**
  * The urgent strip. Fresh news only: nothing older than two days rides the
  * ticker, because an old story shown as urgent is a lie. Order is importance
  * then recency — a story the collector filed as breaking gets a few hours of
@@ -130,7 +144,10 @@ export function stripList(limit = 8): Article[] {
     seen.push(shape);
     picked.push(story);
   }
-  return picked.map(toArticle);
+  return picked.map((story) => {
+    const article = toArticle(story);
+    return { ...article, title: shortForStrip(article.title) };
+  });
 }
 
 /**

@@ -1,70 +1,95 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
-const KEY = "mm.strip.phase.v1";
+const KEY = "mm.strip.index.v1";
+const HOLD_MS = 4200;
+const SLIDE_MS = 450;
 
 type Item = { slug: string; title: string };
 
 /**
- * The moving line. Its position is remembered between pages: the reader leaves
- * mid-loop and the next page picks up from there instead of starting over on
- * the same headline, which is what made the strip feel repetitive.
+ * Stepped ticker: a headline slides in, stops with the whole headline readable,
+ * holds, then slides on to the next. The hold is the long part and the slide is
+ * short, so the line still moves without ever slicing a word at the edge.
  */
-export default function StripTicker({ items, seconds }: { items: Item[]; seconds: number }) {
-  const started = useRef(0);
-  const from = useRef(0);
-  const loop = Math.max(1000, seconds * 1000);
+export default function StripTicker({ items }: { items: Item[] }) {
+  const [index, setIndex] = useState(0);
+  const [held, setHeld] = useState(false);
+  const [reduced, setReduced] = useState(false);
+  const indexRef = useRef(0);
 
   useEffect(() => {
-    // The offset already in force is the one the head script applied before
-    // paint; read it back so what we save matches what the reader saw.
-    let applied = 0;
     try {
-      const raw = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--strip-phase"));
-      applied = Number.isFinite(raw) ? Math.abs(raw) : 0;
+      const stored = Number(window.localStorage.getItem(KEY) || 0) || 0;
+      const start = items.length ? ((stored % items.length) + items.length) % items.length : 0;
+      indexRef.current = start;
+      setIndex(start);
     } catch {
-      applied = 0;
+      /* first visit: start at the first headline */
     }
-    from.current = (applied || 0) % loop;
-    started.current = performance.now();
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setReduced(mq.matches);
+    const onMq = () => setReduced(mq.matches);
+    mq.addEventListener("change", onMq);
+    return () => mq.removeEventListener("change", onMq);
+  }, [items.length]);
 
-    const save = () => {
-      const elapsed = (performance.now() - started.current + from.current) % loop;
-      // A small step forward, so a reader who clicks quickly still meets a new
-      // headline on the next page.
-      const next = Math.round((elapsed + 1500) % loop);
-      try {
-        window.localStorage.setItem(KEY, String(next));
-      } catch {
-        /* private mode: the strip simply starts fresh */
-      }
-    };
-    const onHide = () => {
-      if (document.visibilityState === "hidden") save();
-    };
+  const remember = useCallback(() => {
+    try {
+      window.localStorage.setItem(KEY, String(indexRef.current));
+    } catch {
+      /* private mode: starts at the first headline */
+    }
+  }, []);
+
+  useEffect(() => {
+    const save = () => remember();
     window.addEventListener("pagehide", save);
-    document.addEventListener("visibilitychange", onHide);
+    document.addEventListener("visibilitychange", save);
     return () => {
       save();
       window.removeEventListener("pagehide", save);
-      document.removeEventListener("visibilitychange", onHide);
+      document.removeEventListener("visibilitychange", save);
     };
-  }, [loop]);
+  }, [remember]);
 
-  const run = [...items, ...items];
+  useEffect(() => {
+    if (held || items.length < 2) return;
+    const id = window.setInterval(() => {
+      indexRef.current = (indexRef.current + 1) % items.length;
+      setIndex(indexRef.current);
+    }, HOLD_MS + SLIDE_MS);
+    return () => window.clearInterval(id);
+  }, [held, items.length]);
+
+  if (!items.length) return null;
 
   return (
-    <div className="ticker">
-      <div className="ticker-track" style={{ animationDuration: `${seconds}s` }}>
-        {run.map((item, index) => (
+    <div
+      className="ticker"
+      onMouseEnter={() => setHeld(true)}
+      onMouseLeave={() => setHeld(false)}
+      onTouchStart={() => setHeld(true)}
+      onTouchEnd={() => setHeld(false)}
+      onFocusCapture={() => setHeld(true)}
+      onBlurCapture={() => setHeld(false)}
+    >
+      <div
+        className="ticker-track"
+        style={{
+          transform: `translateX(${index * 100}%)`,
+          transition: reduced ? "none" : `transform ${SLIDE_MS}ms ease`,
+        }}
+      >
+        {items.map((item, i) => (
           <Link
-            key={`${item.slug}-${index}`}
+            key={item.slug}
             className="tk"
             href={`/news/${item.slug}/`}
-            tabIndex={index < items.length ? undefined : -1}
-            aria-hidden={index < items.length ? undefined : true}
+            tabIndex={i === index ? undefined : -1}
+            aria-hidden={i === index ? undefined : true}
           >
             <i className="tk-sep" aria-hidden />
             <span className="tk-t">{item.title}</span>
