@@ -28,7 +28,10 @@
     "at": "2026-12-26T08:52:16.667Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/f7e6d7517c959b26.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a dusty barracks yard with one flag at dawn. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "c2b8a1a907f3de78",
@@ -175,7 +178,10 @@
     "at": "2026-12-26T08:52:16.667Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/f1b13b280114cdf8.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a laptop and a phone on a desk in dim light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "af54cd52f3cdbcda",
@@ -2007,7 +2013,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:33.226Z"
-   }
+   },
+   "image": "/wire/img/54dad6bcb38ac58c.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a dirt road through dry grassland at dawn. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "2072274e387a657c",
