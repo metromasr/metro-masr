@@ -87,22 +87,6 @@
     "checked": "2026-12-26"
    },
    "enabled": true
-  },
-  {
-   "id": "almasryalyoum",
-   "name": "المصري اليوم",
-   "homepage": "https://www.almasryalyoum.com/",
-   "feed": "https://www.almasryalyoum.com/rss/rssfeed",
-   "termsUrl": "https://www.almasryalyoum.com/",
-   "language": "ar",
-   "section": "masr",
-   "trust": 76,
-   "licence": {
-    "status": "aggregation-only",
-    "note": "تغذية RSS متاحة للقراءة. لا يوجد إذن صريح مؤكد بإعادة النشر؛ لذلك العنوان والرابط فقط.",
-    "checked": "2026-12-26"
-   },
-   "enabled": true
   }
  ]
 }
