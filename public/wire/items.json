@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T14:10:52.813Z",
+ "generatedAt": "2026-12-26T14:15:52.453Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 255,
+ "count": 295,
  "items": [
   {
    "id": "8f34d6ac4d43f315",
@@ -390,7 +390,17 @@
    "trust": 86,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "rewrite": {
+    "v": 1,
+    "headline": "ماجدة الرومي تودّع محمد منير بكلمات مؤثرة تشدّ على صوته الشجي",
+    "summary": "قدّمت ماجدة الرومي، المطربة اللبنانية الشهيرة، تحيةً مفعمة بالعاطفة للمغني المصري محمد منير، مؤكدةً أن صوته سيبقى حياً في قلوب المستمعين، ما يعكس تأثيره الموسيقي الواسع في العالم العربي.",
+    "paras": [
+     "خلال ظهورها في برنامج تلفزيوني، عبّرت ماجدة الرومي عن إعجابها العميق بالمغني المصري محمد منير، مستشهدةً بعبارة \"سيبقى فينا بصوته الشجي\" لتصف كيف أن صوته يظل حاضراً في وجدان الجمهور. وأشارت إلى أن مسيرته الفنية الطويلة تركت بصمة لا تُمحى، وأنّ كلّ من سمع أغانيه يشعر بوجوده المستمر رغم مرور الزمن."
+    ],
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T14:16:08.462Z"
+   }
   },
   {
    "id": "c900c0e1f8d6b4ec",
@@ -4414,6 +4424,21 @@
    "auto": false
   },
   {
+   "id": "30c06da8f5e79906",
+   "title": "كان بيننا علاقة صداقة.. ناهد صلاح تكشف كواليس جلساتها مع محمد منير قبل كتابها «حدوتة مصرية»",
+   "url": "https://www.almasryalyoum.com/news/details/4448622",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T23:37:44.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "311e14991c0e8891",
    "title": "آلة موسيقية وجوارب ولعبة أطفال.. هدايا غير متوقعة لنجوم ريال مدريد (فيديو)",
    "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a2%d9%84%d8%a9-%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%8a%d8%a9-%d8%ac%d9%88%d8%a7%d8%b1%d8%a8-%d9%87%d8%af%d8%a7%d9%8a%d8%a7-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af?traffic_source=rss",
@@ -4450,6 +4475,51 @@
    ],
    "bodyFrom": "الجزيرة نت",
    "imageFrom": "الجزيرة نت"
+  },
+  {
+   "id": "c0dfdf6eff267012",
+   "title": "شيكو يروج لـ«مصلحة الزوجات» قبل عرضه في رمضان 2027",
+   "url": "https://www.almasryalyoum.com/news/details/4448615",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T23:11:53.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "357005d9424a7b96",
+   "title": "باسم سمرة يروج لـ«عشماوي» قبل عرضه في رمضان 2027 (فيديو)",
+   "url": "https://www.almasryalyoum.com/news/details/4448611",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:58:55.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "88c34afa08621c3c",
+   "title": "أحلام تنعى محمد منير من حفلها في السعودية: «هو راح لكن إحساسه باقٍ»",
+   "url": "https://www.almasryalyoum.com/news/details/4448598",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:40:29.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "474b3fe88613d6ed",
@@ -4497,6 +4567,21 @@
    "imageFrom": "الجزيرة نت"
   },
   {
+   "id": "4f4446297a53ec7b",
+   "title": "نسرين طافش تحتفل بعيد الكريسماس",
+   "url": "https://www.almasryalyoum.com/album/4448577",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:14:58.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "d186b4544b9295cf",
    "title": "حماس تنفي عقد لقاء بين الحية وكوشنر في إسطنبول",
    "url": "https://www.aljazeera.net/news/2026/12/26/%d8%ad%d9%85%d8%a7%d8%b3-%d8%aa%d9%86%d9%81%d9%8a-%d8%b9%d9%82%d8%af-%d9%84%d9%82%d8%a7%d8%a1-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%ad%d9%8a%d8%a9-%d9%88%d9%83%d9%88%d8%b4%d9%86%d8%b1-%d9%81%d9%8a?traffic_source=rss",
@@ -4532,6 +4617,36 @@
    ],
    "bodyFrom": "الجزيرة نت",
    "imageFrom": "الجزيرة نت"
+  },
+  {
+   "id": "4e72c49dce82be40",
+   "title": "«استمتعوا بأخلاق الحرامي».. عبير صبري توجه رسالة غامضة",
+   "url": "https://www.almasryalyoum.com/news/details/4448575",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:09:48.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "b913c98dd7e744e8",
+   "title": "رزان مغربي تتألق في أحدث ظهورعلي Instagram",
+   "url": "https://www.almasryalyoum.com/album/4448572",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:04:24.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "c9f5a6d647be4da6",
@@ -4776,6 +4891,21 @@
    "imageFrom": "الجزيرة نت"
   },
   {
+   "id": "308fc169befee05a",
+   "title": "«كان يمنعني من تدخين السجائر على الريق».. سائق محمد منير يروي مشاهدًا من حياة الكينج خارج الأضواء",
+   "url": "https://www.almasryalyoum.com/news/details/4448566",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T21:39:56.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "09f591c24c845478",
    "title": "الجزائر تفعّل بروتوكول التعاون العسكري مع النيجر استكمالا لقرار تبون إرسال قوات إليها",
    "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d9%88%d8%a7%d9%84%d9%86%d9%8a%d8%ac%d8%b1-%d8%aa%d9%81%d8%b9%d9%84%d8%a7%d9%86-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84?traffic_source=rss",
@@ -4872,6 +5002,21 @@
    ],
    "bodyFrom": "الجزيرة نت",
    "imageFrom": "الجزيرة نت"
+  },
+  {
+   "id": "b6ce7dbee739abfd",
+   "title": "محمد رمضان وأبطال «عشماوي» على البوسترات الفردية للمسلسل (صور)",
+   "url": "https://www.almasryalyoum.com/news/details/4448553",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T21:09:07.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "ac8eef3bd7c42015",
@@ -5003,6 +5148,21 @@
    "imageFrom": "DW عربية"
   },
   {
+   "id": "560ba728793dbc14",
+   "title": "«مسلسل الشارع».. أحمد العوضي يشوق جمهوره لـ «سلطان الديب» بصورة من الكواليس",
+   "url": "https://www.almasryalyoum.com/news/details/4448531",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T20:29:34.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "dd726fa02e2db375",
    "title": "ألغام مضيق هرمز تصيب 4 ناقلات نفط في يوم واحد",
    "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%b9%d8%af%d8%af-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%a8%d8%a9?traffic_source=rss",
@@ -5043,6 +5203,21 @@
    ],
    "bodyFrom": "الجزيرة نت",
    "imageFrom": "الجزيرة نت"
+  },
+  {
+   "id": "0edaaad7408f8577",
+   "title": "«انتظروني».. هاني عادل يعلن مشاركته في مسلسل «حليمة جبران» رمضان 2027",
+   "url": "https://www.almasryalyoum.com/news/details/4448530",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T20:28:20.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "71b66543127cbbe9",
@@ -5313,6 +5488,21 @@
    "imageFrom": "بي بي سي عربي"
   },
   {
+   "id": "e17b2dc222c90c8c",
+   "title": "«مافيش حد قدي».. كريم فهمي يشوق الجمهور لمسلسل «اعتراف» في رمضان 2027",
+   "url": "https://www.almasryalyoum.com/news/details/4448501",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T19:40:12.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "75b88d463785036e",
    "title": "لماذا غيرت الهجرة غير النظامية مسارها من المتوسط إلى الأطلسي؟",
    "url": "https://www.aljazeera.net/news/2026/12/26/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%ba%d9%8a%d8%b1%d8%aa-%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d9%85%d9%8a%d8%a9-%d9%85%d8%b3%d8%a7%d8%b1%d9%87%d8%a7?traffic_source=rss",
@@ -5511,6 +5701,36 @@
    ],
    "bodyFrom": "الجزيرة نت",
    "imageFrom": "الجزيرة نت"
+  },
+  {
+   "id": "d8114acc065201ab",
+   "title": "أصالة تعتذر عن فيديو محمد منير: «عمري ما شوفته بياكل.. ولو غلطت من 13 سنة فأنا كبرت وبعتذر» (فيديو)",
+   "url": "https://www.almasryalyoum.com/news/details/4448485",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T19:09:39.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "94a6ef985be4e802",
+   "title": "إياد نصار: سافرت إلى مصر هربًا من رؤية مقربين غدروا بي",
+   "url": "https://www.almasryalyoum.com/news/details/4448481",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T19:06:11.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "71237b594c2a57bc",
@@ -5732,6 +5952,21 @@
    "imageFrom": "الجزيرة نت"
   },
   {
+   "id": "074cc12d0a4ee5d1",
+   "title": "«أنا صائم لأننا في شهر رمضان».. فيديو نادر لـ محمد منير يرفض تناول الطعام ببرنامج ألماني يتصدر التريند",
+   "url": "https://www.almasryalyoum.com/news/details/4448455",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T18:26:26.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "cd8121ee1dae6c24",
    "title": "بنغلادش: استنفار أمني على الحدود مع الهند ومخاوف من تجدد العنف مع تعهد الشيخة حسينة بالعودة",
    "url": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20261225-%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D8%B4-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D8%A2%D8%B3%D9%8A%D8%A7",
@@ -5864,6 +6099,21 @@
    "imageFrom": "الجزيرة نت"
   },
   {
+   "id": "76392d676de69d8f",
+   "title": "«هختارك تاني وعاشر».. ثراء جبيل تحتفل بذكرى زواجها الثالثة برسالة رومانسية",
+   "url": "https://www.almasryalyoum.com/news/details/4448445",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T18:09:41.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "118fcf4341a64855",
    "title": "فنلندا تتهم روسيا باختراق مجالها الجوي بصاروخ يحمل متفجرات",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%AA%D9%87%D9%85-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%85%D8%AC%D8%A7%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A8%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%85%D8%B3%D9%84%D8%AD",
@@ -5897,6 +6147,21 @@
    ],
    "bodyFrom": "فرانس ٢٤ عربي",
    "imageFrom": "فرانس ٢٤ عربي"
+  },
+  {
+   "id": "a707ab68ce7f0ca2",
+   "title": "منح «أحلى الأوقات» روحًا مختلفة.. هند صبري تستعيد ذكرياتها مع الراحل محمد منير",
+   "url": "https://www.almasryalyoum.com/news/details/4448439",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T18:02:27.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "f6d27734fd1bd092",
@@ -6173,6 +6438,21 @@
    ],
    "bodyFrom": "الجزيرة نت",
    "imageFrom": "الجزيرة نت"
+  },
+  {
+   "id": "cc7ba54f13668319",
+   "title": "«مليكة راجعة تاني».. سهر الصايغ تكشف عن عودتها في «المداح 7» خلال رمضان 2027",
+   "url": "https://www.almasryalyoum.com/news/details/4448433",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T17:51:11.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "ab8978f11e940d4f",
@@ -6462,6 +6742,36 @@
    "imageFrom": "DW عربية"
   },
   {
+   "id": "54824807b2dfba11",
+   "title": "«هذا الموسم غير».. هبة مجدي تشوق جمهورها لدورها في «المداح.. أسطورة السبعة» رمضان 2027",
+   "url": "https://www.almasryalyoum.com/news/details/4448413",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T17:19:27.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "d0cdd27d56b28bc6",
+   "title": "«لاست كريسماس».. 10 سنوات على رحيل جورج مايكل صاحب المسيرة الغنائية الممتدة لأربعة عقود",
+   "url": "https://www.almasryalyoum.com/news/details/4448410",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T17:16:08.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "54dad6bcb38ac58c",
    "title": "الجيش السوداني يعلن صد هجمات لـ\"قوات الدعم السريع\" انطلاقاً من إثيوبيا ويؤكد مقتل وإصابة العشرات",
    "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261225-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B5%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%84%D9%80-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A7%D9%8B-%D9%85%D9%86-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA",
@@ -6532,6 +6842,36 @@
    ],
    "bodyFrom": "فرانس ٢٤ عربي",
    "imageFrom": "فرانس ٢٤ عربي"
+  },
+  {
+   "id": "e8f8282b54b0a46e",
+   "title": "في لفتة وفاء.. صور «الكينج» محمد منير تزين سرادق العزاء الشعبي في مسقط رأسه بأسوان",
+   "url": "https://www.almasryalyoum.com/news/details/4448385",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T16:35:54.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "0ad3b37867c82c3c",
+   "title": "تصفيق وهتافات.. الجمهور السعودي يحتفي بكريم عبد العزيز في السعودية خلال عرض «العمدة»",
+   "url": "https://www.almasryalyoum.com/news/details/4448367",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T16:04:08.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "1215d40d00953439",
@@ -6627,6 +6967,36 @@
    "imageFrom": "فرانس ٢٤ عربي"
   },
   {
+   "id": "8827fcd2a574e72c",
+   "title": "افتتاح العرض المسرحي «هموت من الضحك» على مسرح السلام بحضور جماهيري وإعلامي (صور)",
+   "url": "https://www.almasryalyoum.com/news/details/4448359",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T15:50:41.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "3a2d268955ebe5e6",
+   "title": "«ادعولي بالشفاء».. صبري عبد المنعم يكشف تطورات حالته الصحية بعد انفجار شعيرات العين",
+   "url": "https://www.almasryalyoum.com/news/details/4448357",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T15:48:24.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "b08ea90ec801feb6",
    "title": "الكونغو الديمقراطية: فيضانات تغمر المنازل والطرقات في كينشاسا",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D8%BA%D9%85%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D9%81%D9%8A-%D9%83%D9%8A%D9%86%D8%B4%D8%A7%D8%B3%D8%A7",
@@ -6671,6 +7041,36 @@
    ],
    "bodyFrom": "فرانس ٢٤ عربي",
    "imageFrom": "فرانس ٢٤ عربي"
+  },
+  {
+   "id": "b98b57a21229eb42",
+   "title": "شيرين عبدالوهاب تنعى «هالة عجم»: كانت بجانبي في أيامي الحلوة والمرة",
+   "url": "https://www.almasryalyoum.com/news/details/4448347",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T15:36:25.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "a14632aa5acd51d1",
+   "title": "إطلاق البوستر التشويقى لفيلم «معاد عشا» لـ رامى إمام تمهيداً لعرضه في 2027",
+   "url": "https://www.almasryalyoum.com/news/details/4448339",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T15:24:33.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "81ac4ead4ad945c9",
@@ -6883,6 +7283,21 @@
    "imageFrom": "فرانس ٢٤ عربي"
   },
   {
+   "id": "eca17ca7dd785715",
+   "title": "تركى آل الشيخ يعلن عودة محمد عبده إلى المسرح فى موسم الرياض 15 يناير",
+   "url": "https://www.almasryalyoum.com/news/details/4448317",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T14:33:10.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 86,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "ee8757d258238ccb",
    "title": "\"صنع في أوروبا\".. توجه حمائي يثير قلق قطاع صناعة السيارات المغربي",
    "url": "https://www.dw.com/ar/%D8%B5%D9%86%D8%B9-%D9%81%D9%8A-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D9%88%D8%AC%D9%87-%D8%AD%D9%85%D8%A7%D8%A6%D9%8A-%D9%8A%D8%AB%D9%8A%D8%B1-%D9%82%D9%84%D9%82-%D9%82%D8%B7%D8%A7%D8%B9-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A/a-80292153?maca=ara-rss-ar-all-1125-rdf",
@@ -6916,6 +7331,21 @@
    ],
    "bodyFrom": "DW عربية",
    "imageFrom": "DW عربية"
+  },
+  {
+   "id": "96a7166d44e07fd4",
+   "title": "أول جمعة بعد رحيله.. محبو محمد منير يزورون قبره وإقامة إطعام صدقة على روحه",
+   "url": "https://www.almasryalyoum.com/news/details/4448314",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T14:13:53.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "86ba301bfa03862e",
@@ -6968,6 +7398,36 @@
    "imageFrom": "فرانس ٢٤ عربي"
   },
   {
+   "id": "dfecc439d994421d",
+   "title": "نانسي عجرم تشارك جمهورها لحظات عائلية في احتفالات عيد الميلاد",
+   "url": "https://www.almasryalyoum.com/news/details/4448296",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:45:34.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "77daedc9584f8c2d",
+   "title": "هيفاء وهبي تثير الجدل في فيديو من كواليس تصوير أحدث كليباتها «حب يا حب»",
+   "url": "https://www.almasryalyoum.com/news/details/4448291",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:40:37.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
    "id": "928a90b6bd8ff72f",
    "title": "شمس مغيب 89: منير وسؤال الحرية",
    "url": "https://www.madamasr.com/2026/12/25/feature/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/%d8%b4%d9%85%d8%b3-%d9%85%d8%ba%d9%8a%d8%a8-89-%d9%85%d9%86%d9%8a%d8%b1-%d9%88%d8%b3%d8%a4%d8%a7%d9%84-%d8%a7%d9%84%d8%ad%d8%b1%d9%8a%d8%a9",
@@ -6978,6 +7438,96 @@
    "publishedAt": "2026-12-25T13:37:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 88,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "44aa67bb3cdaaceb",
+   "title": "«كسارة البندق» ترفع لافتة كامل العدد في الأوبرا.. احتفالا بالكريسماس على المسرح الكبير",
+   "url": "https://www.almasryalyoum.com/news/details/4448282",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:24:15.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "72e2e09ad7e9c3d2",
+   "title": "مسلسل Harry Potter الجديد 2026.. موعد العرض والقنوات الناقلة والأبطال وعدد الحلقات",
+   "url": "https://www.almasryalyoum.com/news/details/4448281",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:21:06.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "25f0d8d4ff3e21ed",
+   "title": "باع 2314 تذكرة الخميس.. تعرف على إجمالى إيرادات فيلم«ليلة باظت خالص»",
+   "url": "https://www.almasryalyoum.com/news/details/4448280",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:19:45.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "e0d1913ea60ab736",
+   "title": "الليلة.. «العيال رجعت» تستعيد حكاية «العيال كبرت» على مسرح نهاد صليحة",
+   "url": "https://www.almasryalyoum.com/news/details/4448278",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:18:15.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "ce05ed82eaa3eb10",
+   "title": "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 44 مترجمة وكاملة بجودة عالية",
+   "url": "https://www.almasryalyoum.com/news/details/4448273",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:09:13.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "d2e9f83d0c38c192",
+   "title": "وصل إجمالي إيرادات لـ 228 مليون جنيه.. فيلم حدوتة يكتسح شباك تذاكر السينما المصرية",
+   "url": "https://www.almasryalyoum.com/news/details/4448272",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:08:47.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false
@@ -7010,6 +7560,51 @@
    ],
    "bodyFrom": "فرانس ٢٤ عربي",
    "imageFrom": "فرانس ٢٤ عربي"
+  },
+  {
+   "id": "0ca14ae199ed7c93",
+   "title": "باسم سمرة في كواليس جديدة من تصوير مسلسل «عشماوي»",
+   "url": "https://www.almasryalyoum.com/news/details/4448269",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T13:03:27.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "fdcb8a63492e260f",
+   "title": "«بنحبك يا كينج».. فريق مسرحية لو بنحب يوجه تحية لمحمد منير",
+   "url": "https://www.almasryalyoum.com/news/details/4448260",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "culture",
+   "language": "ar",
+   "publishedAt": "2026-12-25T12:58:23.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "1d608902be21d6df",
+   "title": "«الروح الطاهرة».. لطيفة تساند شقيقة محمد منير بكلمات مؤثرة",
+   "url": "https://www.almasryalyoum.com/news/details/4448257",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T12:56:21.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "e16a56787ae638d0",
@@ -7071,6 +7666,21 @@
    ],
    "bodyFrom": "فرانس ٢٤ عربي",
    "imageFrom": "فرانس ٢٤ عربي"
+  },
+  {
+   "id": "4100299554c12b82",
+   "title": "حكيم ينعى محمد منير: «رحيلك مش نهاية حضورك.. هتفضل كبير بفنك وخالد بأثرك»",
+   "url": "https://www.almasryalyoum.com/news/details/4448232",
+   "sourceId": "almasryalyoum",
+   "sourceName": "المصري اليوم",
+   "section": "masr",
+   "language": "ar",
+   "publishedAt": "2026-12-25T12:29:11.000Z",
+   "discoveredAt": "2026-12-26T14:15:52.453Z",
+   "trust": 81,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
   },
   {
    "id": "9892244133130cd1",
@@ -9017,28 +9627,28 @@
   "dayKey": "2026-12-26",
   "dayCount": 1,
   "streak": 0,
-  "backoffUntil": 1798294748860
+  "backoffUntil": 1798295048491
  },
  "rewriteRun": {
-  "at": "2026-12-26T14:10:57.859Z",
+  "at": "2026-12-26T14:15:59.965Z",
   "model": "openai/gpt-oss-120b",
   "batch": 6,
-  "backlog": 230,
+  "backlog": 269,
   "budgetLeft": 240,
   "queued": 6,
   "done": 1,
-  "rejected": 2,
-  "failed": 3,
+  "rejected": 4,
+  "failed": 1,
   "reasons": {
-   "http 400": 2,
+   "paragraph length": 1,
+   "copied wording": 2,
    "names an outlet: الوطن": 1,
-   "copied wording": 1,
    "http 429": 1
   },
   "skipped": null,
   "size": 3,
   "dayCount": 1,
-  "backlogAfter": 229,
+  "backlogAfter": 268,
   "rateLimited": true
  }
 }
