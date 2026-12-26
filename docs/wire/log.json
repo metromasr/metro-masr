@@ -1,0 +1,139 @@
+{
+ "runs": [
+  {
+   "startedAt": "2026-12-26T01:13:24.783Z",
+   "sources": [
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 0
+    },
+    {
+     "id": "bbcarabic",
+     "name": "بي بي سي عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 0
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 0
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 0
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 46,
+     "kept": 0
+    }
+   ],
+   "added": 0,
+   "duplicates": 113,
+   "rejected": 16,
+   "finishedAt": "2026-12-26T01:13:25.455Z",
+   "total": 113
+  },
+  {
+   "startedAt": "2026-12-26T01:13:22.231Z",
+   "sources": [
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 8
+    },
+    {
+     "id": "bbcarabic",
+     "name": "بي بي سي عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 22
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 25
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 24
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 46,
+     "kept": 34
+    }
+   ],
+   "added": 113,
+   "duplicates": 0,
+   "rejected": 16,
+   "finishedAt": "2026-12-26T01:13:23.312Z",
+   "total": 113
+  }
+ ],
+ "lastRun": {
+  "startedAt": "2026-12-26T01:13:24.783Z",
+  "sources": [
+   {
+    "id": "madamasr",
+    "name": "مدى مصر",
+    "ok": true,
+    "fetched": 10,
+    "kept": 0
+   },
+   {
+    "id": "bbcarabic",
+    "name": "بي بي سي عربي",
+    "ok": true,
+    "fetched": 24,
+    "kept": 0
+   },
+   {
+    "id": "aljazeera",
+    "name": "الجزيرة نت",
+    "ok": true,
+    "fetched": 25,
+    "kept": 0
+   },
+   {
+    "id": "france24ar",
+    "name": "فرانس ٢٤ عربي",
+    "ok": true,
+    "fetched": 24,
+    "kept": 0
+   },
+   {
+    "id": "dwarabic",
+    "name": "DW عربية",
+    "ok": true,
+    "fetched": 46,
+    "kept": 0
+   }
+  ],
+  "added": 0,
+  "duplicates": 113,
+  "rejected": 16,
+  "finishedAt": "2026-12-26T01:13:25.455Z",
+  "total": 113
+ }
+}

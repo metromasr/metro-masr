@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, Search } from "./icons";
-import { navItems } from "@/lib/data";
+import { Home } from "./icons";
+import SearchForm from "./SearchForm";
+import { SECTIONS } from "@/lib/sections";
 
 export default function NavBar() {
   const pathname = usePathname();
@@ -12,28 +13,27 @@ export default function NavBar() {
     <nav className="nav" aria-label="أقسام الموقع">
       <div className="wrap in">
         <div className="items">
-          {navItems.map((item) => {
-            const active = item.href === "/" ? pathname === "/" : pathname === item.href;
+          <Link href="/" className={pathname === "/" ? "on" : ""} aria-current={pathname === "/" ? "page" : undefined}>
+            <Home size={14} />
+            الرئيسية
+          </Link>
+          {SECTIONS.map((s) => {
+            const href = `/section/${s.slug}/`;
+            const active = pathname === href || pathname === href.slice(0, -1);
             return (
               <Link
-                key={item.label}
-                href={item.href}
-                className={[active ? "on" : "", item.alert ? "alert" : ""].filter(Boolean).join(" ")}
+                key={s.slug}
+                href={href}
+                className={[active ? "on" : "", s.slug === "breaking" ? "alert" : ""].filter(Boolean).join(" ")}
                 aria-current={active ? "page" : undefined}
               >
-                {item.home ? <Home size={14} /> : null}
-                {item.label}
+                {s.label}
               </Link>
             );
           })}
         </div>
 
-        <div className="search">
-          <span className="si">
-            <Search size={13} />
-          </span>
-          <input type="search" placeholder="ابحث في الموقع..." aria-label="ابحث في الموقع" />
-        </div>
+        <SearchForm variant="nav" />
       </div>
     </nav>
   );

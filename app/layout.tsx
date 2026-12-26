@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import { SITE, absolute } from "@/lib/site";
 
 const amiri = localFont({
   src: [
@@ -33,9 +34,37 @@ const plex = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "مترو مصر | أخبار مصر .. أسرع وأقرب لك",
-  description:
-    "مترو مصر: بوابة إخبارية مصرية على مدار الساعة. أخبار مصر والعالم، الاقتصاد، الرياضة، التكنولوجيا والثقافة.",
+  metadataBase: new URL(SITE.origin),
+  title: {
+    default: "مترو مصر | أخبار مصر .. أسرع وأقرب لك",
+    template: "%s",
+  },
+  description: SITE.description,
+  applicationName: "مترو مصر",
+  alternates: { canonical: absolute("/") },
+  openGraph: {
+    type: "website",
+    locale: SITE.locale,
+    siteName: SITE.name,
+    title: "مترو مصر | أخبار مصر .. أسرع وأقرب لك",
+    description: SITE.description,
+    url: absolute("/"),
+    images: [{ url: absolute("/og.jpg"), width: 1200, height: 630, alt: "مترو مصر" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "مترو مصر",
+    description: SITE.description,
+    images: [absolute("/og.jpg")],
+  },
+  robots: { index: true, follow: true },
+  other: { "format-detection": "telephone=no" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#171412",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

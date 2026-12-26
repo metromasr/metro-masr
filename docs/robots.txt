@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /search/
+
+Host: https://mito359.github.io
+Sitemap: https://mito359.github.io/metro-masr/sitemap.xml

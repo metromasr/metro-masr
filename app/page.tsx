@@ -1,21 +1,20 @@
-import BottomStrip from "@/components/BottomStrip";
+import Link from "next/link";
+import Chrome from "@/components/Chrome";
+import AboutBox from "@/components/AboutBox";
+import ArticleCard from "@/components/ArticleCard";
 import Breaking from "@/components/Breaking";
 import LeadStory from "@/components/LeadStory";
-import Masthead from "@/components/Masthead";
 import MostRead from "@/components/MostRead";
-import NavBar from "@/components/NavBar";
-import Newsletter from "@/components/Newsletter";
 import Promo from "@/components/Promo";
 import SectionCards from "@/components/SectionCards";
-import TopStrip from "@/components/TopStrip";
+import { featured, latestExcept } from "@/lib/queries";
 
 export default function HomePage() {
-  return (
-    <main className="sheet">
-      <TopStrip />
-      <Masthead />
-      <NavBar />
+  const leadSlugs = featured(3).map((a) => a.slug);
+  const latest = latestExcept([...leadSlugs, "ahly-zamalek", "metro-phase-four", "data-centers"], 6);
 
+  return (
+    <Chrome>
       <div className="wrap body">
         <aside className="rail rail-right">
           <MostRead />
@@ -29,18 +28,23 @@ export default function HomePage() {
 
         <aside className="rail rail-left">
           <Breaking />
-          <Newsletter />
+          <AboutBox />
         </aside>
       </div>
 
-      <BottomStrip />
-
       <div className="wrap">
-        <p className="note">
-          <b>موقع تجريبي (نسخة تجريبية للتصميم)</b> — جميع الأخبار والأسماء والأرقام هنا افتراضية
-          لأغراض العرض فقط. الصور من ويكيميديا كومنز برخصة حرة. © ٢٠٢٦ مترو مصر
-        </p>
+        <div className="pagehead" style={{ marginTop: 6 }}>
+          <div>
+            <h1 style={{ fontSize: 24 }}>آخر الأخبار</h1>
+          </div>
+          <Link href="/most-read/" className="count">الأكثر قراءة ←</Link>
+        </div>
+        <div className="cardgrid" style={{ paddingBottom: 24 }}>
+          {latest.map((a) => (
+            <ArticleCard key={a.slug} article={a} />
+          ))}
+        </div>
       </div>
-    </main>
+    </Chrome>
   );
 }
