@@ -560,3 +560,9 @@ button { font-family: inherit; }
 .news.dark input::placeholder { color: #8d8377; }
 .news.dark .ok { color: #9fd8b3; }
 .news.dark .ok a { color: #f0e7d7; text-decoration: underline; }
+
+/* lead image: a wide crop on every screen, never a tall letterbox */
+.lead .frame img, .leadimg img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+@media (max-width: 760px) {
+  .lead .frame img, .leadimg img { aspect-ratio: 16 / 11; }
+}

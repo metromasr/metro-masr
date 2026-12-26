@@ -6,7 +6,7 @@ const BY_SECTION: Record<string, string> = {
   politics: "/img/tahrir.jpg",
   economy: "/img/canal.jpg",
   sports: "/img/stadium.jpg",
-  tech: "/img/smartphone.jpg",
+  tech: "/img/serverroom.jpg",
   governorates: "/img/nile.jpg",
   world: "/img/pyramids.jpg",
   culture: "/img/opera.jpg",
