@@ -242,9 +242,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/f69da34b0b58c0fd.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a quiet server room with rows of machines and cables, china. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/f69da34b0b58c0fd.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a silicon wafer held by a gloved hand under blue light in a lab. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "5c507c83e448c6d8",
@@ -329,9 +329,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/311e14991c0e8891.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/311e14991c0e8891.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a footballer training alone on a floodlit pitch at dusk. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "474b3fe88613d6ed",
