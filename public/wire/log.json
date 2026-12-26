@@ -1,6 +1,64 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-26T14:44:29.144Z",
+   "sources": [
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 0
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 0
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 0
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 51,
+     "kept": 0
+    },
+    {
+     "id": "almasryalyoum",
+     "name": "المصري اليوم",
+     "ok": true,
+     "fetched": 20,
+     "kept": 0
+    }
+   ],
+   "added": 0,
+   "duplicates": 114,
+   "rejected": 16,
+   "ai": {
+    "model": "openai/gpt-oss-120b",
+    "queued": 0,
+    "ok": 0,
+    "failed": 0,
+    "rejected": 0,
+    "skipped": "empty queue"
+   },
+   "auto": {
+    "published": 0,
+    "held": 0,
+    "human": 1
+   },
+   "finishedAt": "2026-12-26T14:44:30.361Z",
+   "total": 267
+  },
+  {
    "startedAt": "2026-12-26T14:41:11.489Z",
    "sources": [
     {
@@ -1034,56 +1092,10 @@
    },
    "finishedAt": "2026-12-26T03:12:44.678Z",
    "total": 117
-  },
-  {
-   "startedAt": "2026-12-26T02:15:45.577Z",
-   "sources": [
-    {
-     "id": "madamasr",
-     "name": "مدى مصر",
-     "ok": true,
-     "fetched": 10,
-     "kept": 0
-    },
-    {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "ok": true,
-     "fetched": 25,
-     "kept": 1
-    },
-    {
-     "id": "france24ar",
-     "name": "فرانس ٢٤ عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 0
-    },
-    {
-     "id": "dwarabic",
-     "name": "DW عربية",
-     "ok": true,
-     "fetched": 46,
-     "kept": 0
-    }
-   ],
-   "added": 1,
-   "duplicates": 90,
-   "rejected": 14,
-   "ai": {
-    "model": "openai/gpt-oss-120b",
-    "queued": 12,
-    "ok": 7,
-    "failed": 0,
-    "rejected": 0,
-    "missing": 5
-   },
-   "finishedAt": "2026-12-26T02:15:49.387Z",
-   "total": 115
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-26T14:41:11.489Z",
+  "startedAt": "2026-12-26T14:44:29.144Z",
   "sources": [
    {
     "id": "madamasr",
@@ -1111,7 +1123,7 @@
     "name": "DW عربية",
     "ok": true,
     "fetched": 51,
-    "kept": 1
+    "kept": 0
    },
    {
     "id": "almasryalyoum",
@@ -1121,8 +1133,8 @@
     "kept": 0
    }
   ],
-  "added": 1,
-  "duplicates": 113,
+  "added": 0,
+  "duplicates": 114,
   "rejected": 16,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -1133,11 +1145,11 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "published": 1,
+   "published": 0,
    "held": 0,
    "human": 1
   },
-  "finishedAt": "2026-12-26T14:41:12.366Z",
+  "finishedAt": "2026-12-26T14:44:30.361Z",
   "total": 267
  }
 }

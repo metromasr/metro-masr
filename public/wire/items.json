@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:41:11.489Z",
+ "generatedAt": "2026-12-26T14:44:29.144Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
  "count": 267,
  "items": [
@@ -9405,10 +9405,10 @@
   "dayKey": "2026-12-26",
   "dayCount": 0,
   "streak": 0,
-  "backoffUntil": 1798296562377
+  "backoffUntil": 1798296757468
  },
  "rewriteRun": {
-  "at": "2026-12-26T14:41:22.298Z",
+  "at": "2026-12-26T14:44:37.352Z",
   "model": "openai/gpt-oss-120b",
   "batch": 6,
   "backlog": 242,
