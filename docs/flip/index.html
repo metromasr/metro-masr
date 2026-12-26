@@ -44,58 +44,29 @@
     display: grid;
     grid-template-rows: 1fr auto;
     padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+    background: #141110;
   }
 
   .stage {
     position: relative;
-    margin: 8px;
-    perspective: 1600px;
-    perspective-origin: 88% 50%;
-    touch-action: none;
-    contain: layout paint;
+    margin: 6px 10px;
+    min-height: 0;
   }
 
-  .stack { position: absolute; inset: 0; background: var(--paper); box-shadow: 0 18px 40px rgba(0,0,0,.55); overflow: hidden; }
-  .stack .sheet { position: absolute; inset: 0; }
+  #book { width: 100%; height: 100%; }
 
-  /* dimming of the page revealed underneath, composited on its own layer */
-  .shade {
-    position: absolute; inset: 0; pointer-events: none;
-    background: #0b0908;
-    opacity: 0;
-    will-change: opacity;
-  }
-
-  .leaf {
-    position: absolute; inset: 0;
-    transform-origin: right center;
-    transform-style: preserve-3d;
-    will-change: transform;
-  }
-  .face {
-    position: absolute; inset: 0;
-    overflow: hidden;
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
-    background: radial-gradient(120% 60% at 50% 0%, #f8f0e0 0%, #efe5d1 55%, #e6d9c0 100%);
-    box-shadow: 0 10px 30px rgba(0,0,0,.35);
-  }
-  .face.back {
-    transform: rotateY(180deg);
-    background: linear-gradient(to left, #e6d8bd, #f1e7d4 50%, #e2d3b6);
-  }
-  /* shading painted onto the turning sheet */
-  .edge {
-    position: absolute; inset: 0; pointer-events: none; z-index: 3;
-    background: linear-gradient(to left, rgba(0,0,0,.42), rgba(0,0,0,.10) 30%, rgba(255,255,255,.22) 58%, rgba(0,0,0,0) 100%);
-    opacity: 0;
-    will-change: opacity;
-  }
+  /* the library's own chrome, restyled to nothing: no frame, no branding */
+  #book .stf__wrapper { background: transparent; box-shadow: none; }
+  #book .stf__block { background: transparent; }
 
   .page {
+    background: radial-gradient(120% 60% at 50% 0%, #f8f0e0 0%, #efe5d1 55%, #e6d9c0 100%);
+    overflow: hidden;
+  }
+  .sheet {
     position: absolute; inset: 0;
     display: flex; flex-direction: column;
-    padding: 12px 14px 10px;
+    padding: 11px 13px 9px;
   }
 
   /* ---- page header ---- */
@@ -123,12 +94,12 @@
   .lead .k { display: inline-flex; align-items: center; gap: 6px; font-size: 9.5px; font-weight: 800; color: var(--ox); }
   .lead .k::after { content: ""; width: 18px; height: 1px; background: var(--ox); opacity: .5; }
   .lead h1 {
-    margin: 6px 0 0;
+    margin: 5px 0 0;
     font-family: var(--display);
-    font-size: 27px; line-height: 1.26; font-weight: 700;
+    font-size: 25px; line-height: 1.26; font-weight: 700;
   }
   .lead .fig { margin: 9px 0 0; border: 1px solid var(--ink); overflow: hidden; background: #ddd0b6; }
-  .lead .fig img { display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover; filter: grayscale(.35) sepia(.18) contrast(1.02); }
+  .lead .fig img { display: block; width: 100%; aspect-ratio: 16 / 6.6; object-fit: cover; filter: grayscale(.35) sepia(.18) contrast(1.02); }
   .lead .fig figcaption { font-size: 8.5px; color: var(--faint); padding: 3px 6px; border-top: 1px solid var(--line); background: rgba(255,255,255,.35); }
   .lead .dek { margin: 8px 0 0; font-size: 12px; line-height: 1.7; color: var(--soft); }
 
@@ -187,16 +158,8 @@
 </head>
 <body>
 <div class="app">
-  <div class="stage" id="stage">
-    <div class="stack" id="stack"></div>
-    <div class="shade" id="shade"></div>
-    <div class="leaf" id="leaf">
-      <div class="face front">
-        <div class="page"><div class="loading" id="loading">جارٍ تحميل الصفحات…</div></div>
-      </div>
-      <div class="face back"></div>
-      <div class="edge" id="edge"></div>
-    </div>
+  <div class="stage">
+    <div id="book"><div class="loading" id="loading">جارٍ تحميل الصفحات…</div></div>
     <div class="hint" id="hint">اسحب الصفحة لتقلبها</div>
   </div>
 
@@ -207,17 +170,12 @@
   </div>
 </div>
 
+<script src="vendor/page-flip.browser.js"></script>
 <script>
 (() => {
-  const stage = document.getElementById("stage");
-  const leaf = document.getElementById("leaf");
-  const front = leaf.querySelector(".face.front");
-  const stack = document.getElementById("stack");
-  const shade = document.getElementById("shade");
-  const edge = document.getElementById("edge");
+  const bookEl = document.getElementById("book");
   const counter = document.getElementById("counter");
   const hint = document.getElementById("hint");
-  const loading = document.getElementById("loading");
   const btnPrev = document.getElementById("prev");
   const btnNext = document.getElementById("next");
 
@@ -239,24 +197,25 @@
   const MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
 
   const PER_PAGE = 5;
-  let pages = [];
-  let index = 0;
-  let turning = false;
-  let stageW = 320;
+  const pages = [];
+  let flip = null;
 
   function sourceLine(story) {
     return `<div class="src"><span>${esc(story.source)}</span><span>·</span><a href="${esc(story.url)}" target="_blank" rel="noopener noreferrer nofollow">اقرأ في المصدر ↗</a></div>`;
   }
 
+  function pictureFor(story) {
+    if (story.image) return { src: `../${story.image}`, label: "صورة توضيحية" };
+    const name = IMAGE[story.section] || "cairo";
+    return { src: `../img/${name}.jpg`, label: `صورة توضيحية — ${SECTION[story.section] || "أخبار"}` };
+  }
+
   function leadBlock(story) {
-    const img = IMAGE[story.section] || "cairo";
-    const fig = story.image
-      ? `<figure class="fig"><img src="../img/${img}.jpg" alt="" loading="lazy" /><figcaption>صورة توضيحية — ${esc(SECTION[story.section] || "أخبار")}</figcaption></figure>`
-      : "";
+    const pic = pictureFor(story);
     return `<section class="lead">
       <span class="k">${esc(SECTION[story.section] || "أخبار")}</span>
       <h1>${esc(story.headline)}</h1>
-      ${fig}
+      <figure class="fig"><img src="${pic.src}" alt="" loading="lazy" /><figcaption>${esc(pic.label)}</figcaption></figure>
       ${story.summary ? `<p class="dek">${esc(story.summary)}</p>` : ""}
       ${sourceLine(story)}
     </section>`;
@@ -283,7 +242,7 @@
     const [lead, second, ...briefs] = page;
     const d = new Date();
     const dateLine = `${DAYS[d.getDay()]} ${ar(d.getDate())} ${MONTHS[d.getMonth()]} ${ar(d.getFullYear())}`;
-    return `<div class="page">
+    return `<div class="page"><div class="sheet">
       <header class="mast">
         <b>مترو <span>مصر</span></b>
         <span class="d"><b>${dateLine}</b>العدد الأول</span>
@@ -301,173 +260,108 @@
         <b>مترو مصر .. دائمًا معك</b>
         <span class="n">صفحة ${ar(pageIndex + 1)} من ${ar(total)}</span>
       </footer>
-    </div>`;
+    </div></div>`;
   }
 
-  // ---- rendering -------------------------------------------------------
-  function paint() {
-    const total = pages.length;
-    front.innerHTML = pageHTML(pages[index], index, total);
-    stack.innerHTML = index + 1 < total
-      ? `<div class="sheet">${pageHTML(pages[index + 1], index + 1, total)}</div>`
-      : "";
+  function updateControls() {
+    if (!flip) return;
+    const index = flip.getCurrentPageIndex();
+    const total = flip.getPageCount();
     counter.textContent = `صفحة ${ar(index + 1)} من ${ar(total)}`;
-    btnPrev.disabled = index === 0;
+    btnPrev.disabled = index <= 0;
     btnNext.disabled = index >= total - 1;
-    leaf.style.transform = "rotateY(0deg)";
-    edge.style.opacity = "0";
-    shade.style.opacity = "0";
   }
 
-  // ---- the turn --------------------------------------------------------
-  function setProgress(p) {
-    leaf.style.transform = `rotateY(${-180 * p}deg)`;
-    edge.style.opacity = String(Math.min(1, p * 1.15));
-    shade.style.opacity = String(p * 0.42);
-  }
+  function mount() {
+    bookEl.innerHTML = pages.map((page, i) => pageHTML(page, i, pages.length)).join("");
 
-  /**
-   * Land the sheet. A sheet that has started moving always finishes:
-   * forward turns to -180 (next page), backward turns to 0 (previous page).
-   */
-  function completeTurn(direction) {
-    if (turning) return;
-    turning = true;
-    const forward = direction === "forward";
-    // commit the current angle first, so the browser has a value to animate from
-    void leaf.offsetWidth;
-    leaf.style.transition = "transform .5s cubic-bezier(.3,.72,.2,1)";
-    edge.style.transition = "opacity .5s linear";
-    shade.style.transition = "opacity .5s linear";
-
-    requestAnimationFrame(() => {
-      leaf.style.transform = `rotateY(${forward ? -180 : 0}deg)`;
-      edge.style.opacity = forward ? "1" : "0";
-      shade.style.opacity = forward ? "0.42" : "0";
+    // size the sheet to the space it actually has, so the page fills the screen
+    const rect = bookEl.getBoundingClientRect();
+    flip = new St.PageFlip(bookEl, {
+      width: Math.max(280, Math.round(rect.width)),
+      height: Math.max(420, Math.round(rect.height)),
+      size: "stretch",
+      minWidth: 280,
+      maxWidth: 620,
+      minHeight: 420,
+      maxHeight: 1200,
+      drawShadow: true,
+      flippingTime: 800,
+      usePortrait: true,
+      showCover: false,
+      mobileScrollSupport: false,
+      maxShadowOpacity: 0.32,
+      swipeDistance: 12,
+      showPageCorners: false,
+      disableFlipByClick: true,
+      useMouseEvents: false,
     });
 
-    const done = () => {
-      leaf.style.transition = "";
-      edge.style.transition = "";
-      shade.style.transition = "";
-      turning = false;
-      if (forward) index = Math.min(index + 1, pages.length - 1);
-      else index = Math.max(0, index - 1);
-      paint();
+    flip.loadFromHTML(bookEl.querySelectorAll(".page"));
+    flip.on("flip", updateControls);
+    updateControls();
+
+    // One sheet at a time: ignore input while a turn is still running, so a
+    // quick second gesture cannot skip a page.
+    let busyUntil = 0;
+    const turnTo = (target) => {
+      if (performance.now() < busyUntil) return;
+      if (target < 0 || target > flip.getPageCount() - 1) return;
+      if (target === flip.getCurrentPageIndex()) return;
+      busyUntil = performance.now() + 900;
+      flip.turnToPage(target);
     };
-    leaf.addEventListener("transitionend", done, { once: true });
-    setTimeout(() => { if (turning) done(); }, 560);
-  }
+    const nextPage = () => turnTo(flip.getCurrentPageIndex() + 1);
+    const prevPage = () => turnTo(flip.getCurrentPageIndex() - 1);
+    btnNext.addEventListener("click", nextPage);
+    btnPrev.addEventListener("click", prevPage);
 
-  /** Lift the previous page back into place, then land it. */
-  function startBackward() {
-    if (turning || index <= 0) return false;
-    front.innerHTML = pageHTML(pages[index - 1], index - 1, pages.length);
-    leaf.style.transition = "";
-    edge.style.transition = "";
-    shade.style.transition = "";
-    leaf.style.transform = "rotateY(-180deg)";
-    edge.style.opacity = "1";
-    shade.style.opacity = "0.42";
-    return true;
-  }
-
-  // ---- input -----------------------------------------------------------
-  let drag = null;
-  let frame = 0;
-
-  function onDown(event) {
-    if (turning || pages.length < 2) return;
-    const point = event.touches ? event.touches[0] : event;
-    drag = { x: point.clientX, y: point.clientY, started: false, dir: null };
-    hint.classList.add("gone");
-  }
-
-  function onMove(event) {
-    if (!drag) return;
-    const point = event.touches ? event.touches[0] : event;
-    const dx = point.clientX - drag.x;
-    const dy = point.clientY - drag.y;
-
-    if (!drag.started) {
-      if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
-      if (Math.abs(dy) > Math.abs(dx)) { drag = null; return; }
-      drag.started = true;
-      if (dx < 0) {
-        if (index >= pages.length - 1) { drag = null; return; }
-        drag.dir = "forward";
-        leaf.style.transition = "";
-        edge.style.transition = "";
-        shade.style.transition = "";
-      } else {
-        if (!startBackward()) { drag = null; return; }
-        drag.dir = "backward";
+    // The library draws the turn; the gesture is read here so a drag always
+    // lands on the page it was heading for.
+    let drag = null;
+    const onDown = (event) => {
+      const point = event.touches ? event.touches[0] : event;
+      drag = { x: point.clientX, y: point.clientY, moved: false, dir: 0 };
+    };
+    const onMove = (event) => {
+      if (!drag) return;
+      const point = event.touches ? event.touches[0] : event;
+      const dx = point.clientX - drag.x;
+      const dy = point.clientY - drag.y;
+      if (!drag.moved) {
+        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+        if (Math.abs(dy) > Math.abs(dx)) { drag = null; return; }
+        drag.moved = true;
+        drag.dir = dx < 0 ? 1 : -1;
       }
-    }
-    if (event.cancelable) event.preventDefault();
+      if (event.cancelable) event.preventDefault();
+    };
+    const onUp = () => {
+      if (!drag) return;
+      const dir = drag.dir;
+      const moved = drag.moved;
+      drag = null;
+      if (!moved) return;
+      if (dir > 0) nextPage();
+      else prevPage();
+    };
 
-    const travel = stageW * 0.8;
-    if (drag.dir === "forward") {
-      const p = Math.max(0, Math.min(1, -dx / travel));
-      if (!frame) frame = requestAnimationFrame(() => { frame = 0; setProgress(p); });
-    } else {
-      const q = Math.max(0, Math.min(1, dx / travel));
-      leaf.style.transform = `rotateY(${-180 + 180 * q}deg)`;
-      edge.style.opacity = String(1 - q);
-      shade.style.opacity = String(0.42 * (1 - q));
-    }
+    bookEl.addEventListener("pointerdown", onDown);
+    bookEl.addEventListener("pointermove", onMove, { passive: false });
+    bookEl.addEventListener("pointerup", onUp);
+    bookEl.addEventListener("pointercancel", onUp);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") nextPage();
+      if (event.key === "ArrowRight") prevPage();
+    });
+
+    window.__state = () => ({ index: flip.getCurrentPageIndex(), total: flip.getPageCount() });
+    window.__turn = (direction) => (direction === "back" ? flip.flipPrev() : flip.flipNext());
+    window.__flipTo = (i) => flip.turnToPage(i);
+
+    setTimeout(() => hint.classList.add("gone"), 6000);
   }
 
-  function onUp() {
-    if (!drag) return;
-    const dir = drag.dir;
-    drag = null;
-    if (!dir) return;
-    completeTurn(dir);
-  }
-
-  stage.addEventListener("pointerdown", (event) => {
-    if (event.pointerType === "mouse") {
-      try { stage.setPointerCapture(event.pointerId); } catch {}
-    }
-    onDown(event);
-  });
-  stage.addEventListener("pointermove", onMove, { passive: false });
-  stage.addEventListener("pointerup", onUp);
-  stage.addEventListener("pointercancel", onUp);
-
-  btnNext.addEventListener("click", () => {
-    if (turning || index >= pages.length - 1) return;
-    setProgress(0);
-    completeTurn("forward");
-  });
-  btnPrev.addEventListener("click", () => {
-    if (turning || index <= 0) return;
-    if (startBackward()) completeTurn("backward");
-  });
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") {
-      if (!turning && index < pages.length - 1) { setProgress(0); completeTurn("forward"); }
-    }
-    if (event.key === "ArrowRight") {
-      if (!turning && index > 0 && startBackward()) completeTurn("backward");
-    }
-  });
-  addEventListener("resize", () => { stageW = stage.clientWidth || 320; });
-  stageW = stage.clientWidth || 320;
-
-  // hooks for the screenshot run
-  window.__flip = (p) => { leaf.style.transition = ""; setProgress(p); };
-  window.__flipBack = (q) => {
-    if (!startBackward()) return;
-    leaf.style.transition = "";
-    leaf.style.transform = `rotateY(${-180 + 180 * q}deg)`;
-    edge.style.opacity = String(1 - q);
-    shade.style.opacity = String(0.42 * (1 - q));
-  };
-  window.__state = () => ({ index, total: pages.length, turning });
-
-  // ---- data ------------------------------------------------------------
   const SOURCES = [
     "https://raw.githubusercontent.com/metromasr/metro-masr/main/public/wire/items.json",
     "../wire/items.json",
@@ -494,14 +388,13 @@
         url: i.url,
         source: i.sourceName || "مصدر",
         section: i.section || "world",
-        image: true,
+        image: i.image || null,
       }));
       for (let i = 0; i < stories.length; i += PER_PAGE) pages.push(stories.slice(i, i + PER_PAGE));
-      if (!pages.length) { loading.textContent = "لا توجد أخبار الآن."; return; }
-      paint();
-      setTimeout(() => hint.classList.add("gone"), 6000);
+      if (!pages.length) { bookEl.innerHTML = '<div class="loading">لا توجد أخبار الآن.</div>'; return; }
+      mount();
     })
-    .catch(() => { loading.textContent = "تعذّر تحميل الأخبار."; });
+    .catch(() => { bookEl.innerHTML = '<div class="loading">تعذّر تحميل الأخبار.</div>'; });
 })();
 </script>
 </body>
