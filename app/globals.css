@@ -407,7 +407,7 @@ button { font-family: inherit; }
   .strip .latest { height: 24px; padding: 0 6px; font-size: 11px; gap: 3px; font-weight: 700; }
   .strip .latest svg { width: 10px; height: 10px; }
   .strip .tk { font-size: 12.5px; }
-  .strip .tk-sep { margin: 0 12px; width: 4px; height: 4px; }
+  .strip .tk-sep { margin: 0 3px; width: 4px; height: 4px; }
   /* phone order follows the mockup: lead, most-read, section cards, urgent, newsletter */
   .body { grid-template-columns: 1fr; padding: 14px 0 20px; }
   .rail, .maincol { display: contents; }
