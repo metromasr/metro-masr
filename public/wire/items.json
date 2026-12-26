@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:33:21.988Z",
+ "generatedAt": "2026-12-26T01:35:33.985Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
  "count": 114,
  "items": [
@@ -77,7 +77,15 @@
    "publishedAt": "2026-12-25T21:51:27.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "السعودية تستهدف سفينة وقود في ميناء رأس عيسى باليمن والحوثيون يقتربون من تعز",
+    "summary": "ذكرت التقارير أن السعودية استهدفت سفينة وقود في ميناء رأس عيسى باليمن، بينما يقترب الحوثيون من السيطرة على تعز.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:36.053Z"
+   }
   },
   {
    "id": "b58f956c6d49e828",
@@ -90,7 +98,15 @@
    "publishedAt": "2026-12-25T21:48:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الجيش السوداني يتهم قوات الدعم السريع بشن هجوم من إثيوبيا",
+    "summary": "الجيش السوداني يوجه اتهامًا إلى قوات الدعم السريع بتنفيذ هجوم انطلق من إثيوبيا.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:36.053Z"
+   }
   },
   {
    "id": "2d9ab9057bd8f206",
@@ -103,7 +119,15 @@
    "publishedAt": "2026-12-25T21:42:35.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "من هو \"السيد أوروبا\" الذي افتقدته القارة؟",
+    "summary": "يتساءل العنوان عن هوية \"السيد أوروبا\" الذي افتقدته القارة.",
+    "section": "culture",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:36.053Z"
+   }
   },
   {
    "id": "09f591c24c845478",
@@ -265,7 +289,15 @@
    "publishedAt": "2026-12-25T19:52:37.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "روسيا خارج موسكو والمدن الكبرى: بلد لا يعرفه العالم",
+    "summary": "العنوان يشير إلى أن روسيا تتجاوز موسكو والمدن الكبرى وتظل غير معروفة للعالم.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "9f7a49bea9599f59",
@@ -278,7 +310,15 @@
    "publishedAt": "2026-12-25T19:51:29.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "محبو هاري بوتر والنقاد يشاركون آرائهم حول المسلسل الجديد",
+    "summary": "العنوان يتحدث عن آراء محبي هاري بوتر والنقاد بشأن المسلسل التلفزيوني الجديد.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "75b88d463785036e",
@@ -291,7 +331,15 @@
    "publishedAt": "2026-12-25T19:29:36.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الهجرة غير النظامية تغير مسارها من المتوسط إلى الأطلسي",
+    "summary": "العنوان يطرح سؤالاً حول سبب تحول مسار الهجرة غير النظامية من البحر المتوسط إلى الأطلسي.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "685752596fe423b2",
@@ -304,7 +352,15 @@
    "publishedAt": "2026-12-25T19:19:49.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الملك تشارلز: لا يجب أن تحجب التكنولوجيا نور الإنسانية",
+    "summary": "في خطابه بمناسبة عيد الميلاد، يذكر الملك تشارلز ضرورة ألا تُحجب التكنولوجيا عن نور الإنسانية.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:35:37.086Z"
+   }
   },
   {
    "id": "bdb062bb3dbb4637",
