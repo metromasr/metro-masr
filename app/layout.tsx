@@ -73,6 +73,7 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: [absolute("/og.jpg")],
   },
+  icons: { icon: [{ url: "/favicon.ico", sizes: "48x48" }], shortcut: "/favicon.ico" },
   robots: { index: true, follow: true },
   other: { "format-detection": "telephone=no" },
 };
