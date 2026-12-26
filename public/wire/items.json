@@ -1,8 +1,35 @@
 {
- "generatedAt": "2026-12-26T08:00:36.261Z",
+ "generatedAt": "2026-12-26T08:52:13.836Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 137,
+ "count": 147,
  "items": [
+  {
+   "id": "f7e6d7517c959b26",
+   "title": "تشاد: الجيش يعلن مقتل 56 جنديا في صفوفه إثر اشتباك الخميس مع بوكو حرام",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261226-%D8%AA%D8%B4%D8%A7%D8%AF-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-56-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B5%D9%81%D9%88%D9%81%D9%87-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%85%D8%B9-%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85",
+   "sourceId": "france24ar",
+   "sourceName": "فرانس ٢٤ عربي",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T08:32:00.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 92,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "مقتل 56 جندياً في تشاد بعد اشتباك مع بوكو حرام",
+    "summary": "أعلن الجيش التشادي مقتل 56 جندياً من صفوفه نتيجة اشتباك مع جماعة بوكو حرام يوم الخميس.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:52:16.667Z"
+   },
+   "status": "approved",
+   "auto": true
+  },
   {
    "id": "c2b8a1a907f3de78",
    "title": "تونس: القضاء يقرر تخفيف عقوبة السجن بحق رئيس سابق لهيئة مكافحة الفساد",
@@ -106,14 +133,205 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "gate": {
-    "ok": false,
-    "why": "claims"
+    "ok": true
    },
    "status": "approved",
    "auto": false,
    "image": "/wire/img/233ae9fe29bd7cc2.jpg",
    "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a damaged building facade with rubble in the street. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imagePrompt": "a damaged building facade with rubble in the street. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders.",
+   "ai": {
+    "v": 2,
+    "headline": "كتائب حزب الله العراقية تتبنى هجوماً على الكويت وغارة على سفينة يمني",
+    "summary": "أعلنت كتائب حزب الله العراقية عن هجوم موجه ضد الكويت، بالإضافة إلى غارة تستهدف سفينة في ميناء يمني.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:52:16.667Z"
+   }
+  },
+  {
+   "id": "f1b13b280114cdf8",
+   "title": "صورة جواز سفرك بوابة للاحتيال الرقمي",
+   "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b5%d9%88%d8%b1%d8%a9-%d8%ac%d9%88%d8%a7%d8%b2-%d8%b3%d9%81%d8%b1%d9%83-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d9%84%d9%84%d8%a7%d8%ad%d8%aa%d9%8a%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T05:35:05.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "صورة جواز السفر تُستغل في الاحتيال الرقمي",
+    "summary": "تُستعمل صورة جواز السفر كوسيلة للاحتيال الرقمي.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:52:16.667Z"
+   },
+   "status": "approved",
+   "auto": true
+  },
+  {
+   "id": "af54cd52f3cdbcda",
+   "title": "أزمة تتجاوز الندرة.. الاحترار يهدد جودة البنّ الفاخر وقهوتك الصباحية",
+   "url": "https://www.aljazeera.net/science/2026/12/26/%d8%a3%d8%b2%d9%85%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-%d8%a7%d9%84%d9%86%d8%af%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d8%b1%d8%a7%d8%b1-%d9%8a%d9%87%d8%af%d8%af-%d8%ac%d9%88%d8%af%d8%a9?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T05:23:08.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "580201c8ce72c619",
+   "title": "\"أنت أنيق جدا\".. عراقية تخطف الأنظار بعد إشادتها برئيس الوزراء",
+   "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a3%d9%86%d8%aa-%d8%a3%d9%86%d9%8a%d9%82-%d8%ac%d8%af%d8%a7-%d9%81%d8%aa%d8%a7%d8%a9-%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d8%a9-%d8%aa%d8%ae%d8%b7%d9%81-%d8%a7%d9%84%d8%a3%d9%86%d8%b8%d8%a7%d8%b1?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T05:21:29.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "fce262e6d3e4a405",
+   "title": "بسبب شائعة توزيع أرز مجاني.. 19 قتيلا في تدافع جنوبي نيجيريا",
+   "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a8%d8%b3%d8%a8%d8%a8-%d8%b4%d8%a7%d8%a6%d8%b9%d8%a9-%d8%aa%d9%88%d8%b2%d9%8a%d8%b9-%d8%a3%d8%b1%d8%b2-%d9%85%d8%ac%d8%a7%d9%86%d9%8a-%d9%85%d9%82%d8%aa%d9%84-19-%d8%b4%d8%ae%d8%b5%d8%a7?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T05:15:56.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "6fb4e90b1207e3e8",
+   "title": "من الاتفاقيات إلى الميدان.. ما دلالات التنسيق العسكري بين الجزائر والنيجر؟",
+   "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%85%d9%86-%d8%a7%d9%84%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%85%d9%8a%d8%af%d8%a7%d9%86-%d9%85%d8%a7-%d8%af%d9%84%d8%a7%d9%84%d8%a7%d8%aa?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T05:10:32.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "3b0ef1cf0685b804",
+   "title": "التونسي دلهوم مدرب مولودية الجزائر يعترف: اللاعبون لا يستمعون إلى تعليماتي",
+   "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a-%d8%af%d9%84%d9%87%d9%88%d9%85-%d9%85%d8%af%d8%b1%d8%a8-%d9%85%d9%88%d9%84%d9%88%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "sports",
+   "language": "ar",
+   "publishedAt": "2026-12-26T05:00:00.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "status": "approved",
+   "auto": false
+  },
+  {
+   "id": "bda65eaa440e8fc3",
+   "title": "آيزنكوت يلتقي نتنياهو وسط الاحتجاجات ويتعهد بتقديم إحاطات دورية للمعارضة",
+   "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%8a%d9%84%d8%aa%d9%82%d9%8a-%d9%86%d8%aa%d9%86%d9%8a%d8%a7%d9%87%d9%88-%d9%88%d8%b3%d8%b7-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "sports",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:44:21.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "آيزنكوت يلتقي نتنياهو وسط احتجاجات",
+    "summary": "آيزنكوت وعد نتنياهو بتقديم إحاطات دورية للمعارضة.",
+    "section": "sports",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:52:17.717Z"
+   },
+   "status": "approved",
+   "auto": true
+  },
+  {
+   "id": "975f1d31aecfc99a",
+   "title": "14 قتيلا جراء حريق بدار للمسنين في البرازيل بعيد الميلاد",
+   "url": "https://www.aljazeera.net/news/2026/12/26/14-%d9%82%d8%aa%d9%8a%d9%84%d8%a7-%d9%81%d9%8a-%d8%ad%d8%b1%d9%8a%d9%82-%d8%a8%d8%af%d8%a7%d8%b1-%d9%84%d8%b1%d8%b9%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d9%86%d9%8a%d9%86?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:43:56.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "حريق دار للمسنين في البرازيل يودي بـ14 قتيلًا",
+    "summary": "حادث حريق وقع في دار للمسنين خلال عيد الميلاد أسفر عن مقتل 14 شخصًا.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:52:17.717Z"
+   },
+   "status": "approved",
+   "auto": true
+  },
+  {
+   "id": "78da94786604367f",
+   "title": "أسطورة السلة ليبرون جيمس يواجه ابنه في مباراة رسمية.. من فاز؟",
+   "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a3%d8%b3%d8%b7%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b3%d9%84%d8%a9-%d9%84%d9%8a%d8%a8%d8%b1%d9%88%d9%86-%d8%ac%d9%8a%d9%85%d8%b3-%d9%8a%d9%88%d8%a7%d8%ac%d9%87-%d8%a7%d8%a8%d9%86%d9%87-%d9%81%d9%8a?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "sports",
+   "language": "ar",
+   "publishedAt": "2026-12-26T04:31:41.000Z",
+   "discoveredAt": "2026-12-26T08:52:13.836Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "ليبرون جيمس يواجه ابنه في مباراة رسمية",
+    "summary": "في مباراة رسمية التقى أسطورة كرة السلة ليبرون جيمس بابنه لتحديد الفائز.",
+    "section": "sports",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:52:17.717Z"
+   },
+   "status": "approved",
+   "auto": true
   },
   {
    "id": "007f4709e523e547",
@@ -131,7 +349,19 @@
    "auto": false,
    "image": "/wire/img/007f4709e523e547.jpg",
    "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a warship at sea seen from a distance in grey light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imagePrompt": "a warship at sea seen from a distance in grey light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders.",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "رصد سفينة حربية أمريكية قبالة كوبا",
+    "summary": "تم رصد سفينة حربية أمريكية قرب سواحل كوبا وسط تصاعد المخاوف من احتمال عملية عسكرية.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T08:52:17.717Z"
+   }
   },
   {
    "id": "89e91ab470a15c9b",
