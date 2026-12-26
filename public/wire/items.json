@@ -166,7 +166,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/04ff45c4c0940dab.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "an old stone village on an Algerian mountainside at dusk. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "34379e032ba146b9",
@@ -405,7 +408,10 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:48.297Z"
    },
-   "status": "rejected"
+   "status": "rejected",
+   "image": "/wire/img/c9f5a6d647be4da6.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a young athlete training alone in a bare gym with high windows. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "c684d0b1dbc9cabf",
@@ -459,7 +465,10 @@
    "auto": true,
    "gate": {
     "ok": true
-   }
+   },
+   "image": "/wire/img/59f92f300b731e11.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "an oil tanker at a desert port with cranes at first light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "b58f956c6d49e828",
