@@ -389,7 +389,10 @@
     if (turning) return;
     turning = true;
     const forward = direction === "forward";
-    await swing(forward ? 1 : 0, TURN_MS);
+    const target = forward ? 1 : 0;
+    // A swipe released near the end finishes quickly instead of crawling the rest.
+    const ms = Math.round(TURN_MS * Math.max(0.42, Math.abs(target - progress)));
+    await swing(target, ms);
     if (forward) index = Math.min(index + 1, pages.length - 1);
     else index = Math.max(0, index - 1);
     paint();
