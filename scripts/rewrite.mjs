@@ -230,7 +230,13 @@ async function main() {
     skipped: waiting ? "backoff" : budgetLeft === 0 ? "daily budget spent" : null,
   };
   if (run.skipped) {
-    data.rewriteRun = run;
+    // refile: with the full text now in hand, put each story in its right section
+  const { classifyStory } = await import("./sectionizer.mjs");
+  for (const item of data.items) {
+    const next = classifyStory({ title: item.title, summary: item.summary, body: item.body, fallback: item.section });
+    if (next && next !== item.section) item.section = next;
+  }
+  data.rewriteRun = run;
     await writeFile(ITEMS_FILE, JSON.stringify(data, null, 1) + "\n");
     console.log(JSON.stringify(run));
     return;
