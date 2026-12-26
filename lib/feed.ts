@@ -24,6 +24,9 @@ export type Story = {
   section: SectionSlug;
   publishedAt: string;
   trust: number;
+  /** The picture generated for this story's own subject, or null when it has none yet. */
+  image: string | null;
+  imageCredit: string;
 };
 
 type RawItem = {
@@ -37,6 +40,8 @@ type RawItem = {
   discoveredAt?: string;
   trust?: number;
   status?: string;
+  image?: string | null;
+  imageCredit?: string;
   ai?: { headline?: string; summary?: string; section?: string } | null;
 };
 
@@ -71,6 +76,8 @@ function toStory(item: RawItem): Story | null {
     section: (isSectionSlug(section) ? section : "misc") as SectionSlug,
     publishedAt,
     trust: typeof item.trust === "number" ? item.trust : 0,
+    image: clean(item.image) || null,
+    imageCredit: clean(item.imageCredit) || "صورة توضيحية",
   };
 }
 
