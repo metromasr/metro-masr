@@ -694,3 +694,9 @@ html[data-desk] .mast .art { display: block; }
 html[data-desk] .rail-right, html[data-desk] .rail-left { order: 0; }
 html[data-desk] .bottom .in { height: 52px; font-size: 15px; }
 html[data-desk] .footer .frow { grid-template-columns: 1fr 1fr 1fr; }
+
+/* Safari's bottom bar sits over the last rows of the first screen, so a button
+   at the fold reads as half hidden. Keep the lead's button clear of it. */
+@media (max-width: 760px) {
+  .lead .cta { margin-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+}
