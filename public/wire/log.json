@@ -1,6 +1,57 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-26T05:25:44.629Z",
+   "sources": [
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 0
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 0
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 0
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 46,
+     "kept": 0
+    }
+   ],
+   "added": 0,
+   "duplicates": 91,
+   "rejected": 14,
+   "ai": {
+    "model": "openai/gpt-oss-120b",
+    "queued": 12,
+    "ok": 7,
+    "failed": 0,
+    "rejected": 0,
+    "missing": 5
+   },
+   "auto": {
+    "published": 0,
+    "held": 0,
+    "human": 1
+   },
+   "finishedAt": "2026-12-26T05:25:48.522Z",
+   "total": 119
+  },
+  {
    "startedAt": "2026-12-26T04:43:34.264Z",
    "sources": [
     {
@@ -391,7 +442,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-26T04:43:34.264Z",
+  "startedAt": "2026-12-26T05:25:44.629Z",
   "sources": [
    {
     "id": "madamasr",
@@ -405,7 +456,7 @@
     "name": "الجزيرة نت",
     "ok": true,
     "fetched": 25,
-    "kept": 1
+    "kept": 0
    },
    {
     "id": "france24ar",
@@ -422,23 +473,23 @@
     "kept": 0
    }
   ],
-  "added": 1,
-  "duplicates": 90,
+  "added": 0,
+  "duplicates": 91,
   "rejected": 14,
   "ai": {
    "model": "openai/gpt-oss-120b",
    "queued": 12,
-   "ok": 6,
+   "ok": 7,
    "failed": 0,
    "rejected": 0,
-   "missing": 6
+   "missing": 5
   },
   "auto": {
-   "published": 1,
+   "published": 0,
    "held": 0,
    "human": 1
   },
-  "finishedAt": "2026-12-26T04:43:38.294Z",
+  "finishedAt": "2026-12-26T05:25:48.522Z",
   "total": 119
  }
 }
