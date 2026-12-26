@@ -46,7 +46,8 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:48.297Z"
-   }
+   },
+   "status": "approved"
   },
   {
    "id": "c9f5a6d647be4da6",
