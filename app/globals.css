@@ -425,6 +425,9 @@ button { font-family: inherit; }
 .article .standfirst { font-size: 16px; line-height: 1.85; color: var(--soft); margin: 12px 0 0; max-width: 62ch; }
 .byline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 11.5px; color: var(--faint); margin: 14px 0 0; padding: 10px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .byline b { color: var(--ink); font-weight: 700; }
+/* the outlet is a quiet credit, not a way out of the site */
+.srclink { color: var(--soft); font-weight: 700; border-bottom: 1px solid var(--line); }
+.srclink:hover { color: var(--ox); border-bottom-color: var(--ox); }
 .hero { margin: 16px 0 0; border: 1px solid var(--ink); }
 .hero img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
 .hero figcaption { font-size: 10.5px; color: var(--faint); padding: 7px 10px; border-top: 1px solid var(--line); }

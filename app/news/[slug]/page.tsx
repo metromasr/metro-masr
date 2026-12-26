@@ -76,7 +76,12 @@ export default async function ArticlePage({ params }: Props) {
             <h1>{article.title}</h1>
 
             <div className="byline">
-              <span>المصدر: <b>{article.source}</b></span>
+              <span>
+                المصدر:{" "}
+                <a className="srclink" href={article.url} target="_blank" rel="noopener noreferrer nofollow">
+                  {article.source}
+                </a>
+              </span>
               <span className="dotsep">•</span>
               <span>{formatDate(article.publishedAt)} — {formatTime(article.publishedAt)}</span>
             </div>
@@ -109,16 +114,6 @@ export default async function ArticlePage({ params }: Props) {
                 <p style={{ fontSize: 17, lineHeight: 2 }}>{article.dek}</p>
               </div>
             ) : null}
-
-            <a
-              className="cta"
-              href={article.url}
-              target="_blank"
-              rel="noopener noreferrer nofollow"
-              style={{ marginTop: 18, fontSize: 14, padding: "12px 18px" }}
-            >
-              اقرأ الخبر كاملاً في {article.source} ↗
-            </a>
 
             <ShareBar url={url} title={article.title} />
           </article>
