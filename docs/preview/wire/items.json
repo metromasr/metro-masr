@@ -1857,7 +1857,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T07:07:10.723Z"
-   }
+   },
+   "image": "/wire/img/f8d4091cbaf87d7c.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "an official building entrance with a flag and empty steps. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "fa629963218aa611",
@@ -1884,7 +1887,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T07:07:10.724Z"
-   }
+   },
+   "image": "/wire/img/fa629963218aa611.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a coastal city skyline at dusk with one tall tower. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "ed3d136f76a21aad",
@@ -1911,7 +1917,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:33.226Z"
-   }
+   },
+   "image": "/wire/img/ed3d136f76a21aad.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a dusty plain with smoke on the horizon at dusk. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "27335fa982f00da4",
