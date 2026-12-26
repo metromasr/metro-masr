@@ -74,12 +74,7 @@ export default async function SectionPage({ params }: Props) {
             ) : null}
           </>
         )}
-        <WireFeed
-          slug={section.slug}
-          limit={8}
-          exclude={articles.slice(0, 10).map((a) => a.slug)}
-          heading={`المزيد من ${section.label}`}
-        />
+        <WireFeed slug={section.slug} limit={8} heading={`آخر أخبار ${section.label} من المصادر`} />
         <div style={{ height: 26 }} />
       </div>
     </Chrome>
