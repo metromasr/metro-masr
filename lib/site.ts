@@ -6,7 +6,7 @@ export const SITE = {
     "مترو مصر: صحيفة إلكترونية مصرية على مدار الساعة — أخبار مصر والعالم، الاقتصاد، السياسة، الرياضة، التكنولوجيا، النقل ومترو الأنفاق.",
   locale: "ar_EG",
   basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? "",
-  origin: "https://mito359.github.io",
+  origin: "https://metromasr.github.io",
   get url() {
     return `${this.origin}${this.basePath}/`;
   },
