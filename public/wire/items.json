@@ -103,10 +103,7 @@
     "at": "2026-12-26T03:12:43.401Z"
    },
    "status": "approved",
-   "auto": true,
-   "image": "wire/img/311e14991c0e8891.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "culture and arts. Editorial illustration for a serious daily newspaper: one clear scene, muted cream, sand and deep red palette, soft daylight, calm and sober, clean digital painting. No text, no letters, no words, no signs, no logos, no newspaper, no folded paper, no document, no frame."
+   "auto": true
   },
   {
    "id": "474b3fe88613d6ed",
@@ -130,10 +127,7 @@
     "at": "2026-12-26T03:12:43.401Z"
    },
    "status": "approved",
-   "auto": true,
-   "image": "wire/img/474b3fe88613d6ed.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "world affairs. Editorial illustration for a serious daily newspaper: one clear scene, muted cream, sand and deep red palette, soft daylight, calm and sober, clean digital painting. No text, no letters, no words, no signs, no logos, no newspaper, no folded paper, no document, no frame."
+   "auto": true
   },
   {
    "id": "d186b4544b9295cf",
@@ -157,10 +151,7 @@
     "at": "2026-12-26T02:15:48.297Z"
    },
    "status": "approved",
-   "auto": true,
-   "image": "wire/img/d186b4544b9295cf.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "world affairs. Editorial illustration for a serious daily newspaper: one clear scene, muted cream, sand and deep red palette, soft daylight, calm and sober, clean digital painting. No text, no letters, no words, no signs, no logos, no newspaper, no folded paper, no document, no frame."
+   "auto": true
   },
   {
    "id": "c9f5a6d647be4da6",
@@ -207,10 +198,7 @@
     "at": "2026-12-26T03:12:43.401Z"
    },
    "status": "approved",
-   "auto": true,
-   "image": "wire/img/c684d0b1dbc9cabf.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "iraq, kuwait. Editorial illustration for a serious daily newspaper: one clear scene, muted cream, sand and deep red palette, soft daylight, calm and sober, clean digital painting. No text, no letters, no words, no signs, no logos, no newspaper, no folded paper, no document, no frame."
+   "auto": true
   },
   {
    "id": "59f92f300b731e11",
@@ -237,10 +225,7 @@
    "auto": true,
    "gate": {
     "ok": true
-   },
-   "image": "wire/img/59f92f300b731e11.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "yemen, saudi arabia. Editorial illustration for a serious daily newspaper: one clear scene, muted cream, sand and deep red palette, soft daylight, calm and sober, clean digital painting. No text, no letters, no words, no signs, no logos, no newspaper, no folded paper, no document, no frame."
+   }
   },
   {
    "id": "b58f956c6d49e828",
@@ -310,9 +295,6 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/09f591c24c845478.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "world affairs. Editorial illustration for a serious daily newspaper: one clear scene, muted cream, sand and deep red palette, soft daylight, calm and sober, clean digital painting. No text, no letters, no words, no signs, no logos, no newspaper, no folded paper, no document, no frame.",
    "gate": {
     "ok": true
    },

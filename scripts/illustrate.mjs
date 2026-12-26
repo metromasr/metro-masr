@@ -76,9 +76,10 @@ function promptFor(item) {
   return (
     `${subject}. ` +
     "Editorial illustration for a serious daily newspaper: one clear scene, " +
-    "muted cream, sand and deep red palette, soft daylight, calm and sober, " +
-    "clean digital painting. No text, no letters, no words, no signs, no logos, " +
-    "no newspaper, no folded paper, no document, no frame."
+    "warm ivory and deep red palette, soft daylight, calm and sober, " +
+    "clean digital painting, full bleed edge to edge. " +
+    "No text, no letters, no words, no signs, no logos, no newspaper, " +
+    "no folded paper, no document, no border, no white frame."
   );
 }
 

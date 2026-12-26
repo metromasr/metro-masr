@@ -27,6 +27,9 @@ jobs:
         with:
           node-version: "22"
 
+      - name: ImageMagick, to trim the generator's watermark band
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+
       - name: Draw an illustration for headlines that have none
         env:
           ILLUSTRATE_BUDGET_MS: "900000"
