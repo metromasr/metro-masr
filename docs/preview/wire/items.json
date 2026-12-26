@@ -30,8 +30,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/f7e6d7517c959b26.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a dusty barracks yard with one flag at dawn. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "c2b8a1a907f3de78",
@@ -60,8 +60,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/c2b8a1a907f3de78.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a courthouse entrance with stone steps at midday. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "1d514e5f422696cb",
@@ -90,8 +90,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/1d514e5f422696cb.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a city street at night with smoke rising in the distance. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "1fdb40ed0d9143ea",
@@ -120,8 +120,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/1fdb40ed0d9143ea.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a person seen from behind looking at a glowing phone in a dim room. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "233ae9fe29bd7cc2",
@@ -140,9 +140,6 @@
    },
    "status": "approved",
    "auto": false,
-   "image": "/wire/img/233ae9fe29bd7cc2.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a damaged building facade with rubble in the street. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders.",
    "ai": {
     "v": 2,
     "headline": "كتائب حزب الله العراقية تتبنى هجوماً على الكويت وغارة على سفينة يمني",
@@ -151,7 +148,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:52:16.667Z"
-   }
+   },
+   "image": "/wire/img/233ae9fe29bd7cc2.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "f1b13b280114cdf8",
@@ -180,8 +180,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/f1b13b280114cdf8.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a laptop and a phone on a desk in dim light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "af54cd52f3cdbcda",
@@ -197,9 +197,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/af54cd52f3cdbcda.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/af54cd52f3cdbcda.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "580201c8ce72c619",
@@ -215,9 +215,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/580201c8ce72c619.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/580201c8ce72c619.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "fce262e6d3e4a405",
@@ -233,9 +233,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/fce262e6d3e4a405.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/fce262e6d3e4a405.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "6fb4e90b1207e3e8",
@@ -252,8 +252,8 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/6fb4e90b1207e3e8.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a conference table with empty chairs and flags. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "3b0ef1cf0685b804",
@@ -270,8 +270,8 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/3b0ef1cf0685b804.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a football dressing room with jerseys hanging in a row. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "bda65eaa440e8fc3",
@@ -300,8 +300,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/bda65eaa440e8fc3.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a crowd of protesters behind a metal barrier at dusk. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "975f1d31aecfc99a",
@@ -330,8 +330,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/975f1d31aecfc99a.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a care home building with lit windows at night. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "78da94786604367f",
@@ -359,9 +359,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/78da94786604367f.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/78da94786604367f.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "007f4709e523e547",
@@ -377,9 +377,6 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "/wire/img/007f4709e523e547.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a warship at sea seen from a distance in grey light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders.",
    "gate": {
     "ok": true
    },
@@ -391,7 +388,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:52:17.717Z"
-   }
+   },
+   "image": "/wire/img/007f4709e523e547.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "89e91ab470a15c9b",
@@ -408,8 +408,8 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/89e91ab470a15c9b.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a press briefing room with an empty podium and cameras. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "883bbb89286aa168",
@@ -426,8 +426,8 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/883bbb89286aa168.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a checkpoint on a desert road with sandbags and a barrier. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "729585c98b10f589",
@@ -443,9 +443,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/729585c98b10f589.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/729585c98b10f589.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "83202654b132a474",
@@ -461,9 +461,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/83202654b132a474.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/83202654b132a474.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "076d1d109ca0954b",
@@ -491,9 +491,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/076d1d109ca0954b.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, united states. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/076d1d109ca0954b.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "9b6793e32a685118",
@@ -522,8 +522,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/9b6793e32a685118.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a quiet clinic desk with a stethoscope and a glass of water by a window. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "e9e36c20a8b4e0b7",
@@ -552,8 +552,8 @@
    "status": "approved",
    "auto": true,
    "image": "/wire/img/e9e36c20a8b4e0b7.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a dusty Sahel village of mud-brick houses under acacia trees. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "59c8c42eaed8fb64",
@@ -581,9 +581,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/59c8c42eaed8fb64.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, foreign ministry, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/59c8c42eaed8fb64.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "36886edd44de93f7",
@@ -611,9 +611,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/36886edd44de93f7.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/36886edd44de93f7.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "04ff45c4c0940dab",
@@ -629,9 +629,6 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/04ff45c4c0940dab.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
    "gate": {
     "ok": true
    },
@@ -643,7 +640,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:00:40.403Z"
-   }
+   },
+   "image": "/wire/img/04ff45c4c0940dab.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "34379e032ba146b9",
@@ -659,9 +659,6 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/34379e032ba146b9.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, china, africa. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
    "gate": {
     "ok": true
    },
@@ -673,7 +670,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:00:40.403Z"
-   }
+   },
+   "image": "/wire/img/34379e032ba146b9.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "d6d9b7330921579a",
@@ -701,9 +701,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/d6d9b7330921579a.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, russia. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/d6d9b7330921579a.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "f69da34b0b58c0fd",
@@ -728,9 +728,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/f69da34b0b58c0fd.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a quiet server room with rows of machines and cables, china. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/f69da34b0b58c0fd.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "5c507c83e448c6d8",
@@ -758,9 +758,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/5c507c83e448c6d8.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/5c507c83e448c6d8.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "a7b66d2bf0ee7293",
@@ -788,9 +788,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/a7b66d2bf0ee7293.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/a7b66d2bf0ee7293.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "311e14991c0e8891",
@@ -815,9 +815,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/311e14991c0e8891.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/311e14991c0e8891.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "474b3fe88613d6ed",
@@ -842,9 +842,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/474b3fe88613d6ed.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/474b3fe88613d6ed.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "d186b4544b9295cf",
@@ -869,9 +869,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/d186b4544b9295cf.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/d186b4544b9295cf.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "c9f5a6d647be4da6",
@@ -896,8 +896,8 @@
    },
    "status": "rejected",
    "image": "/wire/img/c9f5a6d647be4da6.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a young athlete training alone in a bare gym with high windows. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "c684d0b1dbc9cabf",
@@ -922,9 +922,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/c684d0b1dbc9cabf.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, iraq, kuwait. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/c684d0b1dbc9cabf.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "59f92f300b731e11",
@@ -952,9 +952,9 @@
    "gate": {
     "ok": true
    },
-   "image": "wire/img/59f92f300b731e11.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, yemen, saudi arabia. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/59f92f300b731e11.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "b58f956c6d49e828",
@@ -982,9 +982,9 @@
    "gate": {
     "ok": true
    },
-   "image": "wire/img/b58f956c6d49e828.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/b58f956c6d49e828.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "2d9ab9057bd8f206",
@@ -1012,9 +1012,9 @@
    "gate": {
     "ok": true
    },
-   "image": "wire/img/2d9ab9057bd8f206.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, europe. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/2d9ab9057bd8f206.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "09f591c24c845478",
@@ -1042,9 +1042,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:47.435Z"
    },
-   "image": "wire/img/09f591c24c845478.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/09f591c24c845478.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "49c8baf0839f31d4",
@@ -1069,9 +1069,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/49c8baf0839f31d4.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands, europe. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/49c8baf0839f31d4.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "ac8eef3bd7c42015",
@@ -1096,9 +1096,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/ac8eef3bd7c42015.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/ac8eef3bd7c42015.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "8b258d3477cf13a3",
@@ -1123,9 +1123,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/8b258d3477cf13a3.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a government building with tall stone columns. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/8b258d3477cf13a3.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "6cf9097fe5eea0a3",
@@ -1150,9 +1150,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/6cf9097fe5eea0a3.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, germany. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/6cf9097fe5eea0a3.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "dd726fa02e2db375",
@@ -1180,9 +1180,9 @@
    "gate": {
     "ok": true
    },
-   "image": "wire/img/dd726fa02e2db375.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a container port with cranes and ships at dawn. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/dd726fa02e2db375.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "71b66543127cbbe9",
@@ -1207,9 +1207,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/71b66543127cbbe9.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a quiet server room with rows of machines and cables, artificial intelligence. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/71b66543127cbbe9.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "0b407ee19cf0ace9",
@@ -1234,9 +1234,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/0b407ee19cf0ace9.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a government building with tall stone columns. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/0b407ee19cf0ace9.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "1d99faa244d21aa1",
@@ -1261,9 +1261,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/1d99faa244d21aa1.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/1d99faa244d21aa1.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "721b4d9289da58d5",
@@ -1288,9 +1288,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/721b4d9289da58d5.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, russia. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/721b4d9289da58d5.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "9f7a49bea9599f59",
@@ -1318,9 +1318,9 @@
    "gate": {
     "ok": true
    },
-   "image": "wire/img/9f7a49bea9599f59.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a theatre stage with red curtains, tv series. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/9f7a49bea9599f59.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "75b88d463785036e",
@@ -1349,8 +1349,8 @@
     "ok": true
    },
    "image": "/wire/img/75b88d463785036e.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a small boat crossing open sea at dawn. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "685752596fe423b2",
@@ -1378,9 +1378,9 @@
    "gate": {
     "ok": true
    },
-   "image": "wire/img/685752596fe423b2.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a quiet server room with rows of machines and cables, technology. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/685752596fe423b2.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "bdb062bb3dbb4637",
@@ -1408,9 +1408,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:58:10.073Z"
    },
-   "image": "wire/img/bdb062bb3dbb4637.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands, league. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/bdb062bb3dbb4637.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "2ecc2e1803ab53e2",
@@ -1438,9 +1438,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:58:10.074Z"
    },
-   "image": "wire/img/2ecc2e1803ab53e2.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a container port with cranes and ships at dawn, electricity. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/2ecc2e1803ab53e2.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "71237b594c2a57bc",
@@ -1468,9 +1468,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T03:58:10.074Z"
    },
-   "image": "wire/img/71237b594c2a57bc.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, iran. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/71237b594c2a57bc.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "95eb58d540c53fab",
@@ -1486,9 +1486,6 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/95eb58d540c53fab.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a container port with cranes and ships at dawn. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
    "gate": {
     "ok": true
    },
@@ -1500,7 +1497,10 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:00:40.403Z"
-   }
+   },
+   "image": "/wire/img/95eb58d540c53fab.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "9c8c348279c69e0b",
@@ -1528,9 +1528,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:31.957Z"
    },
-   "image": "wire/img/9c8c348279c69e0b.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a container port with cranes and ships at dawn. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/9c8c348279c69e0b.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "b67eb6d896778c42",
@@ -1558,9 +1558,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:31.957Z"
    },
-   "image": "wire/img/b67eb6d896778c42.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands, egypt, gold. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/b67eb6d896778c42.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "cd8121ee1dae6c24",
@@ -1588,9 +1588,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T04:43:38.293Z"
    },
-   "image": "wire/img/cd8121ee1dae6c24.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, india. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/cd8121ee1dae6c24.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "f927cd909bcc432c",
@@ -1618,9 +1618,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T04:43:38.293Z"
    },
-   "image": "wire/img/f927cd909bcc432c.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/f927cd909bcc432c.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "118fcf4341a64855",
@@ -1648,9 +1648,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T04:43:38.293Z"
    },
-   "image": "wire/img/118fcf4341a64855.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, russia. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/118fcf4341a64855.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "f6d27734fd1bd092",
@@ -1679,8 +1679,8 @@
     "at": "2026-12-26T04:43:38.293Z"
    },
    "image": "/wire/img/f6d27734fd1bd092.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a narrow street with damaged walls and rubble. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "1a06245d66d445b1",
@@ -1708,9 +1708,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:31.957Z"
    },
-   "image": "wire/img/1a06245d66d445b1.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, iran. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/1a06245d66d445b1.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "1b471e446dc44a08",
@@ -1738,9 +1738,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:31.957Z"
    },
-   "image": "wire/img/1b471e446dc44a08.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a theatre stage with red curtains. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/1b471e446dc44a08.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "f519ddcfb1568697",
@@ -1768,9 +1768,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
    },
-   "image": "wire/img/f519ddcfb1568697.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/f519ddcfb1568697.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "95c236b1482bb6b4",
@@ -1798,9 +1798,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
    },
-   "image": "wire/img/95c236b1482bb6b4.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a government building with tall stone columns, qatar. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/95c236b1482bb6b4.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "8e2d3f7dee6113dc",
@@ -1828,9 +1828,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
    },
-   "image": "wire/img/8e2d3f7dee6113dc.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a government building with tall stone columns, israel, iran. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/8e2d3f7dee6113dc.jpg",
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "ab8978f11e940d4f",
@@ -1858,9 +1858,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
    },
-   "image": "wire/img/ab8978f11e940d4f.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, egypt, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/ab8978f11e940d4f.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "f8d4091cbaf87d7c",
@@ -1889,8 +1889,8 @@
     "at": "2026-12-26T07:07:10.723Z"
    },
    "image": "/wire/img/f8d4091cbaf87d7c.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "an official building entrance with a flag and empty steps. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "fa629963218aa611",
@@ -1919,8 +1919,8 @@
     "at": "2026-12-26T07:07:10.724Z"
    },
    "image": "/wire/img/fa629963218aa611.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a coastal city skyline at dusk with one tall tower. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "ed3d136f76a21aad",
@@ -1949,8 +1949,8 @@
     "at": "2026-12-26T06:07:33.226Z"
    },
    "image": "/wire/img/ed3d136f76a21aad.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a dusty plain with smoke on the horizon at dusk. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "27335fa982f00da4",
@@ -1979,8 +1979,8 @@
     "at": "2026-12-26T06:07:33.226Z"
    },
    "image": "/wire/img/27335fa982f00da4.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a basketball arena court with empty seats and bright lights. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: الجزيرة نت",
+   "imageFrom": "الجزيرة نت"
   },
   {
    "id": "571aa6c713db70e0",
@@ -2009,8 +2009,8 @@
     "at": "2026-12-26T06:07:33.226Z"
    },
    "image": "/wire/img/571aa6c713db70e0.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a church interior with candles and tall arches. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "54dad6bcb38ac58c",
@@ -2038,9 +2038,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T06:07:33.226Z"
    },
-   "image": "wire/img/54dad6bcb38ac58c.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/54dad6bcb38ac58c.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "2072274e387a657c",
@@ -2061,8 +2061,8 @@
     "why": "numbers"
    },
    "image": "/wire/img/2072274e387a657c.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a flooded street under a dark storm sky. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "1215d40d00953439",
@@ -2083,8 +2083,8 @@
     "why": "numbers"
    },
    "image": "/wire/img/1215d40d00953439.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "an airport apron in heavy snow with a grounded plane. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "e4f27feabfd3e607",
@@ -2101,8 +2101,8 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/e4f27feabfd3e607.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a dusty Iraqi town of low houses with a water tower. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "3ee204fa137b4ed3",
@@ -2117,7 +2117,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/3ee204fa137b4ed3.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "b08ea90ec801feb6",
@@ -2134,8 +2137,8 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/b08ea90ec801feb6.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a flooded street with houses and palm trees under grey sky. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "760b654d426c14a6",
@@ -2150,7 +2153,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/760b654d426c14a6.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "81ac4ead4ad945c9",
@@ -2165,7 +2171,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/81ac4ead4ad945c9.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "6ad66e9d9ffea25b",
@@ -2180,7 +2189,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/6ad66e9d9ffea25b.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "4b1c8baf69a0ef2d",
@@ -2195,7 +2207,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/4b1c8baf69a0ef2d.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "7b1628de647ffd82",
@@ -2210,7 +2225,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/7b1628de647ffd82.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "233cb13978f6f267",
@@ -2225,7 +2243,10 @@
    "trust": 95,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/233cb13978f6f267.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "26c95753bbbdfea2",
@@ -2240,7 +2261,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/26c95753bbbdfea2.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "ee8757d258238ccb",
@@ -2255,7 +2279,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/ee8757d258238ccb.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "86ba301bfa03862e",
@@ -2270,7 +2297,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/86ba301bfa03862e.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "03a62a03f0317faa",
@@ -2285,7 +2315,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/03a62a03f0317faa.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "928a90b6bd8ff72f",
@@ -2300,10 +2333,7 @@
    "trust": 88,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false,
-   "image": "/wire/img/928a90b6bd8ff72f.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a Cairo rooftop at sunset with satellite dishes and laundry lines. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "auto": false
   },
   {
    "id": "3b16e5ed5c91c0f6",
@@ -2318,7 +2348,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/3b16e5ed5c91c0f6.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "e16a56787ae638d0",
@@ -2333,7 +2366,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/e16a56787ae638d0.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "227215db20cbbe95",
@@ -2348,7 +2384,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/227215db20cbbe95.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "9892244133130cd1",
@@ -2363,7 +2402,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/9892244133130cd1.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "09e841476db022a4",
@@ -2378,7 +2420,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/09e841476db022a4.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "4f49cdc0913dab21",
@@ -2393,7 +2438,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/4f49cdc0913dab21.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "72216381fdf2b518",
@@ -2408,7 +2456,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/72216381fdf2b518.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "55edbef74a1dbf2e",
@@ -2423,7 +2474,10 @@
    "trust": 95,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/55edbef74a1dbf2e.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "5dd0ef35671d5b4f",
@@ -2438,7 +2492,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/5dd0ef35671d5b4f.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "22d5029f03d7c37f",
@@ -2453,7 +2510,10 @@
    "trust": 95,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/22d5029f03d7c37f.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "09120795d6b1ec17",
@@ -2468,7 +2528,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/09120795d6b1ec17.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "56e6a12997478e25",
@@ -2483,7 +2546,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/56e6a12997478e25.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "163b7605d7857557",
@@ -2498,7 +2564,10 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/163b7605d7857557.jpg",
+   "imageCredit": "صورة: فرانس ٢٤ عربي",
+   "imageFrom": "فرانس ٢٤ عربي"
   },
   {
    "id": "93ff4da34be8f251",
@@ -2513,7 +2582,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/93ff4da34be8f251.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "22a515c68021b52c",
@@ -2528,7 +2600,10 @@
    "trust": 95,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/22a515c68021b52c.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "7a441cbc5a6bbf0e",
@@ -2543,7 +2618,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/7a441cbc5a6bbf0e.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "a963e5cd95fe77be",
@@ -2558,7 +2636,10 @@
    "trust": 94,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/a963e5cd95fe77be.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "55ac05b07043a2c9",
@@ -2573,7 +2654,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/55ac05b07043a2c9.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "1980897f4635c046",
@@ -2588,7 +2672,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/1980897f4635c046.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "e06fb4c4d0229f85",
@@ -2603,7 +2690,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/e06fb4c4d0229f85.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "12ff1d8fb9dff99b",
@@ -2618,7 +2708,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/12ff1d8fb9dff99b.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "3ac3e8aeef87b9a9",
@@ -2633,7 +2726,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/3ac3e8aeef87b9a9.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "2ae3104119eb08b9",
@@ -2648,10 +2744,7 @@
    "trust": 83,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false,
-   "image": "/wire/img/2ae3104119eb08b9.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a crowded Egyptian street market in warm afternoon light. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "auto": false
   },
   {
    "id": "88ed02672f3860a6",
@@ -2668,8 +2761,8 @@
    "status": "approved",
    "auto": false,
    "image": "/wire/img/88ed02672f3860a6.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "olive wood carvings and embroidery laid on a market table. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "c96177feeed4e011",
@@ -2684,7 +2777,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/c96177feeed4e011.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "d61bfb670429c704",
@@ -2699,7 +2795,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/d61bfb670429c704.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "42699f8bff83d7de",
@@ -2714,7 +2813,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/42699f8bff83d7de.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "c282f2dadbf6d567",
@@ -2729,7 +2831,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/c282f2dadbf6d567.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "55a73def4d099241",
@@ -2744,7 +2849,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/55a73def4d099241.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "eccdc4162aaec679",
@@ -2774,7 +2882,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/68f574fb10ffcfc7.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "287cdbf772e7e4f6",
@@ -2789,7 +2900,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/287cdbf772e7e4f6.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "6bb76f8b48f00a45",
@@ -2804,7 +2918,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/6bb76f8b48f00a45.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "5c3be6933d448987",
@@ -2849,7 +2966,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/34660d0ab29755b5.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "575bbeda734e2d59",
@@ -2864,7 +2984,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/575bbeda734e2d59.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "3115105a4847421f",
@@ -2879,7 +3002,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/3115105a4847421f.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "01fe0a166d55227a",
@@ -2894,10 +3020,7 @@
    "trust": 83,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false,
-   "image": "/wire/img/01fe0a166d55227a.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "tents in a dusty camp with water containers in the foreground. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "auto": false
   },
   {
    "id": "b2f190e2b5d82d3f",
@@ -2912,7 +3035,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/b2f190e2b5d82d3f.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "5c21273eeae791d6",
@@ -2957,7 +3083,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/b444328ab117e30c.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "2ee4a65a2f73c5ae",
@@ -2972,7 +3101,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/2ee4a65a2f73c5ae.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "0a443f16601b005a",
@@ -2987,7 +3119,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/0a443f16601b005a.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "32be6ca50bbd0996",
@@ -3002,7 +3137,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/32be6ca50bbd0996.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "db4d712416077f27",
@@ -3017,7 +3155,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/db4d712416077f27.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "573248d500bf08bc",
@@ -3032,7 +3173,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/573248d500bf08bc.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "261f2b53a183380e",
@@ -3047,7 +3191,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/261f2b53a183380e.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "508adabbe9f36df5",
@@ -3062,7 +3209,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/508adabbe9f36df5.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "8f2dbb9448f1ef43",
@@ -3077,7 +3227,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/8f2dbb9448f1ef43.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "aaba7249c2b0653c",
@@ -3092,7 +3245,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/aaba7249c2b0653c.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "9e67215a7a88193b",
@@ -3107,7 +3263,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/9e67215a7a88193b.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "c70c012cf5c4d66b",
@@ -3122,7 +3281,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/c70c012cf5c4d66b.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "15330f19dcf05ef4",
@@ -3137,7 +3299,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/15330f19dcf05ef4.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "5ff1b4a2adae9c2a",
@@ -3152,7 +3317,10 @@
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/5ff1b4a2adae9c2a.jpg",
+   "imageCredit": "صورة: DW عربية",
+   "imageFrom": "DW عربية"
   },
   {
    "id": "27cafc67a418e9aa",
@@ -3167,7 +3335,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/27cafc67a418e9aa.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   },
   {
    "id": "55e05b0f1a4d5200",
@@ -3182,7 +3353,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/55e05b0f1a4d5200.jpg",
+   "imageCredit": "صورة: بي بي سي عربي",
+   "imageFrom": "بي بي سي عربي"
   }
  ]
 }
