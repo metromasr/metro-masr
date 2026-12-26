@@ -5,8 +5,8 @@ import { SITE, absolute } from "@/lib/site";
 
 const amiri = localFont({
   src: [
-    { path: "./fonts/Amiri-Regular.ttf", weight: "400", style: "normal" },
-    { path: "./fonts/Amiri-Bold.ttf", weight: "700", style: "normal" },
+    { path: "./fonts/Amiri-Regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/Amiri-Bold.woff2", weight: "700", style: "normal" },
   ],
   variable: "--font-amiri",
   display: "swap",
@@ -14,9 +14,9 @@ const amiri = localFont({
 
 const almarai = localFont({
   src: [
-    { path: "./fonts/Almarai-Regular.ttf", weight: "400", style: "normal" },
-    { path: "./fonts/Almarai-Bold.ttf", weight: "700", style: "normal" },
-    { path: "./fonts/Almarai-ExtraBold.ttf", weight: "800", style: "normal" },
+    { path: "./fonts/Almarai-Regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/Almarai-Bold.woff2", weight: "700", style: "normal" },
+    { path: "./fonts/Almarai-ExtraBold.woff2", weight: "800", style: "normal" },
   ],
   variable: "--font-almarai",
   display: "swap",
@@ -24,10 +24,10 @@ const almarai = localFont({
 
 const plex = localFont({
   src: [
-    { path: "./fonts/IBMPlexSansArabic-Regular.ttf", weight: "400", style: "normal" },
-    { path: "./fonts/IBMPlexSansArabic-Medium.ttf", weight: "500", style: "normal" },
-    { path: "./fonts/IBMPlexSansArabic-SemiBold.ttf", weight: "600", style: "normal" },
-    { path: "./fonts/IBMPlexSansArabic-Bold.ttf", weight: "700", style: "normal" },
+    { path: "./fonts/IBMPlexSansArabic-Regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/IBMPlexSansArabic-Medium.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/IBMPlexSansArabic-SemiBold.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/IBMPlexSansArabic-Bold.woff2", weight: "700", style: "normal" },
   ],
   variable: "--font-plex",
   display: "swap",
