@@ -268,7 +268,10 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/3b0ef1cf0685b804.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a football dressing room with jerseys hanging in a row. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "bda65eaa440e8fc3",
@@ -295,7 +298,10 @@
     "at": "2026-12-26T08:52:17.717Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/bda65eaa440e8fc3.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a crowd of protesters behind a metal barrier at dusk. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "975f1d31aecfc99a",
@@ -322,7 +328,10 @@
     "at": "2026-12-26T08:52:17.717Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "image": "/wire/img/975f1d31aecfc99a.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a care home building with lit windows at night. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "78da94786604367f",
