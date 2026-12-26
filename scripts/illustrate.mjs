@@ -62,25 +62,39 @@ const SECTION_EN = {
   transport: "transport and trains", metro: "cairo metro",
 };
 
+// A concrete scene per section: naming a "newspaper" or a "document" made the
+// model draw a book or a folded page every time, so the prompt describes a real
+// place and nothing else.
+const SCENES = {
+  masr: "a Cairo street with old buildings and a tram",
+  breaking: "a city square at dawn with a few people walking",
+  economy: "a container port with cranes and ships at dawn",
+  politics: "a government building with tall stone columns",
+  sports: "a floodlit football stadium seen from the empty stands",
+  tech: "a quiet server room with rows of machines and cables",
+  governorates: "a Nile-side town with palm trees and small boats",
+  world: "a distant city skyline across water at dusk",
+  culture: "a theatre stage with red curtains",
+  misc: "a busy market street with awnings",
+  transport: "a modern metro train at a platform",
+  metro: "a modern metro train at a platform",
+};
+
+const STYLE =
+  "clean digital painting of a single scene, warm ivory and deep red palette, " +
+  "soft daylight, calm and sober, full bleed edge to edge. No text, no letters, " +
+  "no words, no signage, no logos, no books, no paper, no documents, no borders, " +
+  "no white frame.";
+
 function promptFor(item) {
+  const scene = SCENES[item.section] || "a quiet city street at dawn";
   const text = String(item.title || "");
   const hits = [];
   for (const [ar, en] of Object.entries(WORDS)) {
     if (text.includes(ar) && !hits.includes(en)) hits.push(en);
-    if (hits.length >= 4) break;
+    if (hits.length >= 2) break;
   }
-  const subject = hits.length ? hits.join(", ") : SECTION_EN[item.section] || "news";
-  // The style clause used to say "newspaper front page", and the model answered
-  // with a picture of a folded newspaper every time: five identical props with
-  // gibberish type on them. The subject leads now, the paper props are banned.
-  return (
-    `${subject}. ` +
-    "Editorial illustration for a serious daily newspaper: one clear scene, " +
-    "warm ivory and deep red palette, soft daylight, calm and sober, " +
-    "clean digital painting, full bleed edge to edge. " +
-    "No text, no letters, no words, no signs, no logos, no newspaper, " +
-    "no folded paper, no document, no border, no white frame."
-  );
+  return `${scene}${hits.length ? `, ${hits.join(", ")}` : ""}. ${STYLE}`;
 }
 
 function seedFor(id) {
