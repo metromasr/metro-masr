@@ -15,6 +15,8 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
     steps:
       - uses: actions/checkout@v4
 
@@ -85,6 +87,7 @@ jobs:
         run: node scripts/rewrite.mjs
 
       - name: Commit changed JSON
+        id: commit
         if: steps.window.outputs.commit == 'true'
         run: |
           git config user.name "metro-masr-bot"
@@ -92,10 +95,14 @@ jobs:
           git add public/wire
           if git diff --quiet --cached; then
             echo "no changes"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore(wire): update collected headlines [skip ci]"
             for attempt in 1 2 3; do
-              if git push origin HEAD:main; then exit 0; fi
+              if git push origin HEAD:main; then
+                echo "pushed=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
               git fetch origin main
               # mixed, not soft: the run's own checkout is stale, and a soft
               # reset would carry its old tree into the commit and undo work
@@ -107,3 +114,67 @@ jobs:
             echo "push kept being rejected"
             exit 1
           fi
+
+  deploy:
+    needs: collect
+    if: needs.collect.outputs.pushed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    # one deploy at a time, ever: two deploys can never overlap
+    concurrency:
+      group: deploy-site
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check that Pages publishes from Actions
+        id: gate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Until the repository's Pages source is switched to "GitHub Actions"
+          # this job must not run, or every wire commit would end in a red run.
+          bt=$(curl -sf -H "Authorization: Bearer $GITHUB_TOKEN" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/pages" | jq -r '.build_type // "unknown"')
+          echo "Pages build_type: $bt"
+          if [ "$bt" = "workflow" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "Pages still publishes from the branch - skipping the Actions deploy"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'true'
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.go == 'true'
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install
+        if: steps.gate.outputs.go == 'true'
+        run: npm ci
+
+      - name: Build the root and the test path into one artifact
+        if: steps.gate.outputs.go == 'true'
+        run: node scripts/build-site.mjs
+
+      - uses: actions/configure-pages@v5
+        if: steps.gate.outputs.go == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.go == 'true'
+        with:
+          path: dist
+
+      - id: deployment
+        if: steps.gate.outputs.go == 'true'
+        uses: actions/deploy-pages@v4
