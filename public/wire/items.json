@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T02:15:45.577Z",
+ "generatedAt": "2026-12-26T03:12:37.992Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 115,
+ "count": 117,
  "items": [
   {
    "id": "f69da34b0b58c0fd",
@@ -25,6 +25,50 @@
     "at": "2026-12-26T02:15:48.297Z"
    },
    "status": "approved"
+  },
+  {
+   "id": "311e14991c0e8891",
+   "title": "آلة موسيقية وجوارب ولعبة أطفال.. هدايا غير متوقعة لنجوم ريال مدريد (فيديو)",
+   "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a2%d9%84%d8%a9-%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%8a%d8%a9-%d8%ac%d9%88%d8%a7%d8%b1%d8%a8-%d9%87%d8%af%d8%a7%d9%8a%d8%a7-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T23:25:00.000Z",
+   "discoveredAt": "2026-12-26T03:12:37.992Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "v": 2,
+    "headline": "هدايا غير متوقعة لنجوم ريال مدريد: آلة موسيقية، جوارب، ولعبة أطفال",
+    "summary": "يظهر الفيديو هدايا غير معتادة قدمت لنجوم ريال مدريد تشمل آلة موسيقية وجوارب ولعبة أطفال.",
+    "section": "sports",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T03:12:43.401Z"
+   }
+  },
+  {
+   "id": "474b3fe88613d6ed",
+   "title": "معادلة ترمب الصعبة لإسقاط النظام في كوبا",
+   "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%83%d9%88%d8%a8%d8%a7-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%aa%d8%b1%d9%85%d8%a8-%d9%85%d8%a7%d8%b0%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:40:29.000Z",
+   "discoveredAt": "2026-12-26T03:12:37.992Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "v": 2,
+    "headline": "معادلة ترمب الصعبة لإسقاط النظام في كوبا",
+    "summary": "يتناول العنوان صعوبة معادلة ترامب المتعلقة بمحاولة إسقاط النظام في كوبا.",
+    "section": "politics",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T03:12:43.401Z"
+   }
   },
   {
    "id": "d186b4544b9295cf",
@@ -85,13 +129,13 @@
    "trust": 95,
    "licenceStatus": "aggregation-only",
    "ai": {
-    "headline": "حزب الله العراقي يشن هجوماً بطائرات مسيرة على الكويت (محرَّر)",
-    "summary": "أفاد بي بي سي عربي أن حزب الله العراقي نفذ هجوماً باستخدام طائرات مسيرة استهدفت أهدافاً في الكويت.",
+    "v": 2,
+    "headline": "حزب الله العراقي يتبنى هجوماً بمسيّرات استهدفت الكويت",
+    "summary": "أعلن حزب الله العراقي تبنيه لهجوم بمسيّرات موجه إلى الكويت.",
     "section": "world",
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T01:33:25.442Z",
-    "edited": true
+    "at": "2026-12-26T03:12:43.401Z"
    }
   },
   {
@@ -290,7 +334,16 @@
    "publishedAt": "2026-12-25T20:17:02.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "v": 2,
+    "headline": "كيف يستفيد أبناؤنا من الذكاء الاصطناعي دون فقدان مهارة التفكير؟",
+    "summary": "يتناول العنوان سؤالاً حول استفادة الأطفال من الذكاء الاصطناعي مع الحفاظ على قدراتهم التفكيرية.",
+    "section": "tech",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T03:12:44.678Z"
+   }
   },
   {
    "id": "0b407ee19cf0ace9",
@@ -303,7 +356,16 @@
    "publishedAt": "2026-12-25T20:14:25.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 92,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "v": 2,
+    "headline": "الأمن الداخلي السوري يعلن توقيف نائب وزير الدفاع السابق طلال طلاس ونجله",
+    "summary": "أعلن الأمن الداخلي السوري عن توقيف طلال طلاس، نائب وزير الدفاع السابق، ونجله.",
+    "section": "politics",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T03:12:44.678Z"
+   }
   },
   {
    "id": "1d99faa244d21aa1",
@@ -316,7 +378,16 @@
    "publishedAt": "2026-12-25T20:00:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "v": 2,
+    "headline": "هل يندم فيران توريس على رحيله من برشلونة إلى باريس؟",
+    "summary": "يتساءل العنوان عما إذا كان فيران توريس يندم على انتقاله من برشلونة إلى باريس.",
+    "section": "sports",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T03:12:44.678Z"
+   }
   },
   {
    "id": "721b4d9289da58d5",
@@ -331,12 +402,13 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "ai": {
-    "headline": "روسيا خارج موسكو والمدن الكبرى: بلد لا يعرفه العالم",
-    "summary": "العنوان يشير إلى أن روسيا تتجاوز موسكو والمدن الكبرى وتظل غير معروفة للعالم.",
+    "v": 2,
+    "headline": "روسيا خارج موسكو والمدن الكبرى.. بلد لا يعرفه العالم",
+    "summary": "يشير العنوان إلى أن روسيا تتجاوز موسكو والمدن الكبرى لتظهر كوجهة غير مألوفة للعديد.",
     "section": "world",
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T01:35:37.086Z"
+    "at": "2026-12-26T03:12:44.678Z"
    }
   },
   {
