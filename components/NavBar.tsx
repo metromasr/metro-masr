@@ -6,8 +6,10 @@ import { Home } from "./icons";
 import SearchForm from "./SearchForm";
 import { SECTION_MAP, NAV_SLUGS } from "@/lib/sections";
 
-export default function NavBar() {
+export default function NavBar({ counts = {} }: { counts?: Record<string, number> }) {
   const pathname = usePathname();
+  // a nav item that opens an empty section reads as a broken site
+  const items = NAV_SLUGS.filter((slug) => slug === "breaking" || (counts[slug] ?? 0) > 0);
 
   return (
     <nav className="nav" aria-label="أقسام الموقع">
@@ -17,7 +19,7 @@ export default function NavBar() {
             <Home size={14} />
             الرئيسية
           </Link>
-          {NAV_SLUGS.map((slug) => {
+          {items.map((slug) => {
             const s = SECTION_MAP[slug];
             const href = `/section/${s.slug}/`;
             const active = pathname === href || pathname === href.slice(0, -1);

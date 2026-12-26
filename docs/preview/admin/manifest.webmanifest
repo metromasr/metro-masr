@@ -1,19 +1,15 @@
 {
-  "name": "لوحة مترو مصر",
-  "short_name": "لوحة مترو مصر",
-  "description": "لوحة تحكم مترو مصر — مراجعة الأخبار ونشرها.",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "/metro-masr/admin/",
-  "scope": "/metro-masr/admin/",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#efe6d3",
-  "theme_color": "#a01a1a",
-  "icons": [
-    { "src": "/metro-masr/admin/icon-180.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "/metro-masr/admin/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/metro-masr/admin/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/metro-masr/admin/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
+ "name": "مترو مصر — لوحة التحكم",
+ "short_name": "مترو مصر",
+ "start_url": "/admin/",
+ "display": "standalone",
+ "background_color": "#e6dbd0",
+ "theme_color": "#8a0b06",
+ "icons": [
+  {
+   "src": "/admin/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  }
+ ]
 }
