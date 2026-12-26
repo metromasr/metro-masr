@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T01:13:24.783Z",
+ "generatedAt": "2026-12-26T01:33:21.988Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 113,
+ "count": 114,
  "items": [
   {
    "id": "f69da34b0b58c0fd",
@@ -14,7 +14,36 @@
    "publishedAt": "2026-12-26T01:01:57.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق",
+    "summary": "ذكرت الصين مخاوفها من حدوث اضطراب اقتصادي عالمي نتيجة تشريع أمريكي يتعلق بالرقائق الإلكترونية.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:25.442Z"
+   }
+  },
+  {
+   "id": "c9f5a6d647be4da6",
+   "title": "فرّ والداه من الحرب وتعلّم فن الدفاع على يد الطليان.. حكاية البوسني الذي أبهر البريميرليغ",
+   "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%b7%d8%a7%d8%b1%d9%82-%d9%85%d8%ad%d8%b1%d9%85%d9%88%d9%81%d9%8a%d8%aa%d8%b4-%d9%84%d9%8a%d8%af%d8%b2-%d8%b3%d8%a7%d8%b3%d9%88%d9%84%d9%88?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "world",
+   "language": "ar",
+   "publishedAt": "2026-12-25T22:00:00.000Z",
+   "discoveredAt": "2026-12-26T01:33:21.988Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "قصة البوسني الهارب من الحرب ومهاراته الدفاعية في البريميرليغ",
+    "summary": "سردت الجزيرة قصة لاعب بوسني هرب من الحرب وتعلم فنون الدفاع مع إيطاليين، ثم أبهر فرق الدوري الإنجليزي.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:25.442Z"
+   }
   },
   {
    "id": "c684d0b1dbc9cabf",
@@ -27,7 +56,15 @@
    "publishedAt": "2026-12-25T21:52:53.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 95,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "حزب الله العراقي يشن هجوماً بطائرات مسيرة على الكويت",
+    "summary": "أفاد بي بي سي عربي أن حزب الله العراقي نفذ هجوماً باستخدام طائرات مسيرة استهدفت أهدافاً في الكويت.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:25.442Z"
+   }
   },
   {
    "id": "59f92f300b731e11",
@@ -105,7 +142,15 @@
    "publishedAt": "2026-12-25T21:04:20.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "صيغة مونترو واحتواء الصراع في مضيق هرمز",
+    "summary": "يتساءل الخبر عما إذا كانت صيغة مونترو قادرة على الحد من النزاع في مضيق هرمز.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "8b258d3477cf13a3",
@@ -118,7 +163,15 @@
    "publishedAt": "2026-12-25T20:33:02.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "عودة احتجاجات حزب الله إلى وسط بيروت",
+    "summary": "تستأنف حزب الله احتجاجاته في وسط بيروت بعد توقفها خلال عيد الميلاد.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "6cf9097fe5eea0a3",
@@ -131,7 +184,15 @@
    "publishedAt": "2026-12-25T20:32:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 94,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "تساؤل حول تجاهل ألمانيا لقرار لجنة أممية بشأن أم سورية وطفلتها",
+    "summary": "يتساءل الخبر ما إذا كانت ألمانيا تتغاضى عن قرار لجنة أممية يتعلق بأم سورية وطفلتها.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "dd726fa02e2db375",
@@ -144,7 +205,15 @@
    "publishedAt": "2026-12-25T20:29:22.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
    "trust": 90,
-   "licenceStatus": "aggregation-only"
+   "licenceStatus": "aggregation-only",
+   "ai": {
+    "headline": "ألغام مضيق هرمز تصيب أربع ناقلات نفط",
+    "summary": "أفادت الأنباء أن ألغامًا في مضيق هرمز أصابت أربع ناقلات نفط خلال يوم واحد.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T01:33:26.621Z"
+   }
   },
   {
    "id": "71b66543127cbbe9",
