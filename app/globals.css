@@ -428,17 +428,22 @@ button { font-family: inherit; }
 
 /* ==================== article page ==================== */
 .articlewrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 34px; padding: 8px 0 30px; }
-.article h1 { font-family: var(--font-almarai), sans-serif; font-weight: 800; font-size: clamp(26px, 3.6vw, 42px); line-height: 1.2; margin: 10px 0 0; letter-spacing: normal; }
+.article h1 { font-family: var(--font-almarai), sans-serif; font-weight: 800; font-size: clamp(29px, 3.6vw, 42px); line-height: 1.45; margin: 10px 0 0; letter-spacing: normal; }
 .article h1 .red { color: var(--ox); }
-.article .standfirst { font-size: 16px; line-height: 1.85; color: var(--soft); margin: 12px 0 0; max-width: 62ch; }
+.article .standfirst { font-size: 17px; line-height: 1.75; color: var(--soft); margin: 12px 0 0; max-width: 62ch; }
 .byline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 11.5px; color: var(--faint); margin: 14px 0 0; padding: 10px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .byline b { color: var(--ink); font-weight: 700; }
 .hero { margin: 16px 0 0; border: 1px solid var(--ink); }
 .hero img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
 .hero figcaption { font-size: 10.5px; color: var(--faint); padding: 7px 10px; border-top: 1px solid var(--line); }
-.prose { margin-top: 18px; }
-.prose p { font-size: 16px; line-height: 2.05; color: #241f1a; margin: 0 0 16px; }
-.prose p:first-of-type::first-letter { font-family: var(--font-amiri), serif; font-size: 46px; line-height: .9; float: right; padding: 6px 0 0 8px; color: var(--ox); }
+.prose { margin-top: 18px; width: min(100%, 720px); }
+.prose p { font-size: 18px; line-height: 1.95; color: #241f1a; margin: 0 0 20px; }
+/* no drop cap: the first-letter shape is unstable in Arabic and fights the line box */
+.prose p:first-of-type { font-size: 19px; font-weight: 500; }
+@media (min-width: 641px) {
+  .prose p { font-size: 19px; line-height: 1.9; margin-bottom: 24px; }
+  .prose p:first-of-type { font-size: 20px; }
+}
 .tags { display: flex; gap: 7px; flex-wrap: wrap; margin: 22px 0 0; }
 .tags a { font-size: 11.5px; border: 1px solid var(--line); padding: 4px 10px; color: var(--soft); }
 .tags a:hover { border-color: var(--ox); color: var(--ox); }
@@ -451,8 +456,8 @@ button { font-family: inherit; }
 .share button:hover, .share a:hover { background: var(--ox); border-color: var(--ox); color: #fff; }
 .share .copied { font-size: 11px; color: #1f6b3a; font-weight: 700; }
 
-.aside-card { border: 1px solid var(--line); padding: 12px; margin-bottom: 16px; }
-.aside-card h3 { margin: 0 0 8px; font-size: 13px; font-weight: 800; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.aside-card { border-top: 2px solid var(--ink); padding: 10px 0 0; margin-bottom: 22px; }
+.aside-card h3 { margin: 0 0 10px; font-size: 14px; font-weight: 800; padding-bottom: 7px; border-bottom: 1px solid var(--line); }
 
 /* ==================== search ==================== */
 .searchbar { display: flex; gap: 8px; margin: 18px 0 6px; }
@@ -483,7 +488,7 @@ button { font-family: inherit; }
 .metro-map { border: 1px solid var(--ink); background: #fbf6ea; padding: 10px; }
 .metro-map svg { width: 100%; height: auto; display: block; }
 .lines { display: grid; gap: 10px; margin-top: 14px; }
-.line-card { border: 1px solid var(--line); border-inline-start-width: 6px; padding: 10px 12px; background: rgba(255,255,255,.35); cursor: pointer; text-align: start; font-family: inherit; width: 100%; }
+.line-card { border: 0; border-top: 1px solid var(--line); padding: 10px 0; background: transparent; cursor: pointer; text-align: start; font-family: inherit; width: 100%; }
 .line-card[aria-pressed="true"] { background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.06); }
 .line-card b { display: block; font-size: 14px; font-weight: 800; }
 .line-card span { font-size: 11.5px; color: var(--soft); }
