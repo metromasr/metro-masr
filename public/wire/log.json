@@ -1,6 +1,64 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-26T13:55:52.124Z",
+   "sources": [
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 0
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 1
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 0
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 51,
+     "kept": 0
+    },
+    {
+     "id": "almasryalyoum",
+     "name": "المصري اليوم",
+     "ok": true,
+     "fetched": 20,
+     "kept": 0
+    }
+   ],
+   "added": 1,
+   "duplicates": 113,
+   "rejected": 16,
+   "ai": {
+    "model": "openai/gpt-oss-120b",
+    "queued": 0,
+    "ok": 0,
+    "failed": 0,
+    "rejected": 0,
+    "skipped": "empty queue"
+   },
+   "auto": {
+    "published": 1,
+    "held": 0,
+    "human": 1
+   },
+   "finishedAt": "2026-12-26T13:55:53.342Z",
+   "total": 252
+  },
+  {
    "startedAt": "2026-12-26T13:45:54.291Z",
    "sources": [
     {
@@ -1011,55 +1069,10 @@
    },
    "finishedAt": "2026-12-26T01:33:26.622Z",
    "total": 114
-  },
-  {
-   "startedAt": "2026-12-26T01:13:24.783Z",
-   "sources": [
-    {
-     "id": "madamasr",
-     "name": "مدى مصر",
-     "ok": true,
-     "fetched": 10,
-     "kept": 0
-    },
-    {
-     "id": "bbcarabic",
-     "name": "بي بي سي عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 0
-    },
-    {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "ok": true,
-     "fetched": 25,
-     "kept": 0
-    },
-    {
-     "id": "france24ar",
-     "name": "فرانس ٢٤ عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 0
-    },
-    {
-     "id": "dwarabic",
-     "name": "DW عربية",
-     "ok": true,
-     "fetched": 46,
-     "kept": 0
-    }
-   ],
-   "added": 0,
-   "duplicates": 113,
-   "rejected": 16,
-   "finishedAt": "2026-12-26T01:13:25.455Z",
-   "total": 113
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-26T13:45:54.291Z",
+  "startedAt": "2026-12-26T13:55:52.124Z",
   "sources": [
    {
     "id": "madamasr",
@@ -1113,7 +1126,7 @@
    "held": 0,
    "human": 1
   },
-  "finishedAt": "2026-12-26T13:45:55.534Z",
-  "total": 251
+  "finishedAt": "2026-12-26T13:55:53.342Z",
+  "total": 252
  }
 }
