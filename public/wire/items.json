@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:55:52.124Z",
+ "generatedAt": "2026-12-26T14:01:04.907Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
  "count": 252,
  "items": [
@@ -427,7 +427,18 @@
    "trust": 86,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "rewrite": {
+    "v": 1,
+    "headline": "خالد جلال يحيي ذكرياته مع محمد منير خلال حفل انتصارات العاشر من رمضان",
+    "summary": "في حفل انتصارات العاشر من رمضان، استرجع الفنان خالد جلال لحظات عمله مع محمد منير مؤكدًا أن أثره سيبقى في القلوب والأرواح، ما يعكس الروابط الفنية العميقة بينهما",
+    "paras": [
+     "ألقى خالد جلال كلمته في حفل انتصارات العاشر من رمضان، حيث استهلّ العرض بذكرى لقاءاته الفنية مع محمد منير. تحدث الفنان عن تفاصيل التعاون المشترك بينهما، مستذكرًا لحظات الإبداع التي جمعتهما على مسارح مصر، مؤكدًا أن تلك الذكريات لا تزال حية في ذاكرته.",
+     "خلال كلمته، أشار جلال إلى أن صوت منير وإحساسه سيظلان خالديْن في القلوب والأرواح، معبرًا عن امتنان الجمهور لهذا التراث الموسيقي. وقد لاقت كلماته صدىً واسعًا بين الحضور، الذين عبّروا عن تقديرهم للروابط التي تجمع جيلين من الفنانين الذين تركوا بصمة لا تُمحى في الساحة الفنية"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T14:01:17.928Z"
+   }
   },
   {
    "id": "ccdf9db819b983ba",
@@ -8956,19 +8967,33 @@
    "imageFrom": "بي بي سي عربي"
   }
  ],
+ "rewriteState": {
+  "size": 3,
+  "dayKey": "2026-12-26",
+  "dayCount": 1,
+  "streak": 0,
+  "backoffUntil": 1798294157962
+ },
  "rewriteRun": {
-  "at": "2026-12-26T13:55:59.836Z",
+  "at": "2026-12-26T14:01:10.323Z",
   "model": "openai/gpt-oss-120b",
-  "queued": 20,
+  "batch": 6,
+  "backlog": 227,
+  "budgetLeft": 240,
+  "queued": 6,
   "done": 1,
-  "rejected": 4,
+  "rejected": 3,
   "failed": 1,
   "reasons": {
-   "summary length": 1,
-   "paragraph length": 1,
-   "names an outlet: العربية": 1,
    "names an outlet: الوطن": 1,
+   "copied wording": 1,
+   "names an outlet: العربية": 1,
    "http 429": 1
-  }
+  },
+  "skipped": null,
+  "size": 3,
+  "dayCount": 1,
+  "backlogAfter": 226,
+  "rateLimited": true
  }
 }
