@@ -76,6 +76,7 @@ export default function StripTicker({ items }: { items: Item[] }) {
       onFocusCapture={() => setHeld(true)}
       onBlurCapture={() => setHeld(false)}
     >
+      <i className="tk-sep" aria-hidden />
       <div
         className="ticker-track"
         style={{
@@ -91,7 +92,6 @@ export default function StripTicker({ items }: { items: Item[] }) {
             tabIndex={i === index ? undefined : -1}
             aria-hidden={i === index ? undefined : true}
           >
-            <i className="tk-sep" aria-hidden />
             <span className="tk-t">{item.title}</span>
           </Link>
         ))}
