@@ -1751,7 +1751,10 @@
    "trust": 88,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "image": "/wire/img/928a90b6bd8ff72f.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a Cairo rooftop at sunset with satellite dishes and laundry lines. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "3b16e5ed5c91c0f6",
