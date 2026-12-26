@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { Bolt, Facebook, Instagram, Tiktok, XSocial, Youtube } from "./icons";
+import StripTicker from "./StripTicker";
 import TopMeta from "./TopMeta";
 import { stripList } from "@/lib/queries";
-import { STRIP_MODE } from "@/lib/ui";
 
 /**
  * The urgent strip. It stays where it is on the page; what changed is the
@@ -11,12 +11,7 @@ import { STRIP_MODE } from "@/lib/ui";
  * whatever the number of headlines, so the line never jumps or cuts.
  */
 export default function TopStrip() {
-  const items = stripList(8);
-  const still = STRIP_MODE === "static";
-  // Two identical runs, so the loop has no seam. The second run is out of the
-  // tab order: a keyboard user meets each headline once. The still version
-  // carries one run and does not move.
-  const run = still ? items : [...items, ...items];
+  const items = stripList(8).map((item) => ({ slug: item.slug, title: item.title }));
 
   // A constant reading speed: about eleven characters a second, and never a
   // loop shorter than forty seconds.
@@ -33,25 +28,7 @@ export default function TopStrip() {
           عاجل
         </Link>
 
-        <div className={still ? "ticker still" : "ticker"}>
-          <div
-            className="ticker-track"
-            style={still ? undefined : { animationDuration: `${seconds}s` }}
-          >
-            {run.map((item, index) => (
-              <Link
-                key={`${item.slug}-${index}`}
-                className="tk"
-                href={`/news/${item.slug}/`}
-                tabIndex={index < items.length ? undefined : -1}
-                aria-hidden={index < items.length ? undefined : true}
-              >
-                <i className="tk-sep" aria-hidden />
-                <span className="tk-t">{item.title}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
+        <StripTicker items={items} seconds={seconds} />
 
         <div className="soc">
           <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك"><Facebook /></a>
