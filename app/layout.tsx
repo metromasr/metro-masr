@@ -52,6 +52,16 @@ const DESKTOP_VIEWPORT = `(function(){try{
   }
 }catch(e){}})();`;
 
+
+// The urgent strip keeps its place between pages. The offset is applied here,
+// before the strip is painted, so the line never starts at the first headline
+// and then jumps to the remembered one a moment later.
+const STRIP_PHASE = `(function(){try{
+  var v = parseInt(localStorage.getItem("mm.strip.phase.v1") || "0", 10);
+  if (!(v > 0)) v = Math.floor(Math.random() * 55000);
+  document.documentElement.style.setProperty("--strip-phase", "-" + v + "ms");
+}catch(e){}})();`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.origin),
   title: {
@@ -94,6 +104,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="ar" dir="rtl">
       <body className={`${amiri.variable} ${almarai.variable} ${plex.variable}`}>
+        <script dangerouslySetInnerHTML={{ __html: STRIP_PHASE }} />
         <script dangerouslySetInnerHTML={{ __html: DESKTOP_VIEWPORT }} />
         {children}
       </body>

@@ -103,6 +103,7 @@ button { font-family: inherit; }
 
 .strip .ticker { flex: 1 1 auto; min-width: 0; overflow: hidden; position: relative; }
 .strip .ticker-track {
+  animation-delay: var(--strip-phase, 0ms);
   display: inline-flex; align-items: center;
   white-space: nowrap; gap: 0;
   animation: tick 60s linear infinite;

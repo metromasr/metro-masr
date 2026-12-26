@@ -13,24 +13,22 @@ type Item = { slug: string; title: string };
  * the same headline, which is what made the strip feel repetitive.
  */
 export default function StripTicker({ items, seconds }: { items: Item[]; seconds: number }) {
-  const track = useRef<HTMLDivElement>(null);
   const started = useRef(0);
   const from = useRef(0);
   const loop = Math.max(1000, seconds * 1000);
 
   useEffect(() => {
-    let stored = 0;
+    // The offset already in force is the one the head script applied before
+    // paint; read it back so what we save matches what the reader saw.
+    let applied = 0;
     try {
-      stored = Number(window.localStorage.getItem(KEY) || 0) || 0;
+      const raw = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--strip-phase"));
+      applied = Number.isFinite(raw) ? Math.abs(raw) : 0;
     } catch {
-      stored = 0;
+      applied = 0;
     }
-    // A first visit still gets its own entry point, so two readers do not both
-    // open on the same headline.
-    const phase = stored > 0 ? stored % loop : Math.floor(Math.random() * loop);
-    from.current = phase;
+    from.current = (applied || 0) % loop;
     started.current = performance.now();
-    if (track.current) track.current.style.animationDelay = `-${phase}ms`;
 
     const save = () => {
       const elapsed = (performance.now() - started.current + from.current) % loop;
@@ -59,7 +57,7 @@ export default function StripTicker({ items, seconds }: { items: Item[]; seconds
 
   return (
     <div className="ticker">
-      <div ref={track} className="ticker-track" style={{ animationDuration: `${seconds}s` }}>
+      <div className="ticker-track" style={{ animationDuration: `${seconds}s` }}>
         {run.map((item, index) => (
           <Link
             key={`${item.slug}-${index}`}
