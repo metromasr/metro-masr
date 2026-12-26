@@ -1,38 +1,8 @@
 {
- "generatedAt": "2026-12-26T10:06:34.476Z",
+ "generatedAt": "2026-12-26T08:52:13.836Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 155,
+ "count": 147,
  "items": [
-  {
-   "id": "3d9a7f268026ff01",
-   "title": "مباشرة بعد انتهاء الهدنة.. صواريخ باليستية روسية تشعل سماء كييف",
-   "url": "https://www.dw.com/ar/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A8%D8%A7%D9%84%D9%8A%D8%B3%D8%AA%D9%8A%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D8%B4%D8%B9%D9%84-%D8%B3%D9%85%D8%A7%D8%A1-%D9%83%D9%8A%D9%8A%D9%81/a-80297328?maca=ara-rss-ar-all-1125-rdf",
-   "sourceId": "dwarabic",
-   "sourceName": "DW عربية",
-   "section": "world",
-   "language": "ar",
-   "publishedAt": "2026-12-26T09:03:00.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
-   "trust": 94,
-   "licenceStatus": "aggregation-only",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "صواريخ باليستية روسية تشعل سماء كييف بعد انتهاء الهدنة",
-    "summary": "أطلقت روسيا صواريخ باليستية على كييف مباشرةً بعد انتهاء الهدنة.",
-    "section": "world",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:40.023Z"
-   },
-   "status": "approved",
-   "auto": true,
-   "image": "/wire/img/3d9a7f268026ff01.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a night skyline with a flash of light on the horizon. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
-  },
   {
    "id": "f7e6d7517c959b26",
    "title": "تشاد: الجيش يعلن مقتل 56 جنديا في صفوفه إثر اشتباك الخميس مع بوكو حرام",
@@ -154,36 +124,6 @@
    "imagePrompt": "a person seen from behind looking at a glowing phone in a dim room. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
-   "id": "d45dbfd2c0a1985b",
-   "title": "ننفق على العقول وألمانيا وكندا تحصدان",
-   "url": "https://www.aljazeera.net/opinions/2026/12/26/%d9%86%d9%86%d9%81%d9%82-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%82%d9%88%d9%84-%d9%88%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d9%83%d9%86%d8%af%d8%a7-%d8%aa%d8%ad%d8%b5%d8%af%d8%a7%d9%86?traffic_source=rss",
-   "sourceId": "aljazeera",
-   "sourceName": "الجزيرة نت",
-   "section": "world",
-   "language": "ar",
-   "publishedAt": "2026-12-26T06:28:15.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
-   "trust": 90,
-   "licenceStatus": "aggregation-only",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "الإنفاق على العقول يحقق مكاسب لألمانيا وكندا",
-    "summary": "تشير العناوين إلى أن الاستثمار في المعرفة يعود بالفائدة على ألمانيا وكندا.",
-    "section": "world",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:40.023Z"
-   },
-   "status": "approved",
-   "auto": true,
-   "image": "/wire/img/d45dbfd2c0a1985b.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a university library reading room with tall windows. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
-  },
-  {
    "id": "233ae9fe29bd7cc2",
    "title": "كتائب حزب الله العراقية تتبنّى هجوما على الكويت وغارة تستهدف سفينة في ميناء يمني",
    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D9%86%D9%91%D9%89-%D9%87%D8%AC%D9%88%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D9%81%D9%8A-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%8A%D9%85%D9%86%D9%8A",
@@ -212,93 +152,6 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T08:52:16.667Z"
    }
-  },
-  {
-   "id": "8a8bf6bb2b37b488",
-   "title": "تفاقم أزمة التعليم في الساحل الأفريقي.. ما السبب؟",
-   "url": "https://www.aljazeera.net/video/2026/12/26/%d8%aa%d9%81%d8%a7%d9%82%d9%85-%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d8%ad%d9%84-%d8%a7%d9%84%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a?traffic_source=rss",
-   "sourceId": "aljazeera",
-   "sourceName": "الجزيرة نت",
-   "section": "masr",
-   "language": "ar",
-   "publishedAt": "2026-12-26T06:20:43.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
-   "trust": 90,
-   "licenceStatus": "aggregation-only",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "تفاقم أزمة التعليم في الساحل الأفريقي",
-    "summary": "تستعرض العناوين أسباب تفاقم أزمة التعليم في دول الساحل الأفريقي.",
-    "section": "masr",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:40.023Z"
-   },
-   "status": "approved",
-   "auto": true,
-   "image": "/wire/img/8a8bf6bb2b37b488.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a rural classroom with wooden desks and open shutters. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
-  },
-  {
-   "id": "ea3a3c502b05de2d",
-   "title": "هل يقبل الأوروبيون أن تتزوج بناتهم مسلمين؟",
-   "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%87%d9%84-%d9%8a%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d9%88%d9%86-%d8%a3%d9%86-%d8%aa%d8%aa%d8%b2%d9%88%d8%ac-%d8%a8%d9%86%d8%a7%d8%aa%d9%87%d9%85?traffic_source=rss",
-   "sourceId": "aljazeera",
-   "sourceName": "الجزيرة نت",
-   "section": "world",
-   "language": "ar",
-   "publishedAt": "2026-12-26T06:19:23.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
-   "trust": 90,
-   "licenceStatus": "aggregation-only",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "هل يقبل الأوروبيون زواج بناتهم من مسلمين؟",
-    "summary": "تطرح العناوين سؤالًا حول مدى قبول الأوروبيين لزواج بناتهم من مسلمين.",
-    "section": "world",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:40.023Z"
-   },
-   "status": "approved",
-   "auto": true
-  },
-  {
-   "id": "52febf8de41432cb",
-   "title": "الجزيرة نت.. خريطة الثروات عام 2027 وتحولات مرتقبة قد تنعش الاقتصادات",
-   "url": "https://www.aljazeera.net/video/2026/12/26/%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d8%aa-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%a7%d9%84%d8%ab%d8%b1%d9%88%d8%a7%d8%aa-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-2027?traffic_source=rss",
-   "sourceId": "aljazeera",
-   "sourceName": "الجزيرة نت",
-   "section": "economy",
-   "language": "ar",
-   "publishedAt": "2026-12-26T06:03:55.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
-   "trust": 90,
-   "licenceStatus": "aggregation-only",
-   "status": "approved",
-   "auto": false
-  },
-  {
-   "id": "65ce4784a1f7a938",
-   "title": "ساعة آبل تكشف أحاديث المحيطين بك دون علمهم.. كيف يحدث ذلك؟",
-   "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a2%d8%a8%d9%84-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%85%d8%ad%d9%8a%d8%b7%d9%8a%d9%86-%d8%a8%d9%83-%d8%af%d9%88%d9%86?traffic_source=rss",
-   "sourceId": "aljazeera",
-   "sourceName": "الجزيرة نت",
-   "section": "tech",
-   "language": "ar",
-   "publishedAt": "2026-12-26T05:57:43.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
-   "trust": 90,
-   "licenceStatus": "aggregation-only",
-   "status": "approved",
-   "auto": false
   },
   {
    "id": "f1b13b280114cdf8",
@@ -382,19 +235,7 @@
    "auto": false,
    "image": "wire/img/fce262e6d3e4a405.jpg",
    "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "مقتل 19 شخصًا في تدافع جنوب نيجيريا بسبب شائعة أرز مجاني",
-    "summary": "أدت شائعة توزيع أرز مجاني إلى تدافع أسفر عن مقتل 19 شخصًا في جنوب نيجيريا.",
-    "section": "world",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:41.202Z"
-   }
+   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "6fb4e90b1207e3e8",
@@ -410,21 +251,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/6fb4e90b1207e3e8.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk, agreement. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "دلالات التنسيق العسكري بين الجزائر والنيجر",
-    "summary": "تناقش المقالة دلالات التنسيق العسكري بين الجزائر والنيجر بدءًا من الاتفاقيات إلى الميدان.",
-    "section": "world",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:41.203Z"
-   }
+   "image": "/wire/img/6fb4e90b1207e3e8.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a conference table with empty chairs and flags. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "3b0ef1cf0685b804",
@@ -440,21 +269,9 @@
    "licenceStatus": "aggregation-only",
    "status": "approved",
    "auto": false,
-   "image": "wire/img/3b0ef1cf0685b804.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands, player. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame.",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "مدرب مولودية الجزائر يعترف بعدم استماع اللاعبين لتعليماته",
-    "summary": "أفاد المدرب التونسي دلهوم أن لاعبي مولودية الجزائر لا يتبعون تعليماته.",
-    "section": "sports",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:41.203Z"
-   }
+   "image": "/wire/img/3b0ef1cf0685b804.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a football dressing room with jerseys hanging in a row. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "bda65eaa440e8fc3",
@@ -482,9 +299,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/bda65eaa440e8fc3.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a floodlit football stadium seen from the empty stands. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/bda65eaa440e8fc3.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a crowd of protesters behind a metal barrier at dusk. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "975f1d31aecfc99a",
@@ -512,9 +329,9 @@
    },
    "status": "approved",
    "auto": true,
-   "image": "wire/img/975f1d31aecfc99a.jpg",
-   "imageCredit": "صورة توضيحية",
-   "imagePrompt": "a distant city skyline across water at dusk. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
+   "image": "/wire/img/975f1d31aecfc99a.jpg",
+   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
+   "imagePrompt": "a care home building with lit windows at night. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "78da94786604367f",
@@ -592,19 +409,7 @@
    "auto": false,
    "image": "/wire/img/89e91ab470a15c9b.jpg",
    "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a press briefing room with an empty podium and cameras. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders.",
-   "gate": {
-    "ok": true
-   },
-   "ai": {
-    "v": 2,
-    "headline": "آيزنكوت وليبرمان يحددان مهلة لتفكيك حماس وتوقع تجدد القتال في غزة",
-    "summary": "حدّد وزير الخارجية الأمريكي آيزنكوت ورئيس الوزراء البريطاني ليبرمان مهلة لتفكيك حماس مع توقعات بتجدد القتال في غزة.",
-    "section": "world",
-    "dupOf": null,
-    "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T10:06:41.203Z"
-   }
+   "imagePrompt": "a press briefing room with an empty podium and cameras. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
   },
   {
    "id": "883bbb89286aa168",
@@ -2053,9 +1858,9 @@
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T05:25:48.521Z"
    },
-   "image": "/wire/img/ab8978f11e940d4f.jpg",
-   "imageCredit": "صورة مولدة بالذكاء الاصطناعي",
-   "imagePrompt": "a rural checkpoint with a barrier on a dirt road at dawn. clean digital painting of one scene, warm ivory and deep red palette, soft daylight, sober and calm, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no frames, no borders."
+   "image": "wire/img/ab8978f11e940d4f.jpg",
+   "imageCredit": "صورة توضيحية",
+   "imagePrompt": "a distant city skyline across water at dusk, egypt, sudan. clean digital painting of a single scene, warm ivory and deep red palette, soft daylight, calm and sober, full bleed edge to edge. No text, no letters, no words, no signage, no logos, no books, no paper, no documents, no borders, no white frame."
   },
   {
    "id": "f8d4091cbaf87d7c",
@@ -3020,21 +2825,6 @@
    "auto": false
   },
   {
-   "id": "635d0734a5e9cc36",
-   "title": "صورة طفل أوكراني نجا من القصف تفوز بجائزة يونيسف",
-   "url": "https://www.dw.com/ar/%D8%B5%D9%88%D8%B1%D8%A9-%D8%B7%D9%81%D9%84-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A-%D9%86%D8%AC%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%8A%D9%88%D9%86%D9%8A%D8%B3%D9%81/a-80280292?maca=ara-rss-ar-all-1125-rdf",
-   "sourceId": "dwarabic",
-   "sourceName": "DW عربية",
-   "section": "world",
-   "language": "ar",
-   "publishedAt": "2026-12-22T15:45:00.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
-   "trust": 89,
-   "licenceStatus": "aggregation-only",
-   "status": "approved",
-   "auto": false
-  },
-  {
    "id": "34660d0ab29755b5",
    "title": "هل يقترب مجلس اللوردات البريطاني من نهايته؟",
    "url": "https://www.bbc.com/arabic/watch/cqevvy4kdyydo?at_medium=RSS&at_campaign=rss",
@@ -3059,21 +2849,6 @@
    "language": "ar",
    "publishedAt": "2026-12-22T06:45:00.000Z",
    "discoveredAt": "2026-12-26T01:13:22.231Z",
-   "trust": 89,
-   "licenceStatus": "aggregation-only",
-   "status": "approved",
-   "auto": false
-  },
-  {
-   "id": "e11adb31d4d71465",
-   "title": "\"المجاعة الكبرى\"- أوكراني عمره 102 عام يروي كيف نجا من أهوال عام 1933",
-   "url": "https://www.dw.com/ar/%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A-%D8%B9%D9%85%D8%B1%D9%87-102-%D8%B9%D8%A7%D9%85-%D9%8A%D8%B1%D9%88%D9%8A-%D9%83%D9%8A%D9%81-%D9%86%D8%AC%D8%A7-%D9%85%D9%86-%D8%A3%D9%87%D9%88%D8%A7%D9%84-%D8%B9%D8%A7%D9%85-1933/a-80269254?maca=ara-rss-ar-all-1125-rdf",
-   "sourceId": "dwarabic",
-   "sourceName": "DW عربية",
-   "section": "world",
-   "language": "ar",
-   "publishedAt": "2026-12-22T06:38:00.000Z",
-   "discoveredAt": "2026-12-26T10:06:34.476Z",
    "trust": 89,
    "licenceStatus": "aggregation-only",
    "status": "approved",
