@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T03:58:06.419Z",
+ "generatedAt": "2026-12-26T04:43:34.264Z",
  "policy": "headlines-only: title, source, link, date. No article text is stored.",
- "count": 118,
+ "count": 119,
  "items": [
   {
    "id": "f69da34b0b58c0fd",
@@ -23,6 +23,33 @@
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
     "at": "2026-12-26T02:15:48.297Z"
+   },
+   "status": "approved",
+   "auto": true
+  },
+  {
+   "id": "5c507c83e448c6d8",
+   "title": "بوكو حرام تباغت دورية لجيش تشاد وتوقع عشرات القتلى والجرحى",
+   "url": "https://www.aljazeera.net/news/2026/12/26/%d9%85%d9%82%d8%aa%d9%84-24-%d8%ac%d9%86%d8%af%d9%8a%d8%a7-%d8%aa%d8%b4%d8%a7%d8%af%d9%8a%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-114-%d9%81%d9%8a-%d9%87%d8%ac%d9%88%d9%85?traffic_source=rss",
+   "sourceId": "aljazeera",
+   "sourceName": "الجزيرة نت",
+   "section": "sports",
+   "language": "ar",
+   "publishedAt": "2026-12-26T00:53:46.000Z",
+   "discoveredAt": "2026-12-26T04:43:34.264Z",
+   "trust": 90,
+   "licenceStatus": "aggregation-only",
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "بوكو حرام يهاجم دورية جيش تشاد ويتوقع وقوع عشرات القتلى والجرحى",
+    "summary": "قامت مجموعة بوكو حرام بمهاجمة دورية تابعة لجيش تشاد، مما أدى إلى توقع وقوع عدد كبير من القتلى والجرحى.",
+    "section": "sports",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T04:43:37.061Z"
    },
    "status": "approved",
    "auto": true
@@ -240,15 +267,19 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "ai": {
+    "v": 2,
     "headline": "من هو \"السيد أوروبا\" الذي افتقدته القارة؟",
-    "summary": "يتساءل العنوان عن هوية \"السيد أوروبا\" الذي افتقدته القارة.",
-    "section": "culture",
+    "summary": "يتساءل المقال عن هوية الشخصية أو الظاهرة التي يُشار إليها بـ\"السيد أوروبا\" والتي غابت عن القارة.",
+    "section": "world",
     "dupOf": null,
     "model": "openai/gpt-oss-120b",
-    "at": "2026-12-26T01:35:36.053Z"
+    "at": "2026-12-26T04:43:37.061Z"
    },
    "status": "approved",
-   "auto": true
+   "auto": true,
+   "gate": {
+    "ok": true
+   }
   },
   {
    "id": "09f591c24c845478",
@@ -677,7 +708,19 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "استنفار أمني على حدود بنغلادش مع الهند ومخاوف من تجدد العنف",
+    "summary": "تشهد الحدود البنغلاديشية مع الهند حالة استنفار بسبب مخاوف من عودة العنف بعد تعهد الشيخة حسينة بالعودة.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T04:43:38.293Z"
+   }
   },
   {
    "id": "f927cd909bcc432c",
@@ -692,7 +735,19 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "تراكم 162 عقوبة لأندية من دولة واحدة أمام الفيفا",
+    "summary": "تواجه أندية عربية عددًا كبيرًا من العقوبات، حيث وصل عددها إلى 162 لعقوبات تخص أندية من بلد واحد، مما يثير تساؤلات حول أسباب التراكم.",
+    "section": "sports",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T04:43:38.293Z"
+   }
   },
   {
    "id": "118fcf4341a64855",
@@ -707,7 +762,19 @@
    "trust": 92,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "فنلندا تتهم روسيا باختراق المجال الجوي بصاروخ متفجر",
+    "summary": "أعلنت فنلندا أن روسيا اخترقت مجالها الجوي بصاروخ يحمل متفجرات.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T04:43:38.293Z"
+   }
   },
   {
    "id": "f6d27734fd1bd092",
@@ -722,7 +789,19 @@
    "trust": 90,
    "licenceStatus": "aggregation-only",
    "status": "approved",
-   "auto": false
+   "auto": false,
+   "gate": {
+    "ok": true
+   },
+   "ai": {
+    "v": 2,
+    "headline": "اشتباكات عنيفة في تعز وتعرض ميناء رأس عيسى لهجوم",
+    "summary": "سجلت تعز اشتباكات شديدة، وأعلن الحوثيون تعرض ميناء رأس عيسى لهجوم.",
+    "section": "world",
+    "dupOf": null,
+    "model": "openai/gpt-oss-120b",
+    "at": "2026-12-26T04:43:38.293Z"
+   }
   },
   {
    "id": "1a06245d66d445b1",
