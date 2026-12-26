@@ -179,6 +179,7 @@ const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
 const GROQ_MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
 const AI_BATCH = Number(process.env.AI_BATCH || 8);
 const AI_MAX_ITEMS = Number(process.env.AI_MAX_ITEMS || 12);
+const AI_VERSION = 2;
 
 const SECTION_SLUGS = [
   "masr", "breaking", "economy", "politics", "sports", "tech",
@@ -270,7 +271,7 @@ async function enrichBatch(batch, key) {
 }
 
 async function enrichWithAI(items, key, run) {
-  const queue = items.filter((it) => !it.ai).slice(0, AI_MAX_ITEMS);
+  const queue = items.filter((it) => !it.ai || it.ai.v !== AI_VERSION).slice(0, AI_MAX_ITEMS);
   run.ai = { model: GROQ_MODEL, queued: queue.length, ok: 0, failed: 0, rejected: 0 };
   if (!key) {
     run.ai.skipped = "no GROQ_API_KEY";
@@ -311,6 +312,7 @@ async function enrichWithAI(items, key, run) {
         continue;
       }
       item.ai = {
+        v: AI_VERSION,
         headline,
         summary,
         section,
