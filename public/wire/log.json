@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-30T22:04:38.434Z",
+   "startedAt": "2026-12-30T22:08:24.902Z",
    "sources": [
-    {
-     "id": "skynewsarabia",
-     "name": "سكاي نيوز عربية",
-     "ok": true,
-     "fetched": 99,
-     "kept": 4
-    },
     {
      "id": "madamasr",
      "name": "مدى مصر",
@@ -49,7 +42,7 @@
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 144,
+     "fetched": 139,
      "kept": 4
     },
     {
@@ -79,7 +72,7 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 2
+     "kept": 3
     },
     {
      "id": "vetogate",
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 30,
      "kept": 1
+    },
+    {
+     "id": "skynewsarabia",
+     "name": "سكاي نيوز عربية",
+     "ok": true,
+     "fetched": 98,
+     "kept": 4
     }
    ],
-   "added": 42,
-   "duplicates": 134,
+   "added": 43,
+   "duplicates": 131,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 18,
+    "accepted": 19,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-30T22:04:43.045Z",
+   "finishedAt": "2026-12-30T22:08:28.543Z",
    "total": 700
   },
   {
@@ -2343,15 +2343,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-30T22:04:38.434Z",
+  "startedAt": "2026-12-30T22:08:24.902Z",
   "sources": [
-   {
-    "id": "skynewsarabia",
-    "name": "سكاي نيوز عربية",
-    "ok": true,
-    "fetched": 99,
-    "kept": 4
-   },
    {
     "id": "madamasr",
     "name": "مدى مصر",
@@ -2391,7 +2384,7 @@
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 144,
+    "fetched": 139,
     "kept": 4
    },
    {
@@ -2421,7 +2414,7 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 2
+    "kept": 3
    },
    {
     "id": "vetogate",
@@ -2436,10 +2429,17 @@
     "ok": true,
     "fetched": 30,
     "kept": 1
+   },
+   {
+    "id": "skynewsarabia",
+    "name": "سكاي نيوز عربية",
+    "ok": true,
+    "fetched": 98,
+    "kept": 4
    }
   ],
-  "added": 42,
-  "duplicates": 134,
+  "added": 43,
+  "duplicates": 131,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2450,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 18,
+   "accepted": 19,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-30T22:04:43.045Z",
+  "finishedAt": "2026-12-30T22:08:28.543Z",
   "total": 700
  }
 }
