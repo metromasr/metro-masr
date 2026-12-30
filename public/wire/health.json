@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T23:51:00.352Z",
+ "at": "2026-12-30T23:55:56.450Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live ff153be / main ff153be, main is 3 min old",
+   "detail": "live 1cf553d / main 1cf553d, main is 2 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -44,21 +44,21 @@
    "playbook": "intake-outruns-writer"
   },
   {
-   "name": "article loads: bb5ac536d127f318",
+   "name": "article loads: dbab267981000226",
    "ok": true,
-   "detail": "http 200, 13882 chars of paragraphs",
+   "detail": "http 200, 13544 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
-   "name": "article loads: 431af7d41997b662",
+   "name": "article loads: bb5ac536d127f318",
    "ok": true,
    "detail": "http 200, 13852 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
-   "name": "article loads: f9291e5e1926235c",
+   "name": "article loads: 431af7d41997b662",
    "ok": true,
-   "detail": "http 200, 13864 chars of paragraphs",
+   "detail": "http 200, 13829 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -98,7 +98,7 @@
  "summary": {
   "ok": true,
   "live": 501,
-  "newestPublished": "2026-12-30T23:45:57.975Z",
+  "newestPublished": "2026-12-30T23:50:59.244Z",
   "waiting": 199,
   "fixed": 0,
   "needsHuman": 0
@@ -109,15 +109,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2026-12-30T13:01:22.902Z",
-   "ok": true,
-   "live": 502,
-   "newest": "2026-12-30T12:51:18.378Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2026-12-30T13:06:12.653Z",
    "ok": true,
@@ -1405,6 +1396,15 @@
    "ok": true,
    "live": 501,
    "newest": "2026-12-30T23:45:57.975Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2026-12-30T23:55:56.450Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2026-12-30T23:50:59.244Z",
    "backlog": null,
    "fixed": [],
    "handed": []
