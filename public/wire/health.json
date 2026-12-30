@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T22:45:55.924Z",
+ "at": "2026-12-30T22:51:10.698Z",
  "checks": [
   {
    "name": "a run exists",
@@ -10,13 +10,13 @@
   {
    "name": "the cron is firing",
    "ok": true,
-   "detail": "last run 0 min ago",
+   "detail": "last run 1 min ago",
    "playbook": "cron-not-firing"
   },
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 388bc6d / main 388bc6d, main is 2 min old",
+   "detail": "live ad99683 / main ad99683, main is 3 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -44,21 +44,21 @@
    "playbook": "intake-outruns-writer"
   },
   {
+   "name": "article loads: 587601af0bb20750",
+   "ok": true,
+   "detail": "http 200, 13418 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
+   "name": "article loads: 83443c74578f3161",
+   "ok": true,
+   "detail": "http 200, 13973 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
    "name": "article loads: f4e60d5244c9bd50",
    "ok": true,
-   "detail": "http 200, 13692 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: 519554a5ddc58b3a",
-   "ok": true,
-   "detail": "http 200, 13572 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: 7614eb9a7e7d22f7",
-   "ok": true,
-   "detail": "http 200, 13553 chars of paragraphs",
+   "detail": "http 200, 13544 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -92,7 +92,7 @@
  "summary": {
   "ok": true,
   "live": 502,
-  "newestPublished": "2026-12-30T22:40:58.445Z",
+  "newestPublished": "2026-12-30T22:45:52.350Z",
   "waiting": 198,
   "fixed": 0,
   "needsHuman": 0
@@ -103,15 +103,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2026-12-30T11:56:15.467Z",
-   "ok": true,
-   "live": 501,
-   "newest": "2026-12-30T11:46:02.292Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2026-12-30T12:01:14.338Z",
    "ok": true,
@@ -1399,6 +1390,15 @@
    "ok": true,
    "live": 502,
    "newest": "2026-12-30T22:40:58.445Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2026-12-30T22:51:10.698Z",
+   "ok": true,
+   "live": 502,
+   "newest": "2026-12-30T22:45:52.350Z",
    "backlog": null,
    "fixed": [],
    "handed": []
