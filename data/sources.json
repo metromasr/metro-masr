@@ -1,0 +1,260 @@
+{
+ "version": 1,
+ "updated": "2026-12-26",
+ "policy": {
+  "mode": "headline-link-only",
+  "allowBody": false,
+  "allowExcerpt": false,
+  "note": "يُسجَّل لكل مصدر ترخيصه وحدود الاستخدام. لا يُخزَّن أو يُنشر أي نص من نص الخبر؛ العنوان ورابط المصدر وتاريخ النشر فقط. وجود RSS لا يعني السماح بإعادة النشر."
+ },
+ "sources": [
+  {
+   "id": "madamasr",
+   "name": "مدى مصر",
+   "homepage": "https://www.madamasr.com/",
+   "feed": "https://www.madamasr.com/ar/feed/",
+   "termsUrl": "https://www.madamasr.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 78,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS متاحة للقراءة. لا يوجد إذن صريح مؤكد بإعادة النشر؛ لذلك العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "madamasr"
+  },
+  {
+   "id": "bbcarabic",
+   "name": "بي بي سي عربي",
+   "homepage": "https://www.bbc.com/arabic",
+   "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+   "termsUrl": "https://www.bbc.co.uk/usingthebbc/terms/",
+   "language": "ar",
+   "section": "world",
+   "trust": 85,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "شروط بي بي سي تمنع إعادة نشر المحتوى؛ يُستخدم العنوان والرابط فقط مع الإحالة.",
+    "checked": "2026-12-26"
+   },
+   "enabled": false,
+   "publisher": "bbc"
+  },
+  {
+   "id": "aljazeera",
+   "name": "الجزيرة نت",
+   "homepage": "https://www.aljazeera.net/",
+   "feed": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+   "termsUrl": "https://www.aljazeera.net/terms-of-use",
+   "language": "ar",
+   "section": "world",
+   "trust": 80,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "شروط الاستخدام تحفظ حقوق النشر؛ العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "aljazeera"
+  },
+  {
+   "id": "france24ar",
+   "name": "فرانس ٢٤ عربي",
+   "homepage": "https://www.france24.com/ar/",
+   "feed": "https://www.france24.com/ar/rss",
+   "termsUrl": "https://www.france24.com/ar/mentions-legales",
+   "language": "ar",
+   "section": "world",
+   "trust": 82,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS للإحالة؛ لا يُعاد نشر النص.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "france24"
+  },
+  {
+   "id": "dwarabic",
+   "name": "DW عربية",
+   "homepage": "https://www.dw.com/ar/",
+   "feed": "https://rss.dw.com/rdf/rss-ar-all",
+   "termsUrl": "https://www.dw.com/ar/legal-notice/t-37140976",
+   "language": "ar",
+   "section": "world",
+   "trust": 84,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "RSS متاح؛ يُستخدم للاكتشاف والإحالة فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "dw"
+  },
+  {
+   "id": "almasryalyoum",
+   "name": "المصري اليوم",
+   "homepage": "https://www.almasryalyoum.com/",
+   "feed": "https://www.almasryalyoum.com/rss/rssfeed",
+   "termsUrl": "https://www.almasryalyoum.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 76,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS متاحة للقراءة. لا يوجد إذن صريح مؤكد بإعادة النشر؛ لذلك العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "almasryalyoum"
+  },
+  {
+   "id": "youm7",
+   "name": "اليوم السابع",
+   "homepage": "https://www.youm7.com/",
+   "feed": "https://www.youm7.com/",
+   "kind": "html",
+   "linkPattern": "/story/\\d{4}/\\d{1,2}/\\d{1,2}/",
+   "termsUrl": "https://www.youm7.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 82,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "الصفحة الرئيسية عامة وروابط الأخبار مفتوحة؛ يُستخدم العنوان ورابط الخبر فقط، والنص يُعاد كتابته.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "youm7"
+  },
+  {
+   "id": "shorouk",
+   "name": "الشروق",
+   "homepage": "https://www.shorouknews.com/",
+   "feed": "https://www.shorouknews.com/",
+   "kind": "html",
+   "linkPattern": "news/view\\.aspx\\?cdate=",
+   "termsUrl": "https://www.shorouknews.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 84,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "لا يوجد RSS مقروء؛ الصفحة الرئيسية تُقرأ للروابط فقط، والنص يُعاد كتابته.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "shorouk"
+  },
+  {
+   "id": "masrawy",
+   "name": "مصراوي",
+   "homepage": "https://www.masrawy.com/",
+   "feed": "https://www.masrawy.com/",
+   "kind": "html",
+   "linkPattern": "/details/\\d{4}/\\d{1,2}/\\d{1,2}/",
+   "termsUrl": "https://www.masrawy.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 80,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "لا يوجد RSS مقروء؛ الصفحة الرئيسية تُقرأ للروابط فقط، والنص يُعاد كتابته.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "masrawy"
+  },
+  {
+   "id": "elwatan",
+   "name": "الوطن",
+   "homepage": "https://www.elwatannews.com/",
+   "feed": "https://www.elwatannews.com/",
+   "kind": "html",
+   "linkPattern": "/news/details/\\d+",
+   "termsUrl": "https://www.elwatannews.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 78,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "لا يوجد RSS مقروء؛ الصفحة الرئيسية تُقرأ للروابط فقط، والنص يُعاد كتابته.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "elwatan"
+  },
+  {
+   "id": "elbalad",
+   "name": "صدى البلد",
+   "homepage": "https://www.elbalad.news/",
+   "feed": "https://www.elbalad.news/",
+   "kind": "html",
+   "linkPattern": "elbalad\\.news/\\d{5,}",
+   "termsUrl": "https://www.elbalad.news/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 74,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "لا يوجد RSS مقروء؛ الصفحة الرئيسية تُقرأ للروابط فقط، والنص يُعاد كتابته.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "elbalad"
+  },
+  {
+   "id": "vetogate",
+   "name": "فيتو",
+   "homepage": "https://www.vetogate.com/",
+   "feed": "https://www.vetogate.com/rss",
+   "termsUrl": "https://www.vetogate.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 70,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS متاحة للقراءة؛ لا يوجد إذن مؤكد بإعادة النشر، لذلك العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "vetogate"
+  },
+  {
+   "id": "cairo24",
+   "name": "القاهرة 24",
+   "homepage": "https://www.cairo24.com/",
+   "feed": "https://www.cairo24.com/rss.aspx",
+   "termsUrl": "https://www.cairo24.com/",
+   "language": "ar",
+   "section": "masr",
+   "trust": 70,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS متاحة للقراءة؛ لا يوجد إذن مؤكد بإعادة النشر، لذلك العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "cairo24"
+  },
+  {
+   "id": "skynewsarabia",
+   "name": "سكاي نيوز عربية",
+   "homepage": "https://www.skynewsarabia.com/",
+   "feed": "https://www.skynewsarabia.com/rss",
+   "termsUrl": "https://www.skynewsarabia.com/",
+   "language": "ar",
+   "section": "world",
+   "trust": 78,
+   "licence": {
+    "status": "aggregation-only",
+    "note": "تغذية RSS متاحة للقراءة؛ لا يوجد إذن مؤكد بإعادة النشر، لذلك العنوان والرابط فقط.",
+    "checked": "2026-12-26"
+   },
+   "enabled": true,
+   "publisher": "skynewsarabia"
+  }
+ ]
+}

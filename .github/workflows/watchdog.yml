@@ -1,0 +1,47 @@
+name: watchdog
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check the site and the pipeline, fix what is mechanical
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/watchdog.mjs
+
+      - name: Commit the health report and any new playbook entry
+        run: |
+          git config user.name metromasr
+          git config user.email bot@metromasr.local
+          git add public/wire/health.json public/wire/playbook.md public/wire/operations.md
+          git diff --quiet --cached || git commit -q -m "chore: watchdog health report [skip ci]"
+          # Push first; only rebase when the push is refused, and say so when
+          # every attempt fails instead of leaving the record unpublished.
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then echo "pushed health report"; exit 0; fi
+            echo "push rejected, rebasing on origin/main (attempt $i)"
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort; git reset --hard origin/main; }
+            sleep 3
+          done
+          echo "::error::health report could not be pushed"
+          exit 1

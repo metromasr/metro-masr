@@ -1,0 +1,270 @@
+name: collect-headlines
+
+on:
+  schedule:
+    # A full cycle takes 8-9 minutes, mostly the deploy's site build. Asking
+    # every five minutes made runs pile up and cancel each other, which killed
+    # the commit and the deploy of a cycle that was working. The Worker asks
+    # for a run as soon as the previous one finishes; this cron is only the
+    # safety net for when the Worker is down.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  # GitHub Models: the free lane that needs no key of its own.
+  models: read
+
+concurrency:
+  # Renamed from "collect" on 2026-12-28: the old group stopped releasing, so
+  # every new run cancelled the one waiting behind it and nothing ran for 45
+  # minutes. A fresh name abandons the stuck entry; the guard is the same.
+  group: collect-2
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    # A cycle that hangs must die on its own: a serial writer plus a slow
+    # provider could hold the queue until the next run cancelled it.
+    timeout-minutes: 12
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Collect headlines from registered feeds
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: openai/gpt-oss-120b
+          AI_MAX_ITEMS: "0"
+          AI_BATCH: "8"
+          # The owner's choice (2026-12-27, evening): the writing allowance was
+          # tripled by the extra Gemini projects, so the throttle is off and
+          # intake runs at full speed again. The writer's own budget still caps
+          # how much it writes per run.
+          MAX_NEW_PER_RUN: "60"
+        run: node scripts/collect.mjs
+
+      # The second-source gate is OFF by the owner's decision (2026-12-26):
+      # "انشر كل الاخبار لان ممكن موقع جابها من موقع تاني" — one site may have
+      # taken the story from another, so a second outlet proves nothing to him.
+      # scripts/corroborate.mjs stays in the repository, unused. Do not switch
+      # this back on: it is his call, not a defect.
+      # - name: Corroborate — a story needs a second independent source
+      #   run: node scripts/corroborate.mjs
+
+      # Installed before the pictures are taken: the resizer is what keeps a
+      # 12 MB source image from landing on the site as a 12 MB file.
+      - name: Install the image tool the pictures need
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+
+      - name: Pull each story's article text from its source page
+        run: node scripts/extract-bodies.mjs
+      # المصري اليوم is read through its own RSS feed and nothing else. Its
+      # article pages answer a JavaScript challenge to a plain fetch, and the
+      # owner's rule (2026-12-27) is that we do not work around a site's bot
+      # protection: a story we cannot read plainly is simply not written. The
+      # step that drove a real browser past that challenge has been removed.
+
+      - name: check-model-key
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          if [ -z "$GROQ_API_KEY" ]; then echo "KEY_STATUS=missing"; exit 0; fi
+          echo "key length: ${#GROQ_API_KEY}"
+          echo "key prefix: ${GROQ_API_KEY:0:4}"
+          code=$(curl -s -o /tmp/groq.json -w "%{http_code}" -H "Authorization: Bearer $GROQ_API_KEY" https://api.groq.com/openai/v1/models)
+          echo "KEY_STATUS=$code"
+          # which models this key may actually use: a model the account cannot
+          # open answers 404, so the list is the source of truth, not our guess
+          jq -r '[.data[].id] | sort' /tmp/groq.json > public/wire/models.json 2>/dev/null || echo '[]' > public/wire/models.json
+          head -c 400 public/wire/models.json
+          printf '{"status":"%s","len":%s,"prefix":"%s"}\n' "$code" "${#GROQ_API_KEY}" "${GROQ_API_KEY:0:4}" > public/wire/keycheck.json
+          cat public/wire/keycheck.json
+
+      - name: Write our own headline, summary and body
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          # Extra Gemini projects on the same account, comma separated: the free
+          # allowance is counted per project, so each key is another daily
+          # allowance. Called straight at the API, not through the relay.
+          # Two projects, by the owner's rule: one Gemini project per lane is what the
+          # free tier allows without looking like quota multiplication.
+          GEMINI_EXTRA_KEYS: ${{ secrets.GEMINI_API_KEY_6 }},${{ secrets.GEMINI_API_KEY_4 }}
+          # Kept as well while the writer's code is still on the single extra
+          # key: the list variable is ignored until the list version lands.
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI2_MODEL: gemini-3.5-flash-lite
+          # Last in the chain: OpenRouter's free models, for when everything else
+          # is spent. Throttled upstream often, so it only gets leftovers.
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          # Free models only, and no Google model among them: the Google account
+          # carries the site's GitHub, Figma and socials and is under a terms
+          # warning, so nothing new is asked of it. openrouter/free lets the
+          # router pick whichever free model is answering, then the list below
+          # is walked in order if that one refuses.
+          OPENROUTER_MODELS: openrouter/free,nvidia/nemotron-3-ultra-550b-a55b:free,z-ai/glm-5.3:free,nvidia/nemotron-3.5-lightning:free,prime-intellect/intellect-4:free
+          MM_WORKER_AI: https://metro-masr-relay.metro-masr-news.workers.dev/ai
+          MM_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # GitHub Models, free with this token: the durable lane that cannot be
+          # suspended and needs no key rotation.
+          GITHUB_MODELS: openai/gpt-4o-mini,meta/Llama-4-Scout-17B-16E-Instruct,openai/gpt-4.1-mini
+          # One story at a time, a few seconds apart, and a day's allowance per
+          # lane so no single provider is pushed past its free tier.
+          REWRITE_CONCURRENCY: "1"
+          REWRITE_LANE_GAP_MS: "4000"
+          LANE_DAILY: '{"github-models":300,"gemini":350,"groq":200,"workers-ai":150,"openrouter":100}'
+          GROQ_MODEL: openai/gpt-oss-120b
+          REWRITE_MAX: "20"
+          REWRITE_BUDGET_MS: "150000"
+          # Throttle off, by the owner's choice: with the extra Gemini projects
+          # the allowance is roughly tripled, so the writer is not paced to a
+          # steady hourly rate any more. REWRITE_MAX still caps each run.
+          REWRITE_PER_HOUR: "200"
+        run: node scripts/rewrite.mjs
+
+      # A picture is taken only for a story the site is publishing: a story with
+      # no written body has no page, so its picture would be a file nothing
+      # serves. Owner's decision (2026-12-30) after the image folder reached
+      # 573 MB and the deploy artifact 1.15 GB.
+      - name: Take each story's picture from its source page
+        run: node scripts/source-images.mjs
+
+      - name: Check every picture against its own story
+        env:
+          IMAGE_CHECK_MAX: "60"
+          IMAGE_CHECK_BUDGET_MS: "60000"
+        run: node scripts/verify-images.mjs
+
+      - name: One story, one page
+        # Two rewrites of the same event can carry the same headline; keep one.
+        run: node scripts/dedupe-live.mjs
+
+      - name: Drop any picture whose file is not on disk
+        # A story either has a real picture or no picture at all: a recorded
+        # image whose file never landed shows on the site as a broken image.
+        run: node scripts/prune-missing-images.mjs
+
+      - name: Remove pictures no page can use
+        # A story's page exists only while its id is in items.json, so a picture
+        # for any other id is served but linked from nowhere. Owner's decision
+        # 2026-12-30: keep the pictures of the stories published now, not every
+        # picture ever taken.
+        run: node scripts/prune-images.mjs
+
+      - name: Commit changed JSON
+        id: commit
+        run: |
+          git config user.name "metro-masr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/wire
+          if git diff --quiet --cached; then
+            echo "no changes"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore(wire): update collected headlines [skip ci]"
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                echo "pushed=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              git fetch origin main
+              # Take the newest tree whole, then put our collected files back on
+              # top of it. A mixed reset leaves the working tree on the run's
+              # stale checkout and commits a deletion of anything that landed
+              # while this run was going (the watchdog's health report, for one).
+              cp public/wire/items.json /tmp/items.json
+              cp public/wire/log.json /tmp/log.json 2>/dev/null || true
+              # Pictures this run wrote live only in the working tree: a reset
+              # would delete them while items.json keeps pointing at them.
+              rm -rf /tmp/img-keep && cp -a public/wire/img /tmp/img-keep 2>/dev/null || true
+              git reset --hard origin/main
+              cp /tmp/items.json public/wire/items.json
+              cp /tmp/log.json public/wire/log.json 2>/dev/null || true
+              if [ -d /tmp/img-keep ]; then mkdir -p public/wire/img && cp -a /tmp/img-keep/. public/wire/img/ 2>/dev/null || true; fi
+              # The reset brought back pictures this cycle had pruned; prune again
+              # so a retried push commits the same tree the first attempt would.
+              node scripts/prune-images.mjs
+              git add public/wire
+              git commit -m "chore(wire): update collected headlines [skip ci]" || true
+            done
+            echo "push kept being rejected"
+            exit 1
+          fi
+
+  deploy:
+    needs: collect
+    if: needs.collect.outputs.pushed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    # one deploy at a time, ever: two deploys can never overlap
+    concurrency:
+      group: deploy-site
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
+    steps:
+      - name: Check that Pages publishes from Actions
+        id: gate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Until the repository's Pages source is switched to "GitHub Actions"
+          # this job must not run, or every wire commit would end in a red run.
+          bt=$(curl -sf -H "Authorization: Bearer $GITHUB_TOKEN" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/pages" | jq -r '.build_type // "unknown"')
+          echo "Pages build_type: $bt"
+          if [ "$bt" = "workflow" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "Pages still publishes from the branch - skipping the Actions deploy"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'true'
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.go == 'true'
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install
+        if: steps.gate.outputs.go == 'true'
+        run: npm ci
+
+      - name: Build the root and the test path into one artifact
+        if: steps.gate.outputs.go == 'true'
+        run: node scripts/build-site.mjs
+
+      - uses: actions/configure-pages@v5
+        if: steps.gate.outputs.go == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.go == 'true'
+        with:
+          path: dist
+
+      - id: deployment
+        if: steps.gate.outputs.go == 'true'
+        uses: actions/deploy-pages@v4
+        # GitHub's Pages API sometimes cannot read the artifact it just took
+        # ("Fetching artifact metadata failed"). One retry covers that instead of
+        # a red run and a cycle whose deploy never lands.
+        continue-on-error: true
+
+      - id: deployment2
+        if: steps.gate.outputs.go == 'true' && steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4

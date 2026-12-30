@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+<meta name="theme-color" content="#171412" />
+<title>مترو مصر — الجرنال</title>
+<link rel="icon" href="../admin/icon-192.png" />
+<style>
+  @font-face { font-family: "Amiri"; src: url("fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Amiri"; src: url("fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+  @font-face { font-family: "Almarai"; src: url("fonts/Almarai-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Almarai"; src: url("fonts/Almarai-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+  @font-face { font-family: "Almarai"; src: url("fonts/Almarai-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+  @font-face { font-family: "Plex"; src: url("fonts/IBMPlexSansArabic-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Plex"; src: url("fonts/IBMPlexSansArabic-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "Plex"; src: url("fonts/IBMPlexSansArabic-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+  :root {
+    --ink: #14110e;
+    --ox: #a01a1a;
+    --soft: #4a433a;
+    --faint: #857b6c;
+    --line: #cdbd9e;
+    --display: "Amiri", "Times New Roman", serif;
+    --head: "Almarai", "Segoe UI", sans-serif;
+    --body: "Plex", "Segoe UI", system-ui, sans-serif;
+    --paper: radial-gradient(120% 60% at 50% 0%, #f8f0e0 0%, #efe5d1 55%, #e6d9c0 100%);
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: #141110;
+    color: var(--ink);
+    font-family: var(--body);
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  .app {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  }
+
+  .stage {
+    position: relative;
+    margin: 6px 10px;
+    min-height: 0;
+    -webkit-perspective: 1500px;
+    perspective: 1500px;
+    -webkit-perspective-origin: 88% 50%;
+    perspective-origin: 88% 50%;
+    touch-action: none;
+  }
+
+  .stack {
+    position: absolute; inset: 0;
+    background: var(--paper);
+    box-shadow: 0 14px 34px rgba(0,0,0,.5);
+    overflow: hidden;
+  }
+  .stack .page { position: absolute; inset: 0; }
+
+  .shade {
+    position: absolute; inset: 0; pointer-events: none;
+    background: #0b0908; opacity: 0; will-change: opacity;
+  }
+
+  .leaf {
+    position: absolute; inset: 0;
+    transform-origin: right center;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+  }
+  .face {
+    position: absolute; inset: 0;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    background: var(--paper);
+    box-shadow: 0 10px 26px rgba(0,0,0,.32);
+  }
+  .face.back {
+    transform: rotateY(180deg);
+    background: linear-gradient(to left, #e6d8bd, #f1e7d4 50%, #e2d3b6);
+  }
+  .edge {
+    position: absolute; inset: 0; pointer-events: none; z-index: 3;
+    background: linear-gradient(to left, rgba(0,0,0,.45), rgba(0,0,0,.12) 30%, rgba(255,255,255,.24) 58%, rgba(0,0,0,0) 100%);
+    opacity: 0; will-change: opacity;
+  }
+
+  .page {
+    background: var(--paper);
+    overflow: hidden;
+  }
+  .sheet {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    padding: 11px 13px 9px;
+  }
+
+  /* ---- page header ---- */
+  .mast {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 8px; padding-bottom: 5px; border-bottom: 3px solid var(--ink);
+  }
+  .mast b { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1; }
+  .mast b span { color: var(--ox); }
+  .mast .d { font-size: 9.5px; color: var(--faint); text-align: left; line-height: 1.5; }
+  .mast .d b { display: block; font-family: var(--body); font-size: 9.5px; color: var(--soft); font-weight: 700; }
+
+  .strip {
+    display: flex; align-items: center; gap: 7px;
+    padding: 4px 0 5px;
+    border-bottom: 1px solid var(--line);
+    font-size: 9.5px; color: var(--faint);
+    white-space: nowrap; overflow: hidden;
+  }
+  .strip .tag { color: var(--ox); font-weight: 800; }
+  .strip .sep { color: var(--line); }
+
+  .lead { padding: 10px 0 9px; border-bottom: 1px solid var(--ink); }
+  .lead .k { display: inline-flex; align-items: center; gap: 6px; font-size: 9.5px; font-weight: 800; color: var(--ox); }
+  .lead .k::after { content: ""; width: 18px; height: 1px; background: var(--ox); opacity: .5; }
+  .lead h1 {
+    margin: 5px 0 0;
+    font-family: var(--display);
+    font-size: 25px; line-height: 1.26; font-weight: 700;
+  }
+  .lead .fig { margin: 9px 0 0; border: 1px solid var(--ink); overflow: hidden; background: #ddd0b6; }
+  .lead .fig img { display: block; width: 100%; aspect-ratio: 16 / 6.6; object-fit: cover; }
+  .lead .fig figcaption { font-size: 8.5px; color: var(--faint); padding: 3px 6px; border-top: 1px solid var(--line); background: rgba(255,255,255,.35); }
+  .lead .dek { margin: 8px 0 0; font-size: 12px; line-height: 1.7; color: var(--soft); }
+
+  .second { padding: 9px 0 8px; border-bottom: 1px solid var(--line); }
+  .second h2 { margin: 5px 0 0; font-family: var(--head); font-size: 16px; line-height: 1.5; font-weight: 800; }
+  .second p { margin: 5px 0 0; font-size: 11.5px; line-height: 1.65; color: var(--soft); }
+
+  .briefs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--line); }
+  .brief { padding: 8px 0 8px 9px; }
+  .brief + .brief { padding: 8px 9px 8px 0; border-inline-start: 1px solid var(--line); }
+  .brief h3 { margin: 4px 0 0; font-family: var(--head); font-size: 12.5px; line-height: 1.5; font-weight: 700; }
+
+  .k2 { font-size: 9px; font-weight: 800; color: var(--ox); }
+
+  .src { display: flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 9.5px; color: var(--faint); }
+  .src a { color: var(--ox); font-weight: 700; text-decoration: none; }
+  .src a:hover { text-decoration: underline; }
+
+  .spacer { flex: 1; }
+
+  .pf {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    border-top: 3px solid var(--ink); padding-top: 5px;
+    font-size: 9.5px; color: var(--faint);
+  }
+  .pf b { font-family: var(--display); font-size: 12px; color: var(--ink); font-weight: 700; }
+  .pf .n { font-weight: 700; color: var(--soft); }
+
+  .bar {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    padding: 4px 0 10px; color: #cfc4b2; font-size: 11px;
+  }
+  .bar button {
+    background: none; border: 1px solid rgba(255,255,255,.2); color: #e9e0d1;
+    font: inherit; font-size: 11px; padding: 7px 12px; cursor: pointer;
+  }
+  .bar button:disabled { opacity: .3; }
+  #counter { font-variant-numeric: tabular-nums; }
+
+  .hint {
+    position: absolute; inset-inline-start: 50%; bottom: 14px;
+    transform: translateX(50%);
+    background: rgba(20,17,14,.85); color: #f3ead9;
+    font-size: 11px; padding: 7px 13px; border-radius: 20px;
+    pointer-events: none; transition: opacity .45s ease;
+  }
+  .hint.gone { opacity: 0; }
+
+  .loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--soft); font-size: 13px; }
+
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="stage" id="stage">
+    <div class="stack" id="stack"></div>
+    <div class="shade" id="shade"></div>
+    <div class="leaf" id="leaf">
+      <div class="face front">
+        <div class="page"><div class="loading" id="loading">جارٍ تحميل الصفحات…</div></div>
+      </div>
+      <div class="face back"></div>
+      <div class="edge" id="edge"></div>
+    </div>
+    <div class="hint" id="hint">اسحب الصفحة لتقلبها</div>
+  </div>
+
+  <div class="bar">
+    <button id="prev" type="button" aria-label="الصفحة السابقة">‹ السابق</button>
+    <span id="counter">صفحة ١ من ١</span>
+    <button id="next" type="button" aria-label="الصفحة التالية">التالي ›</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  const stage = document.getElementById("stage");
+  const leaf = document.getElementById("leaf");
+  const front = leaf.querySelector(".face.front");
+  const stack = document.getElementById("stack");
+  const shade = document.getElementById("shade");
+  const edge = document.getElementById("edge");
+  const counter = document.getElementById("counter");
+  const hint = document.getElementById("hint");
+  const loading = document.getElementById("loading");
+  const btnPrev = document.getElementById("prev");
+  const btnNext = document.getElementById("next");
+
+  const AR = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+  const ar = (n) => String(n).replace(/[0-9]/g, (d) => AR[Number(d)]);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  const SECTION = {
+    masr: "مصر", breaking: "عاجل", economy: "اقتصاد", politics: "سياسة",
+    sports: "رياضة", tech: "تكنولوجيا", governorates: "محافظات", world: "عالم",
+    culture: "ثقافة وفن", misc: "منوعات", transport: "النقل والمواصلات", metro: "مترو الأنفاق",
+  };
+  const IMAGE = {
+    masr: "cairo", breaking: "newcapital", politics: "tahrir", economy: "canal",
+    sports: "stadium", tech: "serverroom", governorates: "nile", world: "pyramids",
+    culture: "opera", misc: "bookfair", transport: "metro3", metro: "train-detail",
+  };
+  const DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+  const MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+
+  const PER_PAGE = 5;
+  const pages = [];
+  let index = 0;
+  let stageW = 320;
+
+  function sourceLine(story) {
+    return `<div class="src"><span>${esc(story.source)}</span><span>·</span><a href="${esc(story.url)}" target="_blank" rel="noopener noreferrer nofollow">اقرأ في المصدر ↗</a></div>`;
+  }
+
+  function pictureFor(story) {
+    if (story.image) return { src: `../${story.image}`, label: "صورة توضيحية" };
+    const name = IMAGE[story.section] || "cairo";
+    return { src: `../img/${name}.jpg`, label: `صورة توضيحية — ${SECTION[story.section] || "أخبار"}` };
+  }
+
+  function leadBlock(story) {
+    const pic = pictureFor(story);
+    return `<section class="lead">
+      <span class="k">${esc(SECTION[story.section] || "أخبار")}</span>
+      <h1>${esc(story.headline)}</h1>
+      <figure class="fig"><img src="${pic.src}" alt="" loading="lazy" /><figcaption>${esc(pic.label)}</figcaption></figure>
+      ${story.summary ? `<p class="dek">${esc(story.summary)}</p>` : ""}
+      ${sourceLine(story)}
+    </section>`;
+  }
+
+  function secondBlock(story) {
+    return `<section class="second">
+      <span class="k2">${esc(SECTION[story.section] || "أخبار")}</span>
+      <h2>${esc(story.headline)}</h2>
+      ${story.summary ? `<p>${esc(story.summary)}</p>` : ""}
+      ${sourceLine(story)}
+    </section>`;
+  }
+
+  function briefBlock(story) {
+    return `<article class="brief">
+      <span class="k2">${esc(SECTION[story.section] || "أخبار")}</span>
+      <h3>${esc(story.headline)}</h3>
+      ${sourceLine(story)}
+    </article>`;
+  }
+
+  function pageHTML(page, pageIndex, total) {
+    const [lead, second, ...briefs] = page;
+    const d = new Date();
+    const dateLine = `${DAYS[d.getDay()]} ${ar(d.getDate())} ${MONTHS[d.getMonth()]} ${ar(d.getFullYear())}`;
+    return `<div class="sheet">
+      <header class="mast">
+        <b>مترو <span>مصر</span></b>
+        <span class="d"><b>${dateLine}</b>العدد الأول</span>
+      </header>
+      <div class="strip">
+        <span class="tag">الجرنال</span><span class="sep">|</span>
+        <span>أخبار من المصادر</span><span class="sep">|</span>
+        <span>صفحة ${ar(pageIndex + 1)}</span>
+      </div>
+      ${lead ? leadBlock(lead) : ""}
+      ${second ? secondBlock(second) : ""}
+      ${briefs.length ? `<div class="briefs">${briefs.slice(0, 2).map(briefBlock).join("")}</div>` : ""}
+      <div class="spacer"></div>
+      <footer class="pf">
+        <b>مترو مصر .. دائمًا معك</b>
+        <span class="n">صفحة ${ar(pageIndex + 1)} من ${ar(total)}</span>
+      </footer>
+    </div>`;
+  }
+
+  let progress = 0;          // 0 = flat on the spine, 1 = fully turned over
+  let turning = false;
+  let anims = [];
+  const TURN_MS = 520;
+
+  function render(p) {
+    progress = p;
+    leaf.style.transform = `rotateY(${-180 * p}deg)`;
+    edge.style.opacity = String(Math.min(1, p * 1.15));
+    shade.style.opacity = String(p * 0.42);
+  }
+
+  function stopAnims() {
+    for (let i = 0; i < anims.length; i++) { try { anims[i].cancel(); } catch (e) {} }
+    anims = [];
+  }
+
+  function paint() {
+    const total = pages.length;
+    front.innerHTML = pageHTML(pages[index], index, total);
+    stack.innerHTML = index + 1 < total
+      ? `<div class="page">${pageHTML(pages[index + 1], index + 1, total)}</div>`
+      : "";
+    counter.textContent = `صفحة ${ar(index + 1)} من ${ar(total)}`;
+    btnPrev.disabled = index === 0;
+    btnNext.disabled = index >= total - 1;
+    stopAnims();
+    leaf.style.transform = "";
+    render(0);
+  }
+
+  /**
+   * Swing the sheet from wherever it is now to `to` (0 flat, 1 turned over).
+   * Driven by the Web Animations API instead of a CSS transition: iOS Safari
+   * drops CSS transitions on this kind of 3D transform in some cases, and a
+   * phone with Reduce Motion on skips them outright, which is what made the
+   * page look like it jumped to the next one with no turn.
+   */
+  function swing(to, ms) {
+    return new Promise((resolve) => {
+      const from = progress;
+      if (Math.abs(to - from) < 0.002 || typeof leaf.animate !== "function") {
+        stopAnims();
+        leaf.style.transform = "";
+        render(to);
+        resolve();
+        return;
+      }
+      stopAnims();
+      leaf.style.transform = "";
+      const options = { duration: ms, easing: "cubic-bezier(.32,.72,.18,1)", fill: "both" };
+      const sheet = leaf.animate(
+        [{ transform: `rotateY(${-180 * from}deg)` }, { transform: `rotateY(${-180 * to}deg)` }],
+        options
+      );
+      const lip = edge.animate(
+        [{ opacity: String(Math.min(1, from * 1.15)) }, { opacity: String(Math.min(1, to * 1.15)) }],
+        options
+      );
+      const dim = shade.animate(
+        [{ opacity: String(from * 0.42) }, { opacity: String(to * 0.42) }],
+        options
+      );
+      anims = [sheet, lip, dim];
+      let landed = false;
+      const settle = () => {
+        if (landed) return;
+        landed = true;
+        stopAnims();
+        leaf.style.transform = "";
+        render(to);
+        resolve();
+      };
+      sheet.finished.then(settle, () => {});
+      setTimeout(settle, ms + 300);   // a dropped frame must never strand the book
+    });
+  }
+
+  async function land(direction) {
+    if (turning) return;
+    turning = true;
+    const forward = direction === "forward";
+    const target = forward ? 1 : 0;
+    // A swipe released near the end finishes quickly instead of crawling the rest.
+    const ms = Math.round(TURN_MS * Math.max(0.42, Math.abs(target - progress)));
+    await swing(target, ms);
+    if (forward) index = Math.min(index + 1, pages.length - 1);
+    else index = Math.max(0, index - 1);
+    paint();
+    turning = false;
+  }
+
+  function liftPrevious() {
+    if (turning || index <= 0) return false;
+    front.innerHTML = pageHTML(pages[index - 1], index - 1, pages.length);
+    stack.innerHTML = `<div class="page">${pageHTML(pages[index], index, pages.length)}</div>`;
+    stopAnims();
+    leaf.style.transform = "";
+    render(1);
+    return true;
+  }
+
+  let drag = null;
+  let frame = 0;
+
+  function onDown(event) {
+    if (turning || pages.length < 2) return;
+    const point = event.touches ? event.touches[0] : event;
+    drag = { x: point.clientX, y: point.clientY, started: false, dir: null };
+    hint.classList.add("gone");
+  }
+
+  function onMove(event) {
+    if (!drag) return;
+    const point = event.touches ? event.touches[0] : event;
+    const dx = point.clientX - drag.x;
+    const dy = point.clientY - drag.y;
+
+    if (!drag.started) {
+      if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+      if (Math.abs(dy) > Math.abs(dx)) { drag = null; return; }
+      drag.started = true;
+      if (dx < 0) {
+        if (index >= pages.length - 1) { drag = null; return; }
+        drag.dir = "forward";
+        stopAnims();
+        leaf.style.transform = "";
+        render(0);
+      } else {
+        if (!liftPrevious()) { drag = null; return; }
+        drag.dir = "backward";
+      }
+    }
+    if (event.cancelable) event.preventDefault();
+
+    const travel = stageW * 0.8;
+    const p = drag.dir === "forward"
+      ? Math.max(0, Math.min(1, -dx / travel))
+      : Math.max(0, Math.min(1, 1 - dx / travel));
+    if (!frame) frame = requestAnimationFrame(() => { frame = 0; render(p); });
+  }
+
+  function onUp() {
+    if (!drag) return;
+    const dir = drag.dir;
+    drag = null;
+    if (!dir) return;
+    land(dir);
+  }
+
+  stage.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse") { try { stage.setPointerCapture(event.pointerId); } catch (e) {} }
+    onDown(event);
+  });
+  stage.addEventListener("pointermove", onMove, { passive: false });
+  stage.addEventListener("pointerup", onUp);
+  stage.addEventListener("pointercancel", onUp);
+
+  function goNext() {
+    if (turning || index >= pages.length - 1) return;
+    stopAnims();
+    leaf.style.transform = "";
+    render(0);
+    land("forward");
+  }
+  function goPrev() {
+    if (turning || index <= 0) return;
+    if (liftPrevious()) land("backward");
+  }
+
+  btnNext.addEventListener("click", goNext);
+  btnPrev.addEventListener("click", goPrev);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") goNext();
+    if (event.key === "ArrowRight") goPrev();
+  });
+  addEventListener("resize", () => { stageW = stage.clientWidth || 320; });
+  stageW = stage.clientWidth || 320;
+
+  window.__state = () => ({ index, total: pages.length, turning, progress, anims: anims.length });
+  window.__next = goNext;
+  window.__anim = () => anims.map((a) => ({ t: Math.round(a.currentTime || 0), s: a.playState }));
+  window.__prev = goPrev;
+  window.__flip = (p) => { stopAnims(); leaf.style.transform = ""; render(p); };
+  window.__flipBack = (q) => {
+    if (!liftPrevious()) return;
+    stopAnims();
+    leaf.style.transform = "";
+    render(1 - q);
+  };
+  window.__angle = () => {
+    const m = getComputedStyle(leaf).transform;
+    if (!m || m === "none") return 0;
+    const nums = m.replace(/^matrix(3d)?\(|\)$/g, "").split(",").map(Number);
+    return m.startsWith("matrix3d")
+      ? Math.round((Math.atan2(-nums[1], nums[0]) * 180) / Math.PI)
+      : Math.round((Math.atan2(nums[1], nums[0]) * 180) / Math.PI);
+  };
+
+  const SOURCES = [
+    "https://raw.githubusercontent.com/metromasr/metro-masr/main/public/wire/items.json",
+    "../wire/items.json",
+  ];
+
+  const loadData = async () => {
+    for (const url of SOURCES) {
+      try {
+        const res = await fetch(url, { cache: "no-store" });
+        if (res.ok) return await res.json();
+      } catch {}
+    }
+    throw new Error("no data");
+  };
+
+  loadData()
+    .then((data) => {
+      const items = (data.items || [])
+        .filter((i) => i.status === "approved")
+        .sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+      const stories = items.map((i) => ({
+        headline: (i.ai && i.ai.headline) || i.title,
+        summary: (i.ai && i.ai.summary) || "",
+        url: i.url,
+        source: i.sourceName || "مصدر",
+        section: i.section || "world",
+        image: i.image || null,
+      }));
+      for (let i = 0; i < stories.length; i += PER_PAGE) pages.push(stories.slice(i, i + PER_PAGE));
+      if (!pages.length) { loading.textContent = "لا توجد أخبار الآن."; return; }
+      paint();
+      setTimeout(() => hint.classList.add("gone"), 6000);
+    })
+    .catch(() => { loading.textContent = "تعذّر تحميل الأخبار."; });
+})();
+</script>
+</body>
+</html>

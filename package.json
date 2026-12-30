@@ -1,0 +1,24 @@
+{
+  "name": "metro-masr",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node -e \"require('fs').writeFileSync('out/.nojekyll','')\"",
+    "start": "next start",
+    "build:pages": "BASE_PATH=/metro-masr npm run build && rm -rf docs && cp -r out docs && ls docs/.nojekyll"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.9.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/postcss": "^4.1.0"
+  }
+}

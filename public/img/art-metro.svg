@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" role="presentation">
+  <g fill="none" stroke="#14110e" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity=".9">
+      <path d="M96 214c0-46 30-76 76-76h232c46 0 76 30 76 76v18H96z" fill="#e6dbd0" stroke-width="5"/>
+      <path d="M96 232h380" stroke-width="5"/>
+      <path d="M120 232l-14 22M452 232l14 22" stroke-width="5"/>
+      <path d="M150 214v-22c0-16 12-28 28-28h24v50z" fill="#14110e" stroke="none" opacity=".85"/>
+      <path d="M214 214v-50h44v50z" fill="#14110e" stroke="none" opacity=".85"/>
+      <path d="M270 214v-50h44v50z" fill="#14110e" stroke="none" opacity=".85"/>
+      <path d="M326 214v-50h44v50z" fill="#14110e" stroke="none" opacity=".85"/>
+      <path d="M382 214v-22c0-16 12-28 28-28h18v50z" fill="#14110e" stroke="none" opacity=".85"/>
+      <circle cx="176" cy="248" r="12" stroke-width="5"/>
+      <circle cx="392" cy="248" r="12" stroke-width="5"/>
+      <path d="M60 276h480" stroke-width="6" opacity=".35"/>
+    </g>
+    <g opacity=".28">
+      <path d="M0 262h600" stroke-width="2"/>
+      <path d="M0 288h600" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
