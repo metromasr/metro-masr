@@ -96,9 +96,8 @@ jobs:
           # Two projects, by the owner's rule: one Gemini project per lane is what the
           # free tier allows without looking like quota multiplication.
           GEMINI_EXTRA_KEYS: ${{ secrets.GEMINI_API_KEY_6 }},${{ secrets.GEMINI_API_KEY_4 }}
-          # Kept as well while the writer's code is still on the single extra
-          # key: the list variable is ignored until the list version lands.
-          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          # The third project's key is gone: its service account was deleted and
+          # the key answers 401 every time, so it is no longer passed to the writer.
           GEMINI2_MODEL: gemini-3.5-flash-lite
           # Last in the chain: OpenRouter's free models, for when everything else
           # is spent. Throttled upstream often, so it only gets leftovers.
