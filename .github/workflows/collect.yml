@@ -210,7 +210,7 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url || steps.deployment3.outputs.page_url }}
     steps:
       - name: Check that Pages publishes from Actions
         id: gate
@@ -260,10 +260,23 @@ jobs:
         if: steps.gate.outputs.go == 'true'
         uses: actions/deploy-pages@v4
         # GitHub's Pages API sometimes cannot read the artifact it just took
-        # ("Fetching artifact metadata failed"). One retry covers that instead of
+        # ("Fetching artifact metadata failed"). Two retries cover that instead of
         # a red run and a cycle whose deploy never lands.
         continue-on-error: true
 
       - id: deployment2
         if: steps.gate.outputs.go == 'true' && steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # Pages answers "Deployment failed, try again later" in bursts. A short
+      # wait before the last attempt clears that more often than an immediate
+      # retry does; if it still fails the run goes red, so a deploy that never
+      # landed is never hidden.
+      - name: Wait before the last deploy attempt
+        if: steps.gate.outputs.go == 'true' && steps.deployment.outcome == 'failure' && steps.deployment2.outcome == 'failure'
+        run: sleep 45
+
+      - id: deployment3
+        if: steps.gate.outputs.go == 'true' && steps.deployment.outcome == 'failure' && steps.deployment2.outcome == 'failure'
         uses: actions/deploy-pages@v4
