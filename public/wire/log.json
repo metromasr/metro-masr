@@ -1,16 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T00:41:16.891Z",
+   "startedAt": "2026-12-31T00:45:30.767Z",
    "sources": [
-    {
-     "id": "youm7",
-     "name": "اليوم السابع",
-     "ok": false,
-     "fetched": 0,
-     "kept": 0,
-     "error": "timeout"
-    },
     {
      "id": "shorouk",
      "name": "الشروق",
@@ -52,7 +44,7 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "skynewsarabia",
@@ -95,10 +87,17 @@
      "ok": true,
      "fetched": 20,
      "kept": 4
+    },
+    {
+     "id": "youm7",
+     "name": "اليوم السابع",
+     "ok": true,
+     "fetched": 141,
+     "kept": 4
     }
    ],
-   "added": 33,
-   "duplicates": 125,
+   "added": 38,
+   "duplicates": 154,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 9,
+    "accepted": 14,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T00:41:35.492Z",
+   "finishedAt": "2026-12-31T00:45:36.090Z",
    "total": 700
   },
   {
@@ -2344,16 +2343,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T00:41:16.891Z",
+  "startedAt": "2026-12-31T00:45:30.767Z",
   "sources": [
-   {
-    "id": "youm7",
-    "name": "اليوم السابع",
-    "ok": false,
-    "fetched": 0,
-    "kept": 0,
-    "error": "timeout"
-   },
    {
     "id": "shorouk",
     "name": "الشروق",
@@ -2395,7 +2386,7 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 0
+    "kept": 1
    },
    {
     "id": "skynewsarabia",
@@ -2438,10 +2429,17 @@
     "ok": true,
     "fetched": 20,
     "kept": 4
+   },
+   {
+    "id": "youm7",
+    "name": "اليوم السابع",
+    "ok": true,
+    "fetched": 141,
+    "kept": 4
    }
   ],
-  "added": 33,
-  "duplicates": 125,
+  "added": 38,
+  "duplicates": 154,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2452,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 9,
+   "accepted": 14,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T00:41:35.492Z",
+  "finishedAt": "2026-12-31T00:45:36.090Z",
   "total": 700
  }
 }
