@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T03:40:17.276Z",
+   "startedAt": "2026-12-31T03:44:32.823Z",
    "sources": [
     {
      "id": "france24ar",
@@ -21,7 +21,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
@@ -65,14 +65,14 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "cairo24",
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 0
+     "kept": 2
     },
     {
      "id": "skynewsarabia",
@@ -96,8 +96,8 @@
      "kept": 4
     }
    ],
-   "added": 37,
-   "duplicates": 173,
+   "added": 40,
+   "duplicates": 170,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 13,
+    "accepted": 16,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T03:40:24.416Z",
+   "finishedAt": "2026-12-31T03:44:37.573Z",
    "total": 700
   },
   {
@@ -2343,7 +2343,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T03:40:17.276Z",
+  "startedAt": "2026-12-31T03:44:32.823Z",
   "sources": [
    {
     "id": "france24ar",
@@ -2363,7 +2363,7 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
@@ -2407,14 +2407,14 @@
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 0
+    "kept": 1
    },
    {
     "id": "cairo24",
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 0
+    "kept": 2
    },
    {
     "id": "skynewsarabia",
@@ -2438,8 +2438,8 @@
     "kept": 4
    }
   ],
-  "added": 37,
-  "duplicates": 173,
+  "added": 40,
+  "duplicates": 170,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2450,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 13,
+   "accepted": 16,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T03:40:24.416Z",
+  "finishedAt": "2026-12-31T03:44:37.573Z",
   "total": 700
  }
 }
