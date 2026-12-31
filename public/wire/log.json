@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T16:36:10.312Z",
+   "startedAt": "2026-12-31T16:40:26.509Z",
    "sources": [
-    {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "ok": true,
-     "fetched": 25,
-     "kept": 4
-    },
     {
      "id": "france24ar",
      "name": "فرانس ٢٤ عربي",
@@ -35,7 +28,7 @@
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 154,
+     "fetched": 153,
      "kept": 4
     },
     {
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 10,
      "kept": 4
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 4
     }
    ],
    "added": 45,
-   "duplicates": 108,
+   "duplicates": 64,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -114,7 +114,7 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T16:36:14.640Z",
+   "finishedAt": "2026-12-31T16:40:34.151Z",
    "total": 700
   },
   {
@@ -2343,15 +2343,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T16:36:10.312Z",
+  "startedAt": "2026-12-31T16:40:26.509Z",
   "sources": [
-   {
-    "id": "aljazeera",
-    "name": "الجزيرة نت",
-    "ok": true,
-    "fetched": 25,
-    "kept": 4
-   },
    {
     "id": "france24ar",
     "name": "فرانس ٢٤ عربي",
@@ -2377,7 +2370,7 @@
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 154,
+    "fetched": 153,
     "kept": 4
    },
    {
@@ -2436,10 +2429,17 @@
     "ok": true,
     "fetched": 10,
     "kept": 4
+   },
+   {
+    "id": "aljazeera",
+    "name": "الجزيرة نت",
+    "ok": true,
+    "fetched": 25,
+    "kept": 4
    }
   ],
   "added": 45,
-  "duplicates": 108,
+  "duplicates": 64,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2456,7 +2456,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T16:36:14.640Z",
+  "finishedAt": "2026-12-31T16:40:34.151Z",
   "total": 700
  }
 }
