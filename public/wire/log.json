@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T07:55:52.504Z",
+   "startedAt": "2026-12-31T07:59:58.745Z",
    "sources": [
     {
      "id": "aljazeera",
@@ -35,7 +35,7 @@
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 148,
+     "fetched": 147,
      "kept": 4
     },
     {
@@ -79,7 +79,7 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 3
+     "kept": 4
     },
     {
      "id": "skynewsarabia",
@@ -96,8 +96,8 @@
      "kept": 4
     }
    ],
-   "added": 44,
-   "duplicates": 135,
+   "added": 45,
+   "duplicates": 94,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 21,
+    "accepted": 22,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T07:55:56.334Z",
+   "finishedAt": "2026-12-31T08:00:03.001Z",
    "total": 700
   },
   {
@@ -2343,7 +2343,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T07:55:52.504Z",
+  "startedAt": "2026-12-31T07:59:58.745Z",
   "sources": [
    {
     "id": "aljazeera",
@@ -2377,7 +2377,7 @@
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 148,
+    "fetched": 147,
     "kept": 4
    },
    {
@@ -2421,7 +2421,7 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 3
+    "kept": 4
    },
    {
     "id": "skynewsarabia",
@@ -2438,8 +2438,8 @@
     "kept": 4
    }
   ],
-  "added": 44,
-  "duplicates": 135,
+  "added": 45,
+  "duplicates": 94,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2450,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 21,
+   "accepted": 22,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T07:55:56.334Z",
+  "finishedAt": "2026-12-31T08:00:03.001Z",
   "total": 700
  }
 }
