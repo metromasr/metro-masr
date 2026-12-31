@@ -1,16 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T22:38:10.856Z",
+   "startedAt": "2026-12-31T22:42:12.456Z",
    "sources": [
-    {
-     "id": "elwatan",
-     "name": "الوطن",
-     "ok": false,
-     "fetched": 0,
-     "kept": 0,
-     "error": "http 403"
-    },
     {
      "id": "elbalad",
      "name": "صدى البلد",
@@ -71,7 +63,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
@@ -94,10 +86,18 @@
      "ok": true,
      "fetched": 58,
      "kept": 4
+    },
+    {
+     "id": "elwatan",
+     "name": "الوطن",
+     "ok": false,
+     "fetched": 0,
+     "kept": 0,
+     "error": "http 403"
     }
    ],
    "added": 41,
-   "duplicates": 184,
+   "duplicates": 187,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -114,11 +114,11 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T22:38:15.756Z",
+   "finishedAt": "2026-12-31T22:42:15.869Z",
    "total": 700
   },
   {
-   "startedAt": "2026-12-31T22:30:08.529Z",
+   "startedAt": "2026-12-31T22:34:31.557Z",
    "sources": [
     {
      "id": "masrawy",
@@ -180,9 +180,10 @@
     {
      "id": "france24ar",
      "name": "فرانس ٢٤ عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 4
+     "ok": false,
+     "fetched": 0,
+     "kept": 0,
+     "error": "fetch failed"
     },
     {
      "id": "dwarabic",
@@ -195,14 +196,14 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 20,
+     "fetched": 50,
      "kept": 4
     },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 149,
+     "fetched": 151,
      "kept": 4
     },
     {
@@ -213,8 +214,8 @@
      "kept": 4
     }
    ],
-   "added": 42,
-   "duplicates": 173,
+   "added": 38,
+   "duplicates": 153,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -231,7 +232,7 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T22:30:12.733Z",
+   "finishedAt": "2026-12-31T22:34:37.631Z",
    "total": 700
   },
   {
@@ -2343,16 +2344,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T22:38:10.856Z",
+  "startedAt": "2026-12-31T22:42:12.456Z",
   "sources": [
-   {
-    "id": "elwatan",
-    "name": "الوطن",
-    "ok": false,
-    "fetched": 0,
-    "kept": 0,
-    "error": "http 403"
-   },
    {
     "id": "elbalad",
     "name": "صدى البلد",
@@ -2413,7 +2406,7 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
@@ -2436,10 +2429,18 @@
     "ok": true,
     "fetched": 58,
     "kept": 4
+   },
+   {
+    "id": "elwatan",
+    "name": "الوطن",
+    "ok": false,
+    "fetched": 0,
+    "kept": 0,
+    "error": "http 403"
    }
   ],
   "added": 41,
-  "duplicates": 184,
+  "duplicates": 187,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2456,7 +2457,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T22:38:15.756Z",
+  "finishedAt": "2026-12-31T22:42:15.869Z",
   "total": 700
  }
 }
