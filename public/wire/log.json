@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T01:53:24.990Z",
+   "startedAt": "2026-12-31T01:57:18.175Z",
    "sources": [
-    {
-     "id": "shorouk",
-     "name": "الشروق",
-     "ok": true,
-     "fetched": 56,
-     "kept": 0
-    },
     {
      "id": "masrawy",
      "name": "مصراوي",
@@ -44,7 +37,7 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "skynewsarabia",
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 142,
      "kept": 4
+    },
+    {
+     "id": "shorouk",
+     "name": "الشروق",
+     "ok": true,
+     "fetched": 56,
+     "kept": 0
     }
    ],
-   "added": 34,
-   "duplicates": 224,
+   "added": 35,
+   "duplicates": 223,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,17 +108,17 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 10,
+    "accepted": 11,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T01:53:30.264Z",
+   "finishedAt": "2026-12-31T01:57:22.312Z",
    "total": 700
   },
   {
-   "startedAt": "2026-12-31T01:45:55.090Z",
+   "startedAt": "2026-12-31T01:49:51.050Z",
    "sources": [
     {
      "id": "youm7",
@@ -209,7 +209,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     }
    ],
@@ -231,7 +231,7 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T01:46:00.020Z",
+   "finishedAt": "2026-12-31T01:49:54.816Z",
    "total": 700
   },
   {
@@ -2342,15 +2342,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T01:53:24.990Z",
+  "startedAt": "2026-12-31T01:57:18.175Z",
   "sources": [
-   {
-    "id": "shorouk",
-    "name": "الشروق",
-    "ok": true,
-    "fetched": 56,
-    "kept": 0
-   },
    {
     "id": "masrawy",
     "name": "مصراوي",
@@ -2385,7 +2378,7 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "skynewsarabia",
@@ -2435,10 +2428,17 @@
     "ok": true,
     "fetched": 142,
     "kept": 4
+   },
+   {
+    "id": "shorouk",
+    "name": "الشروق",
+    "ok": true,
+    "fetched": 56,
+    "kept": 0
    }
   ],
-  "added": 34,
-  "duplicates": 224,
+  "added": 35,
+  "duplicates": 223,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2449,13 +2449,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 10,
+   "accepted": 11,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T01:53:30.264Z",
+  "finishedAt": "2026-12-31T01:57:22.312Z",
   "total": 700
  }
 }
