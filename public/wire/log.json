@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T02:25:53.166Z",
+   "startedAt": "2026-12-31T02:32:27.242Z",
    "sources": [
-    {
-     "id": "madamasr",
-     "name": "مدى مصر",
-     "ok": true,
-     "fetched": 10,
-     "kept": 4
-    },
     {
      "id": "aljazeera",
      "name": "الجزيرة نت",
@@ -35,7 +28,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
@@ -72,7 +65,7 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "vetogate",
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 96,
      "kept": 4
+    },
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 4
     }
    ],
-   "added": 37,
-   "duplicates": 187,
+   "added": 38,
+   "duplicates": 181,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 13,
+    "accepted": 14,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T02:26:00.638Z",
+   "finishedAt": "2026-12-31T02:32:31.244Z",
    "total": 700
   },
   {
@@ -2342,15 +2342,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T02:25:53.166Z",
+  "startedAt": "2026-12-31T02:32:27.242Z",
   "sources": [
-   {
-    "id": "madamasr",
-    "name": "مدى مصر",
-    "ok": true,
-    "fetched": 10,
-    "kept": 4
-   },
    {
     "id": "aljazeera",
     "name": "الجزيرة نت",
@@ -2376,7 +2369,7 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
@@ -2413,7 +2406,7 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 0
+    "kept": 1
    },
    {
     "id": "vetogate",
@@ -2435,10 +2428,17 @@
     "ok": true,
     "fetched": 96,
     "kept": 4
+   },
+   {
+    "id": "madamasr",
+    "name": "مدى مصر",
+    "ok": true,
+    "fetched": 10,
+    "kept": 4
    }
   ],
-  "added": 37,
-  "duplicates": 187,
+  "added": 38,
+  "duplicates": 181,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2449,13 +2449,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 13,
+   "accepted": 14,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T02:26:00.638Z",
+  "finishedAt": "2026-12-31T02:32:31.244Z",
   "total": 700
  }
 }
