@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T21:25:22.937Z",
+ "at": "2026-12-31T21:25:49.738Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 05b7f1c / main 05b7f1c, main is 2 min old",
+   "detail": "live 05b7f1c / main bbe3f2d, main is 0 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -97,15 +97,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2026-12-31T10:35:49.971Z",
-   "ok": true,
-   "live": 501,
-   "newest": "2026-12-31T10:25:51.758Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2026-12-31T10:40:56.994Z",
    "ok": true,
@@ -1392,6 +1383,15 @@
   },
   {
    "at": "2026-12-31T21:25:22.937Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2026-12-31T21:20:49.078Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2026-12-31T21:25:49.738Z",
    "ok": true,
    "live": 501,
    "newest": "2026-12-31T21:20:49.078Z",
