@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T06:45:23.399Z",
+   "startedAt": "2026-12-31T06:49:36.995Z",
    "sources": [
     {
      "id": "madamasr",
@@ -35,7 +35,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
@@ -86,7 +86,7 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 2
+     "kept": 4
     },
     {
      "id": "skynewsarabia",
@@ -96,8 +96,8 @@
      "kept": 4
     }
    ],
-   "added": 38,
-   "duplicates": 222,
+   "added": 40,
+   "duplicates": 194,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 16,
+    "accepted": 18,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T06:45:29.824Z",
+   "finishedAt": "2026-12-31T06:49:41.163Z",
    "total": 700
   },
   {
@@ -2343,7 +2343,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T06:45:23.399Z",
+  "startedAt": "2026-12-31T06:49:36.995Z",
   "sources": [
    {
     "id": "madamasr",
@@ -2377,7 +2377,7 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
@@ -2428,7 +2428,7 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 2
+    "kept": 4
    },
    {
     "id": "skynewsarabia",
@@ -2438,8 +2438,8 @@
     "kept": 4
    }
   ],
-  "added": 38,
-  "duplicates": 222,
+  "added": 40,
+  "duplicates": 194,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2450,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 16,
+   "accepted": 18,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T06:45:29.824Z",
+  "finishedAt": "2026-12-31T06:49:41.163Z",
   "total": 700
  }
 }
