@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T23:00:49.314Z",
+   "startedAt": "2026-12-31T23:08:31.946Z",
    "sources": [
-    {
-     "id": "madamasr",
-     "name": "مدى مصر",
-     "ok": true,
-     "fetched": 10,
-     "kept": 4
-    },
     {
      "id": "aljazeera",
      "name": "الجزيرة نت",
@@ -35,14 +28,14 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 154,
+     "fetched": 150,
      "kept": 4
     },
     {
@@ -71,7 +64,7 @@
      "id": "elbalad",
      "name": "صدى البلد",
      "ok": true,
-     "fetched": 11,
+     "fetched": 12,
      "kept": 4
     },
     {
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 80,
      "kept": 4
+    },
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 4
     }
    ],
    "added": 46,
-   "duplicates": 121,
+   "duplicates": 112,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -114,7 +114,7 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T23:00:54.073Z",
+   "finishedAt": "2026-12-31T23:08:38.201Z",
    "total": 700
   },
   {
@@ -2344,15 +2344,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T23:00:49.314Z",
+  "startedAt": "2026-12-31T23:08:31.946Z",
   "sources": [
-   {
-    "id": "madamasr",
-    "name": "مدى مصر",
-    "ok": true,
-    "fetched": 10,
-    "kept": 4
-   },
    {
     "id": "aljazeera",
     "name": "الجزيرة نت",
@@ -2378,14 +2371,14 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 154,
+    "fetched": 150,
     "kept": 4
    },
    {
@@ -2414,7 +2407,7 @@
     "id": "elbalad",
     "name": "صدى البلد",
     "ok": true,
-    "fetched": 11,
+    "fetched": 12,
     "kept": 4
    },
    {
@@ -2437,10 +2430,17 @@
     "ok": true,
     "fetched": 80,
     "kept": 4
+   },
+   {
+    "id": "madamasr",
+    "name": "مدى مصر",
+    "ok": true,
+    "fetched": 10,
+    "kept": 4
    }
   ],
   "added": 46,
-  "duplicates": 121,
+  "duplicates": 112,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2457,7 +2457,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T23:00:54.073Z",
+  "finishedAt": "2026-12-31T23:08:38.201Z",
   "total": 700
  }
 }
