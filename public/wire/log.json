@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T05:49:14.753Z",
+   "startedAt": "2026-12-31T05:52:52.497Z",
    "sources": [
-    {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "ok": true,
-     "fetched": 25,
-     "kept": 4
-    },
     {
      "id": "france24ar",
      "name": "فرانس ٢٤ عربي",
@@ -28,14 +21,14 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 20,
+     "fetched": 50,
      "kept": 4
     },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 153,
+     "fetched": 149,
      "kept": 4
     },
     {
@@ -65,7 +58,7 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "vetogate",
@@ -79,13 +72,13 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 0
     },
     {
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 93,
+     "fetched": 90,
      "kept": 4
     },
     {
@@ -93,6 +86,13 @@
      "name": "مدى مصر",
      "ok": true,
      "fetched": 10,
+     "kept": 4
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
      "kept": 4
     }
    ],
@@ -114,19 +114,12 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T05:49:18.526Z",
+   "finishedAt": "2026-12-31T05:52:56.813Z",
    "total": 700
   },
   {
-   "startedAt": "2026-12-31T05:40:57.200Z",
+   "startedAt": "2026-12-31T05:45:04.312Z",
    "sources": [
-    {
-     "id": "madamasr",
-     "name": "مدى مصر",
-     "ok": true,
-     "fetched": 10,
-     "kept": 4
-    },
     {
      "id": "aljazeera",
      "name": "الجزيرة نت",
@@ -152,14 +145,14 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 20,
+     "fetched": 50,
      "kept": 4
     },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 149,
+     "fetched": 153,
      "kept": 4
     },
     {
@@ -203,7 +196,7 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "skynewsarabia",
@@ -211,10 +204,17 @@
      "ok": true,
      "fetched": 93,
      "kept": 4
+    },
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 4
     }
    ],
-   "added": 40,
-   "duplicates": 197,
+   "added": 41,
+   "duplicates": 195,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -225,13 +225,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 19,
+    "accepted": 20,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T05:41:01.306Z",
+   "finishedAt": "2026-12-31T05:45:09.545Z",
    "total": 700
   },
   {
@@ -2342,15 +2342,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T05:49:14.753Z",
+  "startedAt": "2026-12-31T05:52:52.497Z",
   "sources": [
-   {
-    "id": "aljazeera",
-    "name": "الجزيرة نت",
-    "ok": true,
-    "fetched": 25,
-    "kept": 4
-   },
    {
     "id": "france24ar",
     "name": "فرانس ٢٤ عربي",
@@ -2369,14 +2362,14 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 20,
+    "fetched": 50,
     "kept": 4
    },
    {
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 153,
+    "fetched": 149,
     "kept": 4
    },
    {
@@ -2406,7 +2399,7 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "vetogate",
@@ -2420,13 +2413,13 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 0
    },
    {
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 93,
+    "fetched": 90,
     "kept": 4
    },
    {
@@ -2434,6 +2427,13 @@
     "name": "مدى مصر",
     "ok": true,
     "fetched": 10,
+    "kept": 4
+   },
+   {
+    "id": "aljazeera",
+    "name": "الجزيرة نت",
+    "ok": true,
+    "fetched": 25,
     "kept": 4
    }
   ],
@@ -2455,7 +2455,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T05:49:18.526Z",
+  "finishedAt": "2026-12-31T05:52:56.813Z",
   "total": 700
  }
 }
