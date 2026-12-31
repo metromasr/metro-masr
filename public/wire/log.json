@@ -1,27 +1,13 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T04:50:55.440Z",
+   "startedAt": "2026-12-31T05:03:26.055Z",
    "sources": [
-    {
-     "id": "dwarabic",
-     "name": "DW عربية",
-     "ok": true,
-     "fetched": 48,
-     "kept": 4
-    },
-    {
-     "id": "almasryalyoum",
-     "name": "المصري اليوم",
-     "ok": true,
-     "fetched": 50,
-     "kept": 4
-    },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 148,
+     "fetched": 147,
      "kept": 4
     },
     {
@@ -51,14 +37,14 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 11,
-     "kept": 0
+     "kept": 4
     },
     {
      "id": "vetogate",
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 4
     },
     {
      "id": "cairo24",
@@ -71,7 +57,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 91,
+     "fetched": 90,
      "kept": 4
     },
     {
@@ -94,10 +80,24 @@
      "ok": true,
      "fetched": 24,
      "kept": 4
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 48,
+     "kept": 4
+    },
+    {
+     "id": "almasryalyoum",
+     "name": "المصري اليوم",
+     "ok": true,
+     "fetched": 20,
+     "kept": 4
     }
    ],
-   "added": 39,
-   "duplicates": 232,
+   "added": 46,
+   "duplicates": 111,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 13,
+    "accepted": 21,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T04:51:00.656Z",
+   "finishedAt": "2026-12-31T05:03:30.503Z",
    "total": 700
   },
   {
@@ -2343,27 +2343,13 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T04:50:55.440Z",
+  "startedAt": "2026-12-31T05:03:26.055Z",
   "sources": [
-   {
-    "id": "dwarabic",
-    "name": "DW عربية",
-    "ok": true,
-    "fetched": 48,
-    "kept": 4
-   },
-   {
-    "id": "almasryalyoum",
-    "name": "المصري اليوم",
-    "ok": true,
-    "fetched": 50,
-    "kept": 4
-   },
    {
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 148,
+    "fetched": 147,
     "kept": 4
    },
    {
@@ -2393,14 +2379,14 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 11,
-    "kept": 0
+    "kept": 4
    },
    {
     "id": "vetogate",
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 4
    },
    {
     "id": "cairo24",
@@ -2413,7 +2399,7 @@
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 91,
+    "fetched": 90,
     "kept": 4
    },
    {
@@ -2436,10 +2422,24 @@
     "ok": true,
     "fetched": 24,
     "kept": 4
+   },
+   {
+    "id": "dwarabic",
+    "name": "DW عربية",
+    "ok": true,
+    "fetched": 48,
+    "kept": 4
+   },
+   {
+    "id": "almasryalyoum",
+    "name": "المصري اليوم",
+    "ok": true,
+    "fetched": 20,
+    "kept": 4
    }
   ],
-  "added": 39,
-  "duplicates": 232,
+  "added": 46,
+  "duplicates": 111,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2450,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 13,
+   "accepted": 21,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T04:51:00.656Z",
+  "finishedAt": "2026-12-31T05:03:30.503Z",
   "total": 700
  }
 }
