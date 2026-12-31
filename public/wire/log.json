@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T15:35:49.185Z",
+   "startedAt": "2026-12-31T15:39:29.507Z",
    "sources": [
     {
      "id": "france24ar",
@@ -28,7 +28,7 @@
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 151,
+     "fetched": 156,
      "kept": 4
     },
     {
@@ -42,7 +42,7 @@
      "id": "masrawy",
      "name": "مصراوي",
      "ok": true,
-     "fetched": 57,
+     "fetched": 52,
      "kept": 4
     },
     {
@@ -58,7 +58,7 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "vetogate",
@@ -96,8 +96,8 @@
      "kept": 4
     }
    ],
-   "added": 45,
-   "duplicates": 151,
+   "added": 46,
+   "duplicates": 86,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 22,
+    "accepted": 23,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T15:35:55.940Z",
+   "finishedAt": "2026-12-31T15:39:37.413Z",
    "total": 700
   },
   {
@@ -2345,7 +2345,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T15:35:49.185Z",
+  "startedAt": "2026-12-31T15:39:29.507Z",
   "sources": [
    {
     "id": "france24ar",
@@ -2372,7 +2372,7 @@
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 151,
+    "fetched": 156,
     "kept": 4
    },
    {
@@ -2386,7 +2386,7 @@
     "id": "masrawy",
     "name": "مصراوي",
     "ok": true,
-    "fetched": 57,
+    "fetched": 52,
     "kept": 4
    },
    {
@@ -2402,7 +2402,7 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "vetogate",
@@ -2440,8 +2440,8 @@
     "kept": 4
    }
   ],
-  "added": 45,
-  "duplicates": 151,
+  "added": 46,
+  "duplicates": 86,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2452,13 +2452,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 22,
+   "accepted": 23,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T15:35:55.940Z",
+  "finishedAt": "2026-12-31T15:39:37.413Z",
   "total": 700
  }
 }
