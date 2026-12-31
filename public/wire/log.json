@@ -1,6 +1,123 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-31T22:30:08.529Z",
+   "sources": [
+    {
+     "id": "masrawy",
+     "name": "مصراوي",
+     "ok": true,
+     "fetched": 58,
+     "kept": 4
+    },
+    {
+     "id": "elwatan",
+     "name": "الوطن",
+     "ok": false,
+     "fetched": 0,
+     "kept": 0,
+     "error": "http 403"
+    },
+    {
+     "id": "elbalad",
+     "name": "صدى البلد",
+     "ok": true,
+     "fetched": 12,
+     "kept": 0
+    },
+    {
+     "id": "vetogate",
+     "name": "فيتو",
+     "ok": true,
+     "fetched": 30,
+     "kept": 4
+    },
+    {
+     "id": "cairo24",
+     "name": "القاهرة 24",
+     "ok": true,
+     "fetched": 30,
+     "kept": 2
+    },
+    {
+     "id": "skynewsarabia",
+     "name": "سكاي نيوز عربية",
+     "ok": true,
+     "fetched": 80,
+     "kept": 4
+    },
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
+     "kept": 4
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 4
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 4
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 47,
+     "kept": 4
+    },
+    {
+     "id": "almasryalyoum",
+     "name": "المصري اليوم",
+     "ok": true,
+     "fetched": 20,
+     "kept": 4
+    },
+    {
+     "id": "youm7",
+     "name": "اليوم السابع",
+     "ok": true,
+     "fetched": 149,
+     "kept": 4
+    },
+    {
+     "id": "shorouk",
+     "name": "الشروق",
+     "ok": true,
+     "fetched": 56,
+     "kept": 4
+    }
+   ],
+   "added": 42,
+   "duplicates": 173,
+   "rejected": 0,
+   "ai": {
+    "model": "openai/gpt-oss-120b",
+    "queued": 0,
+    "ok": 0,
+    "failed": 0,
+    "rejected": 0,
+    "skipped": "empty queue"
+   },
+   "auto": {
+    "accepted": 19,
+    "held": 0,
+    "human": 0,
+    "liveWithBody": 0,
+    "waitingForBody": 0
+   },
+   "finishedAt": "2026-12-31T22:30:12.733Z",
+   "total": 700
+  },
+  {
    "startedAt": "2026-12-31T22:26:12.174Z",
    "sources": [
     {
@@ -2223,135 +2340,11 @@
    },
    "finishedAt": "2026-12-31T20:56:00.713Z",
    "total": 700
-  },
-  {
-   "startedAt": "2026-12-31T20:50:54.120Z",
-   "sources": [
-    {
-     "id": "madamasr",
-     "name": "مدى مصر",
-     "ok": true,
-     "fetched": 10,
-     "kept": 4
-    },
-    {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "ok": true,
-     "fetched": 25,
-     "kept": 4
-    },
-    {
-     "id": "france24ar",
-     "name": "فرانس ٢٤ عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 4
-    },
-    {
-     "id": "dwarabic",
-     "name": "DW عربية",
-     "ok": true,
-     "fetched": 48,
-     "kept": 4
-    },
-    {
-     "id": "almasryalyoum",
-     "name": "المصري اليوم",
-     "ok": true,
-     "fetched": 20,
-     "kept": 4
-    },
-    {
-     "id": "youm7",
-     "name": "اليوم السابع",
-     "ok": true,
-     "fetched": 147,
-     "kept": 4
-    },
-    {
-     "id": "shorouk",
-     "name": "الشروق",
-     "ok": true,
-     "fetched": 56,
-     "kept": 4
-    },
-    {
-     "id": "masrawy",
-     "name": "مصراوي",
-     "ok": true,
-     "fetched": 58,
-     "kept": 4
-    },
-    {
-     "id": "elwatan",
-     "name": "الوطن",
-     "ok": false,
-     "fetched": 0,
-     "kept": 0,
-     "error": "http 403"
-    },
-    {
-     "id": "elbalad",
-     "name": "صدى البلد",
-     "ok": true,
-     "fetched": 12,
-     "kept": 3
-    },
-    {
-     "id": "vetogate",
-     "name": "فيتو",
-     "ok": true,
-     "fetched": 30,
-     "kept": 4
-    },
-    {
-     "id": "cairo24",
-     "name": "القاهرة 24",
-     "ok": true,
-     "fetched": 30,
-     "kept": 1
-    },
-    {
-     "id": "skynewsarabia",
-     "name": "سكاي نيوز عربية",
-     "ok": true,
-     "fetched": 80,
-     "kept": 4
-    }
-   ],
-   "added": 44,
-   "duplicates": 147,
-   "rejected": 0,
-   "ai": {
-    "model": "openai/gpt-oss-120b",
-    "queued": 0,
-    "ok": 0,
-    "failed": 0,
-    "rejected": 0,
-    "skipped": "empty queue"
-   },
-   "auto": {
-    "accepted": 20,
-    "held": 0,
-    "human": 0,
-    "liveWithBody": 0,
-    "waitingForBody": 0
-   },
-   "finishedAt": "2026-12-31T20:51:00.628Z",
-   "total": 700
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T22:26:12.174Z",
+  "startedAt": "2026-12-31T22:30:08.529Z",
   "sources": [
-   {
-    "id": "shorouk",
-    "name": "الشروق",
-    "ok": true,
-    "fetched": 56,
-    "kept": 4
-   },
    {
     "id": "masrawy",
     "name": "مصراوي",
@@ -2372,21 +2365,21 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 1
+    "kept": 0
    },
    {
     "id": "vetogate",
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 2
+    "kept": 4
    },
    {
     "id": "cairo24",
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 4
+    "kept": 2
    },
    {
     "id": "skynewsarabia",
@@ -2427,19 +2420,26 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 148,
+    "fetched": 149,
+    "kept": 4
+   },
+   {
+    "id": "shorouk",
+    "name": "الشروق",
+    "ok": true,
+    "fetched": 56,
     "kept": 4
    }
   ],
-  "added": 43,
-  "duplicates": 140,
+  "added": 42,
+  "duplicates": 173,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2456,7 +2456,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T22:26:15.913Z",
+  "finishedAt": "2026-12-31T22:30:12.733Z",
   "total": 700
  }
 }
