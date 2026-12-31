@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T21:00:54.485Z",
+   "startedAt": "2026-12-31T21:03:51.048Z",
    "sources": [
     {
      "id": "france24ar",
@@ -21,14 +21,14 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 147,
+     "fetched": 146,
      "kept": 4
     },
     {
@@ -57,15 +57,15 @@
      "id": "elbalad",
      "name": "صدى البلد",
      "ok": true,
-     "fetched": 11,
-     "kept": 2
+     "fetched": 12,
+     "kept": 3
     },
     {
      "id": "vetogate",
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 4
     },
     {
      "id": "cairo24",
@@ -96,8 +96,8 @@
      "kept": 4
     }
    ],
-   "added": 41,
-   "duplicates": 130,
+   "added": 45,
+   "duplicates": 115,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 17,
+    "accepted": 21,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T21:00:59.084Z",
+   "finishedAt": "2026-12-31T21:03:54.964Z",
    "total": 700
   },
   {
@@ -2343,7 +2343,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T21:00:54.485Z",
+  "startedAt": "2026-12-31T21:03:51.048Z",
   "sources": [
    {
     "id": "france24ar",
@@ -2363,14 +2363,14 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 147,
+    "fetched": 146,
     "kept": 4
    },
    {
@@ -2399,15 +2399,15 @@
     "id": "elbalad",
     "name": "صدى البلد",
     "ok": true,
-    "fetched": 11,
-    "kept": 2
+    "fetched": 12,
+    "kept": 3
    },
    {
     "id": "vetogate",
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 4
    },
    {
     "id": "cairo24",
@@ -2438,8 +2438,8 @@
     "kept": 4
    }
   ],
-  "added": 41,
-  "duplicates": 130,
+  "added": 45,
+  "duplicates": 115,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2450,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 17,
+   "accepted": 21,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T21:00:59.084Z",
+  "finishedAt": "2026-12-31T21:03:54.964Z",
   "total": 700
  }
 }
