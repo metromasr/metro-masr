@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T03:35:58.831Z",
+ "at": "2026-12-31T03:37:34.934Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live b1b03a2 / main b1b03a2, main is 2 min old",
+   "detail": "live b1b03a2 / main 65ed773, main is 2 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "the wire is fresh",
    "ok": true,
-   "detail": "5 min old",
+   "detail": "7 min old",
    "playbook": "intake-outruns-writer"
   },
   {
@@ -97,15 +97,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2026-12-30T16:46:14.381Z",
-   "ok": true,
-   "live": 502,
-   "newest": "2026-12-30T16:39:46.387Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2026-12-30T16:51:20.876Z",
    "ok": true,
@@ -1390,6 +1381,15 @@
   },
   {
    "at": "2026-12-31T03:35:58.831Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2026-12-31T03:30:53.966Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2026-12-31T03:37:34.934Z",
    "ok": true,
    "live": 501,
    "newest": "2026-12-31T03:30:53.966Z",
