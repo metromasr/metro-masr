@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2026-12-31T01:45:55.090Z",
+   "startedAt": "2026-12-31T01:49:51.050Z",
    "sources": [
     {
      "id": "youm7",
@@ -92,7 +92,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     }
    ],
@@ -114,7 +114,7 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T01:46:00.020Z",
+   "finishedAt": "2026-12-31T01:49:54.816Z",
    "total": 700
   },
   {
@@ -2342,7 +2342,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2026-12-31T01:45:55.090Z",
+  "startedAt": "2026-12-31T01:49:51.050Z",
   "sources": [
    {
     "id": "youm7",
@@ -2433,7 +2433,7 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    }
   ],
@@ -2455,7 +2455,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2026-12-31T01:46:00.020Z",
+  "finishedAt": "2026-12-31T01:49:54.816Z",
   "total": 700
  }
 }

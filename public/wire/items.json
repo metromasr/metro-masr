@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:45:55.090Z",
+  "generatedAt": "2026-12-31T01:49:51.050Z",
   "policy": "headlines-only: title, source, link, date. No article text is stored.",
   "count": 700,
   "items": [
@@ -16570,24 +16570,24 @@
       "sourceName": "فيتو",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2026-12-31T01:46:18.788Z",
+      "queuedAt": "2026-12-31T01:50:10.708Z",
       "rewrite": {
         "v": 2,
         "via": "gemini-extra:gemini-3.5-flash-lite",
         "headline": "أنتوني هوبكنز يحتفل بمرور إحدى وخمسين سنة على تعافيه من الإدمان",
-        "summary": "احتفل الممثل العالمي أنتوني هوبكنز بمرور إحدى وخمسين سنة على إقلاعه عن إدمان الكحول، موجها رسالة تدعو للتمسك بالحياة، بالتزامن مع تكريمه في مهرجان سينمائي بمدينة جدة.",
+        "summary": "احتفل الممثل العالمي أنتوني هوبكنز بإتمامه عقودا من التعافي، بينما شهد ختام مهرجان سينمائي تكريمه بحضور نجوم الفن.",
         "paras": [
-          "سجل الممثل العالمي أنتوني هوبكنز ذكرى جديدة لإقلاعه عن إدمان الكحول، موضحا أنه تجاوز إحدى وخمسين سنة منذ توقفه عن التعاطي. ونشر الفنان رسالة مصورة وجهها خصيصا إلى الأشخاص الذين يواجهون ظروفا مشابهة مع الإدمان، داعيا إياهم إلى التشبث بالحياة وعدم غياب الوعي عنها.",
-          "شهد حفل ختام الدورة الخامسة من مهرجان البحر الأحمر السينمائي بمدينة جدة تكريم الفنان العالمي. وحضر فعاليات الختام جمع من نجوم الفن والسينما من مختلف الدول، من بينهم جون ديب وسالمان خان ويسرا ودرة ومي عمر والمخرج محمد سامي."
+          "أحيا الممثل العالمي أنتوني هوبكنز ذكرى مرور إحدى وخمسين سنة على تعافيه من إدمان الكحول، من خلال رسالة مصورة بعث بها إلى الأشخاص الذين يواجهون معاناة مماثلة. ودعا في رسالته الجميع إلى التمسك بالحياة وعيش الحاضر بوعي كامل بعيدا عن الغياب الذهني.",
+          "شهد ختام فعاليات الدورة الخامسة لمهرجان البحر الأحمر السينمائي بمدينة جدة تكريم الممثل العالمي. وحضر حفل الختام نخبة من نجوم السينما والفن من بينهم جون ديب وسالمان خان ويسرا ودرة ومي عمر والمخرج محمد سامي والإعلامية ريا أبي راشد."
         ],
         "model": "gemini-extra:gemini-3.5-flash-lite",
-        "at": "2026-12-31T01:46:22.920Z"
+        "at": "2026-12-31T01:50:13.227Z"
       },
       "image": null,
       "imageCredit": "",
@@ -16603,8 +16603,8 @@
       "sourceName": "اليوم السابع",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16624,7 +16624,7 @@
         "&zwnj;و- ضوابط التعاقد مع شركات التعهيد ونطاق الخدمات التي تقدمها، وآلية اعتمادها من البنك المركزي ورقابته عليها."
       ],
       "bodyFrom": "اليوم السابع",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "19bd3942b9a803e1",
@@ -16634,8 +16634,8 @@
       "sourceName": "اليوم السابع",
       "section": "economy",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16659,7 +16659,7 @@
         "وتضع هذه المؤشرات التجارة الخارجية المصرية أمام تحدي تحقيق توازن أكبر بين نمو الواردات والصادرات، من خلال تعزيز القدرات الإنتاجية المحلية، وزيادة تنافسية المنتجات المصرية في الأسواق الخارجية، بما يسمح برفع الحصيلة التصديرية وتقليص الفجوة التجارية خلال الفترات المقبلة."
       ],
       "bodyFrom": "اليوم السابع",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "151adf65c999b5d9",
@@ -16669,8 +16669,8 @@
       "sourceName": "اليوم السابع",
       "section": "sports",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16685,7 +16685,7 @@
         "ومن المنتظر أن تشهد فترة الانتقالات الشتوية تحركات من الأندية لحسم الصفقات الجديدة، وفقاً لاحتياجات كل فريق وإمكاناته المادية والفنية."
       ],
       "bodyFrom": "اليوم السابع",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "503baa20d3f00572",
@@ -16695,8 +16695,8 @@
       "sourceName": "اليوم السابع",
       "section": "sports",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16711,7 +16711,7 @@
         "ينتظر النادي المصري الفائز من مواجهة بيراميدز والبنك الأهلي في الدور ربع النهائي من بطولة كأس مصر، بعدما تأهل إلى دور الثمانية بالفوز على بترول أسيوط بثلاثة أهداف دون رد، ليترقب الفريق البورسعيدي منافسه المقبل في البطولة."
       ],
       "bodyFrom": "اليوم السابع",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "8b95a4736ff96967",
@@ -16721,8 +16721,8 @@
       "sourceName": "الشروق",
       "section": "tech",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16737,7 +16737,7 @@
         "وقال الخبراء لرويترز، إن أنباء الكشف عن اختراقات أخرى أو محاولات اختراق لشركات الذكاء الاصطناعي هي مسألة وقت."
       ],
       "bodyFrom": "الشروق",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "521ba65b663118cb",
@@ -16747,13 +16747,13 @@
       "sourceName": "الشروق",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "c5b64113fd8f37a0",
@@ -16763,13 +16763,13 @@
       "sourceName": "الشروق",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "271d42d05976fa8e",
@@ -16779,8 +16779,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16795,7 +16795,7 @@
         "ناوي تاخد قرض او تقسط ؟ احسب قسطك الشهري بالفائدة الثابتة أو المتناقصة"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "051233c71cb14709",
@@ -16805,8 +16805,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16819,7 +16819,7 @@
         "بعد حصد 3 جوائز في مهرجان تريبيكا: فيلم هابي بيرث داي في دور العرض المصرية\\"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "90a1c23e888ec873",
@@ -16829,8 +16829,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16842,7 +16842,7 @@
         "بعد حصد 3 جوائز في مهرجان تريبيكا: فيلم هابي بيرث داي في دور العرض المصرية"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "0eae72c70574a3e6",
@@ -16852,8 +16852,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2026-12-31T01:45:55.090Z",
-      "discoveredAt": "2026-12-31T01:45:55.090Z",
+      "publishedAt": "2026-12-31T01:49:51.050Z",
+      "discoveredAt": "2026-12-31T01:49:51.050Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16864,7 +16864,7 @@
         "يذكر أن، نصر محروس هو منتج وملحن ومؤلف ومخرج، ومالك شركة فري ميوزيك التي ساهمت في إنتاج عدة ألبومات غنائية ناجحة منذ فترة الثمانيات وحتى الآن، وساهم في اكتشاف العديد من المطربين المشهورين مثل خالد عجاج وشيرين عبد الوهاب وتامر حسني وبهاء سلطان وغيرهم."
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2026-12-31T01:46:18.788Z"
+      "queuedAt": "2026-12-31T01:50:10.708Z"
     },
     {
       "id": "91b149548aca80e6",
@@ -21686,33 +21686,30 @@
   "laneUsage": {
     "date": "2026-12-31",
     "lanes": {
-      "extra:0": 1,
-      "groq": 2
+      "extra:1": 1
     }
   },
   "rewriteRun": {
-    "at": "2026-12-31T01:46:18.788Z",
+    "at": "2026-12-31T01:50:10.708Z",
     "model": "openai/gpt-oss-120b",
     "batch": 20,
     "backlog": 200,
     "budgetLeft": 900,
     "queued": 20,
     "done": 1,
-    "rejected": 2,
+    "rejected": 0,
     "failed": 19,
     "reasons": {
-      "new numbers: 500,90,100,500,90,30,500,200": 1,
-      "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas": 19,
-      "paragraph length": 1
+      "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas": 19
     },
     "byProvider": {
-      "gemini-extra-0": 1
+      "gemini-extra-1": 1
     },
     "skipped": null,
-    "hourLeft": 157,
+    "hourLeft": 170,
     "spentToday": {
       "gemini": 14,
-      "groq": 9,
+      "groq": 7,
       "openrouter": 9
     },
     "authFailed": [
@@ -21720,11 +21717,14 @@
     ],
     "why": {
       "gemini": "gemini [[\"gemini-3-flash-preview\",\"http 401 The bound service account is deleted or disabled. The service account bound to the ",
-      "workers-ai": "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas",
-      "groq": "http 429"
+      "extra:0": "gemini-extra UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "groq": "http 429",
+      "workers-ai": "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas"
     },
     "geminiMiss": 1,
     "geminiWhy": "gemini [[\"gemini-3-flash-preview\",\"http 401 The bound service account is deleted or disabled. The service account bound to the ",
+    "extraMiss": 1,
+    "extraWhy": "#0 gemini-extra UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "lastError": "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas",
     "lanes": 1,
     "hourCount": 1,
@@ -21733,12 +21733,11 @@
     "dayCount": 1,
     "backlogAfter": 199,
     "published": 501,
-    "newestPublished": "2026-12-31T01:45:55.090Z",
+    "newestPublished": "2026-12-31T01:49:51.050Z",
     "dropped": 0,
     "rateLimited": false,
     "laneUsage": {
-      "extra:0": 1,
-      "groq": 2
+      "extra:1": 1
     }
   }
 }
