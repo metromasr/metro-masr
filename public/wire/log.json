@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T08:45:48.396Z",
+   "startedAt": "2027-01-01T08:49:26.607Z",
    "sources": [
     {
      "id": "madamasr",
@@ -42,7 +42,7 @@
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 152,
+     "fetched": 153,
      "kept": 4
     },
     {
@@ -97,7 +97,7 @@
     }
    ],
    "added": 46,
-   "duplicates": 91,
+   "duplicates": 65,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -114,7 +114,7 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T08:45:53.482Z",
+   "finishedAt": "2027-01-01T08:49:33.616Z",
    "total": 700
   },
   {
@@ -2343,7 +2343,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T08:45:48.396Z",
+  "startedAt": "2027-01-01T08:49:26.607Z",
   "sources": [
    {
     "id": "madamasr",
@@ -2384,7 +2384,7 @@
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 152,
+    "fetched": 153,
     "kept": 4
    },
    {
@@ -2439,7 +2439,7 @@
    }
   ],
   "added": 46,
-  "duplicates": 91,
+  "duplicates": 65,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2456,7 +2456,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T08:45:53.482Z",
+  "finishedAt": "2027-01-01T08:49:33.616Z",
   "total": 700
  }
 }
