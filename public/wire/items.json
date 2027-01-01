@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:03:36.662Z",
+  "generatedAt": "2027-01-01T21:07:15.599Z",
   "policy": "headlines-only: title, source, link, date. No article text is stored.",
   "count": 700,
   "items": [
@@ -16538,24 +16538,24 @@
       "sourceName": "القاهرة 24",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2027-01-01T21:03:59.094Z",
+      "queuedAt": "2027-01-01T21:07:35.604Z",
       "rewrite": {
         "v": 2,
         "via": "gemini-extra:gemini-3.5-flash-lite",
-        "headline": "مصرع محفظ قرآن صدمته سيارة بمدينة الحمام في محافظة مطروح",
-        "summary": "لقي محفظ قرآن مصرعه إثر حادث تصادم سيارة به في مدينة الحمام بمطروح، ونُقل الجثمان إلى المستشفى تحت تصرف النيابة العامة.",
+        "headline": "مصرع محفظ قرآن صدمته سيارة بمدينة الحمام في مطروح",
+        "summary": "لقي محفظ قرآن مصرعه إثر حادث سير بمدينة الحمام في محافظة مطروح، ونقل الجثمان إلى المستشفى تحت تصرف الجهات المختصة.",
         "paras": [
-          "تلقى المسؤولون في غرفة عمليات صحة مطروح إبلاغًا يف وقوع حادث تصادم سيارة بشخص داخل مدينة الحمام، وعلى إثر ذلك تحركت سيارات الإسعاف بصورة عاجلة للتوجه إلى موقع الحادث ومباشرة نقل المصاب أو الضحية.",
-          "استقبلت مستشفى الحمام جثمان الشيخ سامح الذي لقي حتفه جراء الاصطدام، وجرى تحرير محضر رسمي بالواقعة، بينما وُضع الجثمان تحت تصرف النيابة العامة ومفتش الصحة في المحافظة لاتخاذ الإجراءات اللازمة."
+          "تلقى قطاع الصحة بمطروح إخطارًا يف وقوع حادث تصادم سيارة بشخص بمدينة الحمام، وتحركت عربات الإسعاف سريعًا إلى موقع البلاغ للتعامل مع الحالة وفق الإجراءات المتبعة.",
+          "استقبلت مستشفى الحمام جثمان المتوفى الذي تبين أنه محفظ قرآن، وحررت الجهات المعنية المحضر اللازم بالواقعة، بينما وُضع الجثمان تحت تصرف النيابة العامة ومفتش الصحة لمباشرة التحقيقات."
         ],
         "model": "gemini-extra:gemini-3.5-flash-lite",
-        "at": "2027-01-01T21:04:02.138Z"
+        "at": "2027-01-01T21:07:39.572Z"
       },
       "image": null,
       "imageCredit": "",
@@ -16571,8 +16571,8 @@
       "sourceName": "القاهرة 24",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16583,7 +16583,7 @@
         "وتكثف الأجهزة الأمنية جهودها لكشف ملابسات الواقعة وتحديد هوية قائد السيارة الهارب وضبطه، وتم اتخاذ الإجراءات القانونية اللازمة."
       ],
       "bodyFrom": "القاهرة 24",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "ae744019465dbe7a",
@@ -16593,8 +16593,8 @@
       "sourceName": "القاهرة 24",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16605,7 +16605,7 @@
         "وجارٍ الوقوف على ملابسات الحادث، وتحرير المحضر اللازم، وإخطار جهات التحقيق لمباشرة التحقيقات."
       ],
       "bodyFrom": "القاهرة 24",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "2ac988758657cc50",
@@ -16615,8 +16615,8 @@
       "sourceName": "فيتو",
       "section": "economy",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16633,7 +16633,7 @@
         "وتظل تحركات الذهب مرتبطة بعدد من المؤثرات الاقتصادية، في مقدمتها سعر الأوقية في الأسواق العالمية، وتحركات الدولار، وقرارات أسعار الفائدة لدى البنوك المركزية، إلى جانب معدلات العرض والطلب محليًا."
       ],
       "bodyFrom": "فيتو",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "7b44915a9cf6f973",
@@ -16643,8 +16643,8 @@
       "sourceName": "فيتو",
       "section": "sports",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16664,7 +16664,7 @@
         "كشف مصدر في الزمالك، كواليس اعتذار حسين السيد عن عدم الاستمرار في الإشراف على فريق الكرة بنادي الزمالك، وهي وجود خلافات بشأن بعض القرارات الخاصة بقطاع الناشئين، بعدما لم يحظ قرار تعيين بدر حامد رئيسا للقطاع بدعم من مجلس إدارة النادي."
       ],
       "bodyFrom": "فيتو",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "fdba3faaeefa0e9d",
@@ -16674,8 +16674,8 @@
       "sourceName": "فيتو",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16696,7 +16696,7 @@
         "أما النوع الثاني، فيتمثل في الأسئلة المقالية، التي يجيب عنها الطالب من خلال الكتابة باستخدام لوحة المفاتيح في المربع المخصص للإجابة داخل الاختبار الإلكتروني."
       ],
       "bodyFrom": "فيتو",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "2504829bec4f5220",
@@ -16706,8 +16706,8 @@
       "sourceName": "الشروق",
       "section": "culture",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16728,7 +16728,7 @@
         "كما ظهرت العوامات في أفلام أخرى، منها أيام وليالي (1955) الاختيار (1971) لتقدم السينما عبر هذه الأعمال صورًا مختلفة للعوامة، بين الرومانسية والغموض والجريمة، تتجاوز شكلها المعماري إلى طبيعة الحياة التي كانت تدور داخلها، وعلاقتها بالنيل والمدينة وسكانها."
       ],
       "bodyFrom": "الشروق",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "f59512bbe283b859",
@@ -16738,8 +16738,8 @@
       "sourceName": "الشروق",
       "section": "politics",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16756,7 +16756,7 @@
         "وأشار إلى شبكة الطرق القومية وما شهدته من توسع كبير وإنشاء محاور وكبارٍ وطرق جديدة لربط المدن والموانئ والمناطق الصناعية ومناطق الإنتاج، مع تسهيل حركة المواطنين وحركة البضائع ودعم الاستثمار."
       ],
       "bodyFrom": "الشروق",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "a7d54e64d473d3ca",
@@ -16766,8 +16766,8 @@
       "sourceName": "الشروق",
       "section": "politics",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16782,7 +16782,7 @@
         "وأوضح أن توليد الموارد والإيرادات يكون من خلال تنفيذ بنية أساسية تقوم عليها مصانع وسياحة وزراعة؛ لتحقيق عوائد كبيرة تُستخدم في الإنفاق على القطاعات الخدمية."
       ],
       "bodyFrom": "الشروق",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "f97d127bb6b6cfd6",
@@ -16792,8 +16792,8 @@
       "sourceName": "الشروق",
       "section": "politics",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16808,7 +16808,7 @@
         "وأضاف أن الوزارة تستهدف الانتهاء من القطار السريع ليكون لدى مصر بحلول 2030 مرفق سكك حديدية، سواء بالديزل أو القطار الكهربائي السريع، ينقل ما بين 13 إلى 14 مليون راكب، ونحو 12 إلى 13 مليون طن بضائع."
       ],
       "bodyFrom": "الشروق",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "e523cb9265112a75",
@@ -16818,8 +16818,8 @@
       "sourceName": "مصراوي",
       "section": "sports",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16831,7 +16831,7 @@
         "وفي سياق متصل يستعد النادي الأهلي لملاقاة نظيره المقاولون العرب، في دور ربع النهائي، وذلك بعدما تمكن ذئاب الجبل من تخطي القناة في دور الـ16."
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "6decd2d57d6d596e",
@@ -16841,8 +16841,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16855,7 +16855,7 @@
         "بعد الزيادة الجديدة.. اعرف أسعار البنزين والسولار والبوتاجاز اليوم واحسب تكلفة تفويل عربيتك"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "b1d4c72d516536cd",
@@ -16865,8 +16865,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16877,7 +16877,7 @@
         "بعد الزيادة الجديدة.. اعرف أسعار البنزين والسولار والبوتاجاز اليوم واحسب تكلفة تفويل عربيتك"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "23f53f232b7a95c6",
@@ -16887,8 +16887,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16898,7 +16898,7 @@
         "بعد الزيادة الجديدة.. اعرف أسعار البنزين والسولار والبوتاجاز اليوم واحسب تكلفة تفويل عربيتك"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "e8625bc2a4884a75",
@@ -16908,8 +16908,8 @@
       "sourceName": "صدى البلد",
       "section": "politics",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 84,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16919,7 +16919,7 @@
         "وأضاف أن أبو مازن حرص منذ توليه الرئاسة عام 2005 على ترسيخ مبدأ العمل المؤسسي، مؤكدًا أن الرئيس المقبل يجب أن يصل إلى منصبه بإرادة الشعب، مثلما تولى أبو مازن الرئاسة عبر الانتخابات، بعدما حصل على 64% من الأصوات."
       ],
       "bodyFrom": "صدى البلد",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "27d8b73c4e398173",
@@ -16929,8 +16929,8 @@
       "sourceName": "صدى البلد",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 84,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16951,7 +16951,7 @@
         "كما تحدثت عن ألبومها الجديد الذي انتهت من إنجازه بالتعاون مع الموسيقار اللبناني الراحل زياد الرحباني، مشيرة إلى أن العمل سيقدم للجمهور برؤية موسيقية مختلفة، تحمل طابعًا خاصًا يتناسب مع القيمة الفنية والتجربة الإبداعية التي تركها الرحباني."
       ],
       "bodyFrom": "صدى البلد",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "600a2e9300277a87",
@@ -16961,8 +16961,8 @@
       "sourceName": "صدى البلد",
       "section": "world",
       "language": "ar",
-      "publishedAt": "2027-01-01T21:03:36.662Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "publishedAt": "2027-01-01T21:07:15.599Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 84,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16982,7 +16982,7 @@
         "واختتم التقرير بالإشارة إلى أن المؤسسة العسكرية الإسرائيلية تستعد لسيناريو مواجهة معقدة متعددة الجبهات، في وقت يظل فيه قرار التصعيد وتوقيته مرهونًا بالتطورات السياسية والعسكرية، وعلى رأسها الحسابات الأمريكية والإيرانية."
       ],
       "bodyFrom": "صدى البلد",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "9b3bba6efc146304",
@@ -16993,7 +16993,7 @@
       "section": "world",
       "language": "ar",
       "publishedAt": "2027-01-01T21:00:12.000Z",
-      "discoveredAt": "2027-01-01T21:03:36.662Z",
+      "discoveredAt": "2027-01-01T21:07:15.599Z",
       "trust": 88,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -17010,7 +17010,7 @@
         "واختتم البيان بالقول: \"يعد فريدريك بنسون المدعي الرئيسي في هذه القضية، وهو والد داريك بنسون، الجندي في قوات العمليات الخاصة في البحرية الأميركية الذي قتل أثناء تأدية مهامه عندما تعرضت مروحيته لهجوم من قبل شبكة حقاني المدعومة من إيران في أفغانستان بتاريخ 6 أغسطس 2011\"."
       ],
       "bodyFrom": "سكاي نيوز عربية",
-      "queuedAt": "2027-01-01T21:03:59.094Z"
+      "queuedAt": "2027-01-01T21:07:35.604Z"
     },
     {
       "id": "c95617efdfb94890",
@@ -21664,19 +21664,19 @@
     }
   },
   "rewriteRun": {
-    "at": "2027-01-01T21:03:59.094Z",
+    "at": "2027-01-01T21:07:35.604Z",
     "model": "openai/gpt-oss-120b",
-    "batch": 16,
+    "batch": 20,
     "backlog": 200,
     "budgetLeft": 900,
-    "queued": 16,
+    "queued": 20,
     "done": 1,
     "rejected": 0,
-    "failed": 15,
+    "failed": 19,
     "reasons": {
       "openrouter prime-intellect/intellect-4:free Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.": 2,
       "skipped openrouter (cooling 56s)": 1,
-      "skipped openrouter (cooling 52s)": 1,
+      "skipped openrouter (cooling 51s)": 1,
       "skipped openrouter (cooling 47s)": 1,
       "skipped openrouter (cooling 43s)": 1,
       "skipped openrouter (cooling 38s)": 1,
@@ -21685,15 +21685,19 @@
       "skipped openrouter (cooling 25s)": 1,
       "skipped openrouter (cooling 20s)": 1,
       "skipped openrouter (cooling 16s)": 1,
-      "skipped openrouter (cooling 119s)": 1,
+      "skipped openrouter (cooling 120s)": 1,
       "skipped openrouter (cooling 115s)": 1,
-      "skipped openrouter (cooling 111s)": 1
+      "skipped openrouter (cooling 111s)": 1,
+      "skipped openrouter (cooling 106s)": 1,
+      "skipped openrouter (cooling 102s)": 1,
+      "skipped openrouter (cooling 97s)": 1,
+      "skipped openrouter (cooling 93s)": 1
     },
     "byProvider": {
       "gemini-extra-0": 1
     },
     "skipped": null,
-    "hourLeft": 16,
+    "hourLeft": 28,
     "spentToday": {
       "gemini": 208,
       "groq": 123,
@@ -21711,7 +21715,7 @@
     },
     "geminiMiss": 1,
     "geminiWhy": "gemini [[\"gemini-3-flash-preview\",\"http 401 The bound service account is deleted or disabled. The service account bound to the ",
-    "lastError": "skipped openrouter (cooling 111s)",
+    "lastError": "skipped openrouter (cooling 93s)",
     "lanes": 1,
     "hourCount": 1,
     "perHour": 200,
@@ -21719,7 +21723,7 @@
     "dayCount": 1,
     "backlogAfter": 199,
     "published": 501,
-    "newestPublished": "2027-01-01T21:03:36.662Z",
+    "newestPublished": "2027-01-01T21:07:15.599Z",
     "dropped": 0,
     "rateLimited": false,
     "laneUsage": {

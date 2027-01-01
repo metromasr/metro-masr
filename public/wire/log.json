@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T21:03:36.662Z",
+   "startedAt": "2027-01-01T21:07:15.599Z",
    "sources": [
-    {
-     "id": "almasryalyoum",
-     "name": "المصري اليوم",
-     "ok": true,
-     "fetched": 20,
-     "kept": 4
-    },
     {
      "id": "youm7",
      "name": "اليوم السابع",
@@ -95,6 +88,13 @@
      "ok": true,
      "fetched": 52,
      "kept": 4
+    },
+    {
+     "id": "almasryalyoum",
+     "name": "المصري اليوم",
+     "ok": true,
+     "fetched": 20,
+     "kept": 4
     }
    ],
    "added": 41,
@@ -115,7 +115,7 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T21:03:42.883Z",
+   "finishedAt": "2027-01-01T21:07:20.391Z",
    "total": 700
   },
   {
@@ -2362,15 +2362,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T21:03:36.662Z",
+  "startedAt": "2027-01-01T21:07:15.599Z",
   "sources": [
-   {
-    "id": "almasryalyoum",
-    "name": "المصري اليوم",
-    "ok": true,
-    "fetched": 20,
-    "kept": 4
-   },
    {
     "id": "youm7",
     "name": "اليوم السابع",
@@ -2456,6 +2449,13 @@
     "ok": true,
     "fetched": 52,
     "kept": 4
+   },
+   {
+    "id": "almasryalyoum",
+    "name": "المصري اليوم",
+    "ok": true,
+    "fetched": 20,
+    "kept": 4
    }
   ],
   "added": 41,
@@ -2476,7 +2476,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T21:03:42.883Z",
+  "finishedAt": "2027-01-01T21:07:20.391Z",
   "total": 700
  }
 }
