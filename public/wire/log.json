@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T22:25:48.777Z",
+   "startedAt": "2027-01-01T22:29:31.901Z",
    "sources": [
     {
      "id": "elwatan",
@@ -23,7 +23,7 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "cairo24",
@@ -36,7 +36,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 78,
+     "fetched": 77,
      "kept": 4
     },
     {
@@ -86,8 +86,8 @@
      "id": "shorouk",
      "name": "الشروق",
      "ok": true,
-     "fetched": 55,
-     "kept": 2
+     "fetched": 56,
+     "kept": 3
     },
     {
      "id": "masrawy",
@@ -97,8 +97,8 @@
      "kept": 4
     }
    ],
-   "added": 35,
-   "duplicates": 166,
+   "added": 37,
+   "duplicates": 161,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 11,
+    "accepted": 13,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T22:25:53.683Z",
+   "finishedAt": "2027-01-01T22:29:35.310Z",
    "total": 700
   },
   {
@@ -2364,7 +2364,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T22:25:48.777Z",
+  "startedAt": "2027-01-01T22:29:31.901Z",
   "sources": [
    {
     "id": "elwatan",
@@ -2386,7 +2386,7 @@
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "cairo24",
@@ -2399,7 +2399,7 @@
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 78,
+    "fetched": 77,
     "kept": 4
    },
    {
@@ -2449,8 +2449,8 @@
     "id": "shorouk",
     "name": "الشروق",
     "ok": true,
-    "fetched": 55,
-    "kept": 2
+    "fetched": 56,
+    "kept": 3
    },
    {
     "id": "masrawy",
@@ -2460,8 +2460,8 @@
     "kept": 4
    }
   ],
-  "added": 35,
-  "duplicates": 166,
+  "added": 37,
+  "duplicates": 161,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2472,13 +2472,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 11,
+   "accepted": 13,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T22:25:53.683Z",
+  "finishedAt": "2027-01-01T22:29:35.310Z",
   "total": 700
  }
 }
