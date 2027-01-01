@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T07:50:53.298Z",
+ "at": "2027-01-01T07:55:49.526Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 221a3e8 / main 221a3e8, main is 3 min old",
+   "detail": "live c70e88c / main c70e88c, main is 2 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -44,6 +44,12 @@
    "playbook": "intake-outruns-writer"
   },
   {
+   "name": "article loads: 25e0d3ef649610d3",
+   "ok": true,
+   "detail": "http 200, 13753 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
    "name": "article loads: 53b55607da1b6394",
    "ok": true,
    "detail": "http 200, 13351 chars of paragraphs",
@@ -53,12 +59,6 @@
    "name": "article loads: 421c0fe58febe807",
    "ok": true,
    "detail": "http 200, 13742 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: f7fc7412a5e6bc08",
-   "ok": true,
-   "detail": "http 200, 13817 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -80,12 +80,6 @@
    "playbook": "same-picture-two-stories"
   },
   {
-   "name": "picture loads: ire/img/6de067cab893d05e.jpg",
-   "ok": true,
-   "detail": "http 200, 102502 bytes",
-   "playbook": "same-picture-two-stories"
-  },
-  {
    "name": "no duplicate headlines live",
    "ok": true,
    "detail": "0 duplicates",
@@ -98,7 +92,7 @@
  "summary": {
   "ok": true,
   "live": 501,
-  "newestPublished": "2027-01-01T07:45:50.956Z",
+  "newestPublished": "2027-01-01T07:50:50.093Z",
   "waiting": 198,
   "fixed": 0,
   "needsHuman": 0
@@ -109,15 +103,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2026-12-31T21:00:54.815Z",
-   "ok": true,
-   "live": 503,
-   "newest": "2026-12-31T20:55:56.334Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2026-12-31T21:05:53.426Z",
    "ok": true,
@@ -1401,6 +1386,15 @@
    "ok": true,
    "live": 501,
    "newest": "2027-01-01T07:45:50.956Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-01T07:55:49.526Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2027-01-01T07:50:50.093Z",
    "backlog": null,
    "fixed": [],
    "handed": []
