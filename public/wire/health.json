@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T08:25:57.988Z",
+ "at": "2027-01-01T08:30:52.895Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live f6a4d71 / main f6a4d71, main is 2 min old",
+   "detail": "live 7a04db0 / main 7a04db0, main is 2 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -44,21 +44,21 @@
    "playbook": "intake-outruns-writer"
   },
   {
+   "name": "article loads: 0cae3f017cb7087b",
+   "ok": true,
+   "detail": "http 200, 13816 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
    "name": "article loads: d9276aebbc603a18",
    "ok": true,
-   "detail": "http 200, 13553 chars of paragraphs",
+   "detail": "http 200, 13556 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
    "name": "article loads: 11a214d323e32655",
    "ok": true,
-   "detail": "http 200, 13410 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: d11a098fc6469914",
-   "ok": true,
-   "detail": "http 200, 14198 chars of paragraphs",
+   "detail": "http 200, 13405 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -98,7 +98,7 @@
  "summary": {
   "ok": true,
   "live": 501,
-  "newestPublished": "2027-01-01T08:21:14.835Z",
+  "newestPublished": "2027-01-01T08:25:48.197Z",
   "waiting": 199,
   "fixed": 0,
   "needsHuman": 0
@@ -109,15 +109,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2026-12-31T21:30:50.726Z",
-   "ok": true,
-   "live": 501,
-   "newest": "2026-12-31T21:20:49.078Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2026-12-31T21:35:55.898Z",
    "ok": true,
@@ -1401,6 +1392,15 @@
    "ok": true,
    "live": 501,
    "newest": "2027-01-01T08:21:14.835Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-01T08:30:52.895Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2027-01-01T08:25:48.197Z",
    "backlog": null,
    "fixed": [],
    "handed": []
