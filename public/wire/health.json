@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T14:20:50.593Z",
+ "at": "2027-01-01T14:25:50.030Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 07d2973 / main 07d2973, main is 3 min old",
+   "detail": "live ad8b9da / main ad8b9da, main is 3 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -44,21 +44,21 @@
    "playbook": "intake-outruns-writer"
   },
   {
-   "name": "article loads: 604166040c60e41b",
-   "ok": true,
-   "detail": "http 200, 13461 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: b052c0858f9c38f3",
+   "name": "article loads: dab176aa8f36bf95",
    "ok": true,
    "detail": "http 200, 13491 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
-   "name": "article loads: 77ac08e441a63646",
+   "name": "article loads: 604166040c60e41b",
    "ok": true,
-   "detail": "http 200, 13972 chars of paragraphs",
+   "detail": "http 200, 13313 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
+   "name": "article loads: b052c0858f9c38f3",
+   "ok": true,
+   "detail": "http 200, 13343 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -98,7 +98,7 @@
  "summary": {
   "ok": true,
   "live": 501,
-  "newestPublished": "2027-01-01T14:15:48.186Z",
+  "newestPublished": "2027-01-01T14:20:49.468Z",
   "waiting": 199,
   "fixed": 0,
   "needsHuman": 0
@@ -109,15 +109,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-01T03:20:54.745Z",
-   "ok": true,
-   "live": 501,
-   "newest": "2027-01-01T03:15:52.016Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-01T03:24:05.023Z",
    "ok": true,
@@ -1401,6 +1392,15 @@
    "ok": true,
    "live": 501,
    "newest": "2027-01-01T14:15:48.186Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-01T14:25:50.030Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2027-01-01T14:20:49.468Z",
    "backlog": null,
    "fixed": [],
    "handed": []
