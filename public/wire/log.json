@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T05:40:53.320Z",
+   "startedAt": "2027-01-01T05:47:34.063Z",
    "sources": [
-    {
-     "id": "france24ar",
-     "name": "فرانس ٢٤ عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 4
-    },
     {
      "id": "dwarabic",
      "name": "DW عربية",
@@ -21,7 +14,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
@@ -78,7 +71,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 79,
+     "fetched": 75,
      "kept": 4
     },
     {
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 25,
      "kept": 4
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 4
     }
    ],
    "added": 37,
-   "duplicates": 221,
+   "duplicates": 204,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 12,
+    "accepted": 13,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T05:41:01.864Z",
+   "finishedAt": "2027-01-01T05:47:39.334Z",
    "total": 700
   },
   {
@@ -2342,15 +2342,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T05:40:53.320Z",
+  "startedAt": "2027-01-01T05:47:34.063Z",
   "sources": [
-   {
-    "id": "france24ar",
-    "name": "فرانس ٢٤ عربي",
-    "ok": true,
-    "fetched": 24,
-    "kept": 4
-   },
    {
     "id": "dwarabic",
     "name": "DW عربية",
@@ -2362,7 +2355,7 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
@@ -2419,7 +2412,7 @@
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 79,
+    "fetched": 75,
     "kept": 4
    },
    {
@@ -2435,10 +2428,17 @@
     "ok": true,
     "fetched": 25,
     "kept": 4
+   },
+   {
+    "id": "france24ar",
+    "name": "فرانس ٢٤ عربي",
+    "ok": true,
+    "fetched": 24,
+    "kept": 4
    }
   ],
   "added": 37,
-  "duplicates": 221,
+  "duplicates": 204,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2449,13 +2449,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 12,
+   "accepted": 13,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T05:41:01.864Z",
+  "finishedAt": "2027-01-01T05:47:39.334Z",
   "total": 700
  }
 }
