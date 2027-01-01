@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T13:45:52.924Z",
+   "startedAt": "2027-01-01T13:49:36.583Z",
    "sources": [
     {
      "id": "elwatan",
@@ -16,14 +16,14 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "vetogate",
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 2
+     "kept": 3
     },
     {
      "id": "cairo24",
@@ -85,7 +85,7 @@
      "id": "shorouk",
      "name": "الشروق",
      "ok": true,
-     "fetched": 57,
+     "fetched": 56,
      "kept": 4
     },
     {
@@ -96,8 +96,8 @@
      "kept": 4
     }
    ],
-   "added": 42,
-   "duplicates": 166,
+   "added": 44,
+   "duplicates": 156,
    "rejected": 1,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 18,
+    "accepted": 20,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T13:45:57.506Z",
+   "finishedAt": "2027-01-01T13:49:46.730Z",
    "total": 700
   },
   {
@@ -2342,7 +2342,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T13:45:52.924Z",
+  "startedAt": "2027-01-01T13:49:36.583Z",
   "sources": [
    {
     "id": "elwatan",
@@ -2357,14 +2357,14 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 0
+    "kept": 1
    },
    {
     "id": "vetogate",
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 2
+    "kept": 3
    },
    {
     "id": "cairo24",
@@ -2426,7 +2426,7 @@
     "id": "shorouk",
     "name": "الشروق",
     "ok": true,
-    "fetched": 57,
+    "fetched": 56,
     "kept": 4
    },
    {
@@ -2437,8 +2437,8 @@
     "kept": 4
    }
   ],
-  "added": 42,
-  "duplicates": 166,
+  "added": 44,
+  "duplicates": 156,
   "rejected": 1,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2449,13 +2449,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 18,
+   "accepted": 20,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T13:45:57.506Z",
+  "finishedAt": "2027-01-01T13:49:46.730Z",
   "total": 700
  }
 }
