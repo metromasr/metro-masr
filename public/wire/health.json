@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T16:40:50.886Z",
+ "at": "2027-01-01T16:45:49.847Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 976d0b0 / main 976d0b0, main is 2 min old",
+   "detail": "live 4e24e94 / main 4e24e94, main is 3 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "the wire is fresh",
    "ok": true,
-   "detail": "5 min old",
+   "detail": "6 min old",
    "playbook": "intake-outruns-writer"
   },
   {
@@ -46,19 +46,19 @@
   {
    "name": "article loads: befdc869d2c70914",
    "ok": true,
-   "detail": "http 200, 13745 chars of paragraphs",
+   "detail": "http 200, 13824 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
    "name": "article loads: f1a52b8dd3736606",
    "ok": true,
-   "detail": "http 200, 13397 chars of paragraphs",
+   "detail": "http 200, 13393 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
    "name": "article loads: 53666c539d2cf60b",
    "ok": true,
-   "detail": "http 200, 13327 chars of paragraphs",
+   "detail": "http 200, 13323 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -98,7 +98,7 @@
  "summary": {
   "ok": true,
   "live": 501,
-  "newestPublished": "2027-01-01T16:35:30.517Z",
+  "newestPublished": "2027-01-01T16:40:16.533Z",
   "waiting": 199,
   "fixed": 0,
   "needsHuman": 0
@@ -109,15 +109,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-01T05:45:49.183Z",
-   "ok": true,
-   "live": 501,
-   "newest": "2027-01-01T05:35:49.896Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-01T05:50:51.770Z",
    "ok": true,
@@ -1403,6 +1394,15 @@
    "ok": true,
    "live": 501,
    "newest": "2027-01-01T16:35:30.517Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-01T16:45:49.847Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2027-01-01T16:40:16.533Z",
    "backlog": null,
    "fixed": [],
    "handed": []
