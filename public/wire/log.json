@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T17:25:49.979Z",
+   "startedAt": "2027-01-01T17:30:36.617Z",
    "sources": [
-    {
-     "id": "madamasr",
-     "name": "مدى مصر",
-     "ok": true,
-     "fetched": 10,
-     "kept": 4
-    },
     {
      "id": "aljazeera",
      "name": "الجزيرة نت",
@@ -50,7 +43,7 @@
      "id": "shorouk",
      "name": "الشروق",
      "ok": true,
-     "fetched": 55,
+     "fetched": 56,
      "kept": 4
     },
     {
@@ -72,7 +65,7 @@
      "id": "elbalad",
      "name": "صدى البلد",
      "ok": true,
-     "fetched": 12,
+     "fetched": 11,
      "kept": 4
     },
     {
@@ -87,18 +80,25 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 2
+     "kept": 4
     },
     {
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 78,
+     "fetched": 76,
+     "kept": 4
+    },
+    {
+     "id": "madamasr",
+     "name": "مدى مصر",
+     "ok": true,
+     "fetched": 10,
      "kept": 4
     }
    ],
-   "added": 39,
-   "duplicates": 134,
+   "added": 41,
+   "duplicates": 125,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 15,
+    "accepted": 17,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T17:25:54.134Z",
+   "finishedAt": "2027-01-01T17:30:40.719Z",
    "total": 700
   },
   {
@@ -2362,15 +2362,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T17:25:49.979Z",
+  "startedAt": "2027-01-01T17:30:36.617Z",
   "sources": [
-   {
-    "id": "madamasr",
-    "name": "مدى مصر",
-    "ok": true,
-    "fetched": 10,
-    "kept": 4
-   },
    {
     "id": "aljazeera",
     "name": "الجزيرة نت",
@@ -2411,7 +2404,7 @@
     "id": "shorouk",
     "name": "الشروق",
     "ok": true,
-    "fetched": 55,
+    "fetched": 56,
     "kept": 4
    },
    {
@@ -2433,7 +2426,7 @@
     "id": "elbalad",
     "name": "صدى البلد",
     "ok": true,
-    "fetched": 12,
+    "fetched": 11,
     "kept": 4
    },
    {
@@ -2448,18 +2441,25 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 2
+    "kept": 4
    },
    {
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 78,
+    "fetched": 76,
+    "kept": 4
+   },
+   {
+    "id": "madamasr",
+    "name": "مدى مصر",
+    "ok": true,
+    "fetched": 10,
     "kept": 4
    }
   ],
-  "added": 39,
-  "duplicates": 134,
+  "added": 41,
+  "duplicates": 125,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2470,13 +2470,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 15,
+   "accepted": 17,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T17:25:54.134Z",
+  "finishedAt": "2027-01-01T17:30:40.719Z",
   "total": 700
  }
 }
