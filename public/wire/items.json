@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:40:52.423Z",
+  "generatedAt": "2027-01-01T03:44:05.052Z",
   "policy": "headlines-only: title, source, link, date. No article text is stored.",
   "count": 700,
   "items": [
@@ -16555,24 +16555,24 @@
       "sourceName": "فيتو",
       "section": "sports",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2027-01-01T03:41:11.357Z",
+      "queuedAt": "2027-01-01T03:44:27.612Z",
       "rewrite": {
         "v": 2,
         "via": "gemini-extra:gemini-3.5-flash-lite",
-        "headline": "النصر يستضيف الهلال في ديربي الرياض بقمة الدوري السعودي",
-        "summary": "يحتضن ملعب الأول بارك قمة كروية بين النصر والهلال ضمن الجولة السابعة عشرة من بطولة الدوري السعودي للمحترفين.",
+        "headline": "النصر يستضيف الهلال على ملعب الأول بارك في قمة الدوري السعودي",
+        "summary": "يلتقي فريقا النصر والهلال اليوم في ديربي الرياض ضمن الجولة الـ17 من الدوري السعودي للمحترفين في صراع مباشر على الصدارة.",
         "paras": [
-          "يستضيف فريق النصر نظيره الهلال مساء اليوم الجمعة على أرضية ملعب الأول بارك، ضمن منافسات الجولة السابعة عشرة من الدوري السعودي للمحترفين لموسم 2026-2027. وتأتي المواجهة المرتقبة في ظل صراع مباشر بين الطرفين على المراكز الأولى للبطولة، حيث يدخل الهلال اللقاء وهو يتصدر جدول الترتيب برصيد ثلاثة وأربعين نقطة ممتلكاً أفضلية التقدم بفارق ثلاث نقاط عن منافسه.",
-          "يسعى أصحاب الأرض والجمهور إلى استغلال عاملي الملعب والمساندة الجماهيرية لتحقيق الانتصار وخطف صدارة الترتيب من المنافس، مدعومين بنتائجهم الإيجابية الأخيرة بعد حصد لقب كأس السوبر السعودي. وفي المقابل، يطمح الضيوف إلى حصد النقاط الثلاث لتوسيع الفارق إلى ست نقاط وتعزيز موقعهم في قمة الترتيب سعياً نحو استعادة درع الدوري."
+          "يستضيف ملعب الأول بارك مباراة النصر ونظيره الهلال اليوم الجمعة في قمة كروية ضمن منافسات الجولة الـ17 من الدوري السعودي للمحترفين موسم 2026-2027، وسط مساعٍ من الطرفين لحسم نتيجة اللقاء لصالحهم في صراع المراكز الأولى.",
+          "يدخل الهلال المواجهة متصدرًا لترتيب جدول البطولة برصيد 43 نقطة بفارق ثلاث نقاط عن النصر صاحب المركز الثاني برصيد 40 نقطة، حيث يسعى الفريق الضيف لتوسيع الفارق إلى ست نقاط، بينما يطمح أصحاب الأرض لاستغلال عاملي الأرض والجمهور لاختطاف المركز الأول ومواصلة النتائج الإيجابية."
         ],
         "model": "gemini-extra:gemini-3.5-flash-lite",
-        "at": "2027-01-01T03:41:13.209Z"
+        "at": "2027-01-01T03:44:30.584Z"
       },
       "image": null,
       "imageCredit": "",
@@ -16588,8 +16588,8 @@
       "sourceName": "فيتو",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 80,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16602,7 +16602,7 @@
         "وتمكن رجال المباحث من ضبط المتهم، وتحرر محضر بالواقعة وتولت النيابة العامة التحقيق."
       ],
       "bodyFrom": "فيتو",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "efcd2c6f1f95463d",
@@ -16612,8 +16612,8 @@
       "sourceName": "اليوم السابع",
       "section": "politics",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16625,7 +16625,7 @@
         "وكان باشينيان قد أعلن في وقت سابق أن أرمينيا تعتزم إجراء استفتاءين بالتزامن خلال خريف عام 2027، أولهما بشأن الاختيار بين البقاء في الاتحاد الاقتصادي الأوراسي أو التوجه نحو عضوية الاتحاد الأوروبي، والثاني بشأن مشروع الدستور الجديد للبلاد."
       ],
       "bodyFrom": "اليوم السابع",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "59e7e7812c6c81a0",
@@ -16635,8 +16635,8 @@
       "sourceName": "اليوم السابع",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16652,7 +16652,7 @@
         "وكان دياز كانل قد حذّر الأسبوع الماضي من أن كوبا ستكون \"جحيماً على الأرض\" لأي قوة عسكرية تغزوها."
       ],
       "bodyFrom": "اليوم السابع",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "74673a3eb2ae162e",
@@ -16662,13 +16662,13 @@
       "sourceName": "اليوم السابع",
       "section": "world",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "839873f8e137d5d3",
@@ -16678,8 +16678,8 @@
       "sourceName": "اليوم السابع",
       "section": "culture",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 92,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16689,7 +16689,7 @@
         "كل شيء بيقوللي فارِق حتى النهار الشارق بيقوللي فارِق ولما بَوْصَل للمَفارِق بتقوللي ليه حامل همومَك فاتح جروحَك وديماً مفارق وإيه يعني لما تبقَى وحيد وتعمل لك م الشمس رفيق وتعمل لك من القمرة حبيب؟! وإيه يعني لما تبقى وحيد؟! سامحيني يا مِفارق لا بُدّ آفارِق علشان الشمس سرقوها والقمر حبيبتي خنقوها سامحيني يا مفارق لا بُدّ يوم أفارق"
       ],
       "bodyFrom": "اليوم السابع",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "0313f7293520353e",
@@ -16699,13 +16699,13 @@
       "sourceName": "الشروق",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "f286f45f4e361eb0",
@@ -16715,8 +16715,8 @@
       "sourceName": "الشروق",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 94,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16733,7 +16733,7 @@
         "وتمكنت الأجهزة الأمنية من ضبط المتهم، واتخاذ الإجراءات القانونية حياله، فيما تولت جهات التحقيق مباشرة التحقيقات في الواقعة."
       ],
       "bodyFrom": "الشروق",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "c1b99f48afca7fc6",
@@ -16743,8 +16743,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16759,7 +16759,7 @@
         "بعد الزيادة الجديدة.. اعرف أسعار البنزين والسولار والبوتاجاز اليوم واحسب تكلفة تفويل عربيتك"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "744134cb784b9122",
@@ -16769,8 +16769,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16781,7 +16781,7 @@
         "وانتهت عبير صبري مؤخرا من تصوير مسلسل \"في سبيل الحب\" وتدور أحداثه في إطار اجتماعي رومانسي ممزوج بالتشويق، وبطولة خالد سليم، وأحمد مجدي، وجوري بكر، ونهال عنبر، وخالد سرحان، تأليف أيمن سلامة، وإخراج أحمد حسن."
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "90fb6b809087ee21",
@@ -16791,8 +16791,8 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16806,7 +16806,7 @@
         "بعد الزيادة الجديدة.. اعرف أسعار البنزين والسولار والبوتاجاز اليوم واحسب تكلفة تفويل عربيتك"
       ],
       "bodyFrom": "مصراوي",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "3bd767b50a7c2518",
@@ -16816,13 +16816,13 @@
       "sourceName": "مصراوي",
       "section": "masr",
       "language": "ar",
-      "publishedAt": "2027-01-01T03:40:52.423Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "publishedAt": "2027-01-01T03:44:05.052Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 90,
       "licenceStatus": "aggregation-only",
       "status": "approved",
       "auto": false,
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "073affcbf1989562",
@@ -16833,7 +16833,7 @@
       "section": "world",
       "language": "ar",
       "publishedAt": "2027-01-01T03:39:13.000Z",
-      "discoveredAt": "2027-01-01T03:40:52.423Z",
+      "discoveredAt": "2027-01-01T03:44:05.052Z",
       "trust": 88,
       "licenceStatus": "aggregation-only",
       "status": "approved",
@@ -16847,7 +16847,7 @@
         "وعبر زيلينسكي عن أسفه إزاء بعض المواقف التي وصفها بأنها \"غير عادلة\" خلال العام الماضي، مشيرا إلى إجراءات أدت إلى تراجع كفاءة نظام ستارلينك الأميركي، الذي يعد حيويا للدفاعات الأوكرانية."
       ],
       "bodyFrom": "سكاي نيوز عربية",
-      "queuedAt": "2027-01-01T03:41:11.357Z"
+      "queuedAt": "2027-01-01T03:44:27.612Z"
     },
     {
       "id": "4a4656a1f10298a5",
@@ -21693,39 +21693,41 @@
   "laneUsage": {
     "date": "2027-01-01",
     "lanes": {
-      "extra:0": 1
+      "extra:0": 1,
+      "groq": 1
     }
   },
   "rewriteRun": {
-    "at": "2027-01-01T03:41:11.357Z",
+    "at": "2027-01-01T03:44:27.612Z",
     "model": "openai/gpt-oss-120b",
     "batch": 20,
     "backlog": 200,
     "budgetLeft": 900,
     "queued": 20,
     "done": 1,
-    "rejected": 0,
+    "rejected": 1,
     "failed": 19,
     "reasons": {
+      "paragraph length": 1,
       "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas": 19
     },
     "byProvider": {
       "gemini-extra-0": 1
     },
     "skipped": null,
-    "hourLeft": 140,
+    "hourLeft": 151,
     "spentToday": {
       "gemini": 35,
       "openrouter": 17,
-      "groq": 21
+      "groq": 22
     },
     "authFailed": [
       "gemini"
     ],
     "why": {
       "gemini": "gemini [[\"gemini-3-flash-preview\",\"http 401 The bound service account is deleted or disabled. The service account bound to the ",
-      "groq": "http 429",
-      "workers-ai": "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas"
+      "workers-ai": "workers-ai [[\"@cf/meta/llama-3.3-70b-instruct-fp8-fast\",\"4006: you have used up your daily free allocation of 10,000 neurons, pleas",
+      "groq": "http 429"
     },
     "geminiMiss": 1,
     "geminiWhy": "gemini [[\"gemini-3-flash-preview\",\"http 401 The bound service account is deleted or disabled. The service account bound to the ",
@@ -21737,11 +21739,12 @@
     "dayCount": 1,
     "backlogAfter": 199,
     "published": 501,
-    "newestPublished": "2027-01-01T03:40:52.423Z",
+    "newestPublished": "2027-01-01T03:44:05.052Z",
     "dropped": 0,
     "rateLimited": false,
     "laneUsage": {
-      "extra:0": 1
+      "extra:0": 1,
+      "groq": 1
     }
   }
 }
