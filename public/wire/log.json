@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T03:51:44.350Z",
+   "startedAt": "2027-01-01T03:57:17.013Z",
    "sources": [
-    {
-     "id": "shorouk",
-     "name": "الشروق",
-     "ok": true,
-     "fetched": 52,
-     "kept": 1
-    },
     {
      "id": "masrawy",
      "name": "مصراوي",
@@ -85,19 +78,26 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 20,
+     "fetched": 50,
      "kept": 4
     },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 152,
+     "fetched": 151,
+     "kept": 4
+    },
+    {
+     "id": "shorouk",
+     "name": "الشروق",
+     "ok": true,
+     "fetched": 54,
      "kept": 4
     }
    ],
-   "added": 36,
-   "duplicates": 255,
+   "added": 39,
+   "duplicates": 222,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 9,
+    "accepted": 12,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T03:51:48.456Z",
+   "finishedAt": "2027-01-01T03:57:21.724Z",
    "total": 700
   },
   {
@@ -2342,15 +2342,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T03:51:44.350Z",
+  "startedAt": "2027-01-01T03:57:17.013Z",
   "sources": [
-   {
-    "id": "shorouk",
-    "name": "الشروق",
-    "ok": true,
-    "fetched": 52,
-    "kept": 1
-   },
    {
     "id": "masrawy",
     "name": "مصراوي",
@@ -2426,19 +2419,26 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 20,
+    "fetched": 50,
     "kept": 4
    },
    {
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 152,
+    "fetched": 151,
+    "kept": 4
+   },
+   {
+    "id": "shorouk",
+    "name": "الشروق",
+    "ok": true,
+    "fetched": 54,
     "kept": 4
    }
   ],
-  "added": 36,
-  "duplicates": 255,
+  "added": 39,
+  "duplicates": 222,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2449,13 +2449,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 9,
+   "accepted": 12,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T03:51:48.456Z",
+  "finishedAt": "2027-01-01T03:57:21.724Z",
   "total": 700
  }
 }
