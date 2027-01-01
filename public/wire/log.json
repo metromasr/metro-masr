@@ -1,14 +1,14 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T23:25:50.072Z",
+   "startedAt": "2027-01-01T23:29:26.059Z",
    "sources": [
     {
      "id": "masrawy",
      "name": "مصراوي",
      "ok": true,
      "fetched": 58,
-     "kept": 3
+     "kept": 4
     },
     {
      "id": "elwatan",
@@ -23,14 +23,14 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "vetogate",
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "cairo24",
@@ -43,7 +43,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 78,
+     "fetched": 79,
      "kept": 4
     },
     {
@@ -97,8 +97,8 @@
      "kept": 0
     }
    ],
-   "added": 29,
-   "duplicates": 188,
+   "added": 32,
+   "duplicates": 154,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 6,
+    "accepted": 10,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T23:25:54.946Z",
+   "finishedAt": "2027-01-01T23:29:32.438Z",
    "total": 700
   },
   {
@@ -2363,14 +2363,14 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T23:25:50.072Z",
+  "startedAt": "2027-01-01T23:29:26.059Z",
   "sources": [
    {
     "id": "masrawy",
     "name": "مصراوي",
     "ok": true,
     "fetched": 58,
-    "kept": 3
+    "kept": 4
    },
    {
     "id": "elwatan",
@@ -2385,14 +2385,14 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "vetogate",
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "cairo24",
@@ -2405,7 +2405,7 @@
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 78,
+    "fetched": 79,
     "kept": 4
    },
    {
@@ -2459,8 +2459,8 @@
     "kept": 0
    }
   ],
-  "added": 29,
-  "duplicates": 188,
+  "added": 32,
+  "duplicates": 154,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2471,13 +2471,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 6,
+   "accepted": 10,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T23:25:54.946Z",
+  "finishedAt": "2027-01-01T23:29:32.438Z",
   "total": 700
  }
 }
