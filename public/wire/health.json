@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T16:26:15.208Z",
+ "at": "2027-01-01T16:30:50.143Z",
  "checks": [
   {
    "name": "a run exists",
@@ -10,13 +10,13 @@
   {
    "name": "the cron is firing",
    "ok": true,
-   "detail": "last run 1 min ago",
+   "detail": "last run 0 min ago",
    "playbook": "cron-not-firing"
   },
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 0ab07ca / main 0ab07ca, main is 2 min old",
+   "detail": "live 0ab07ca / main e5c45bb, main is 0 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "the wire is fresh",
    "ok": true,
-   "detail": "5 min old",
+   "detail": "10 min old",
    "playbook": "intake-outruns-writer"
   },
   {
@@ -103,15 +103,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-01T05:30:50.383Z",
-   "ok": true,
-   "live": 502,
-   "newest": "2027-01-01T05:25:48.304Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-01T05:35:49.337Z",
    "ok": true,
@@ -1394,6 +1385,15 @@
   },
   {
    "at": "2027-01-01T16:26:15.208Z",
+   "ok": true,
+   "live": 503,
+   "newest": "2027-01-01T16:20:49.524Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-01T16:30:50.143Z",
    "ok": true,
    "live": 503,
    "newest": "2027-01-01T16:20:49.524Z",
