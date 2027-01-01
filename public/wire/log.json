@@ -1,20 +1,13 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T04:46:14.545Z",
+   "startedAt": "2027-01-01T04:50:20.057Z",
    "sources": [
-    {
-     "id": "almasryalyoum",
-     "name": "المصري اليوم",
-     "ok": true,
-     "fetched": 50,
-     "kept": 4
-    },
     {
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 153,
+     "fetched": 148,
      "kept": 4
     },
     {
@@ -43,8 +36,8 @@
      "id": "elbalad",
      "name": "صدى البلد",
      "ok": true,
-     "fetched": 11,
-     "kept": 0
+     "fetched": 12,
+     "kept": 1
     },
     {
      "id": "vetogate",
@@ -94,9 +87,16 @@
      "ok": true,
      "fetched": 45,
      "kept": 4
+    },
+    {
+     "id": "almasryalyoum",
+     "name": "المصري اليوم",
+     "ok": true,
+     "fetched": 20,
+     "kept": 4
     }
    ],
-   "added": 38,
+   "added": 39,
    "duplicates": 259,
    "rejected": 0,
    "ai": {
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 12,
+    "accepted": 13,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T04:46:18.645Z",
+   "finishedAt": "2027-01-01T04:50:23.101Z",
    "total": 700
   },
   {
@@ -2342,20 +2342,13 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T04:46:14.545Z",
+  "startedAt": "2027-01-01T04:50:20.057Z",
   "sources": [
-   {
-    "id": "almasryalyoum",
-    "name": "المصري اليوم",
-    "ok": true,
-    "fetched": 50,
-    "kept": 4
-   },
    {
     "id": "youm7",
     "name": "اليوم السابع",
     "ok": true,
-    "fetched": 153,
+    "fetched": 148,
     "kept": 4
    },
    {
@@ -2384,8 +2377,8 @@
     "id": "elbalad",
     "name": "صدى البلد",
     "ok": true,
-    "fetched": 11,
-    "kept": 0
+    "fetched": 12,
+    "kept": 1
    },
    {
     "id": "vetogate",
@@ -2435,9 +2428,16 @@
     "ok": true,
     "fetched": 45,
     "kept": 4
+   },
+   {
+    "id": "almasryalyoum",
+    "name": "المصري اليوم",
+    "ok": true,
+    "fetched": 20,
+    "kept": 4
    }
   ],
-  "added": 38,
+  "added": 39,
   "duplicates": 259,
   "rejected": 0,
   "ai": {
@@ -2449,13 +2449,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 12,
+   "accepted": 13,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T04:46:18.645Z",
+  "finishedAt": "2027-01-01T04:50:23.101Z",
   "total": 700
  }
 }
