@@ -1,20 +1,13 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T18:43:59.342Z",
+   "startedAt": "2027-01-01T18:48:02.055Z",
    "sources": [
-    {
-     "id": "france24ar",
-     "name": "فرانس ٢٤ عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 4
-    },
     {
      "id": "dwarabic",
      "name": "DW عربية",
      "ok": true,
-     "fetched": 53,
+     "fetched": 52,
      "kept": 4
     },
     {
@@ -36,7 +29,7 @@
      "id": "shorouk",
      "name": "الشروق",
      "ok": true,
-     "fetched": 55,
+     "fetched": 56,
      "kept": 4
     },
     {
@@ -73,7 +66,7 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 2
+     "kept": 4
     },
     {
      "id": "skynewsarabia",
@@ -95,10 +88,17 @@
      "ok": true,
      "fetched": 25,
      "kept": 4
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 4
     }
    ],
-   "added": 42,
-   "duplicates": 77,
+   "added": 44,
+   "duplicates": 36,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,17 +109,17 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 19,
+    "accepted": 21,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T18:44:02.568Z",
+   "finishedAt": "2027-01-01T18:48:06.184Z",
    "total": 700
   },
   {
-   "startedAt": "2027-01-01T18:35:23.464Z",
+   "startedAt": "2027-01-01T18:39:38.386Z",
    "sources": [
     {
      "id": "aljazeera",
@@ -191,7 +191,7 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 0
+     "kept": 4
     },
     {
      "id": "cairo24",
@@ -204,7 +204,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 76,
+     "fetched": 77,
      "kept": 4
     },
     {
@@ -215,8 +215,8 @@
      "kept": 4
     }
    ],
-   "added": 40,
-   "duplicates": 96,
+   "added": 44,
+   "duplicates": 65,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -227,13 +227,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 16,
+    "accepted": 21,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T18:35:29.347Z",
+   "finishedAt": "2027-01-01T18:39:41.714Z",
    "total": 700
   },
   {
@@ -2362,20 +2362,13 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T18:43:59.342Z",
+  "startedAt": "2027-01-01T18:48:02.055Z",
   "sources": [
-   {
-    "id": "france24ar",
-    "name": "فرانس ٢٤ عربي",
-    "ok": true,
-    "fetched": 24,
-    "kept": 4
-   },
    {
     "id": "dwarabic",
     "name": "DW عربية",
     "ok": true,
-    "fetched": 53,
+    "fetched": 52,
     "kept": 4
    },
    {
@@ -2397,7 +2390,7 @@
     "id": "shorouk",
     "name": "الشروق",
     "ok": true,
-    "fetched": 55,
+    "fetched": 56,
     "kept": 4
    },
    {
@@ -2434,7 +2427,7 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 2
+    "kept": 4
    },
    {
     "id": "skynewsarabia",
@@ -2456,10 +2449,17 @@
     "ok": true,
     "fetched": 25,
     "kept": 4
+   },
+   {
+    "id": "france24ar",
+    "name": "فرانس ٢٤ عربي",
+    "ok": true,
+    "fetched": 24,
+    "kept": 4
    }
   ],
-  "added": 42,
-  "duplicates": 77,
+  "added": 44,
+  "duplicates": 36,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2470,13 +2470,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 19,
+   "accepted": 21,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T18:44:02.568Z",
+  "finishedAt": "2027-01-01T18:48:06.184Z",
   "total": 700
  }
 }
