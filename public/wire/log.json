@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T11:30:54.716Z",
+   "startedAt": "2027-01-01T11:34:30.095Z",
    "sources": [
     {
      "id": "masrawy",
@@ -30,7 +30,7 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 4
     },
     {
      "id": "cairo24",
@@ -96,8 +96,8 @@
      "kept": 4
     }
    ],
-   "added": 45,
-   "duplicates": 104,
+   "added": 48,
+   "duplicates": 78,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 21,
+    "accepted": 24,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T11:31:03.582Z",
+   "finishedAt": "2027-01-01T11:34:35.193Z",
    "total": 700
   },
   {
@@ -2348,7 +2348,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T11:30:54.716Z",
+  "startedAt": "2027-01-01T11:34:30.095Z",
   "sources": [
    {
     "id": "masrawy",
@@ -2377,7 +2377,7 @@
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 4
    },
    {
     "id": "cairo24",
@@ -2443,8 +2443,8 @@
     "kept": 4
    }
   ],
-  "added": 45,
-  "duplicates": 104,
+  "added": 48,
+  "duplicates": 78,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2455,13 +2455,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 21,
+   "accepted": 24,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T11:31:03.582Z",
+  "finishedAt": "2027-01-01T11:34:35.193Z",
   "total": 700
  }
 }
