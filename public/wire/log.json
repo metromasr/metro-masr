@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T00:13:17.868Z",
+   "startedAt": "2027-01-01T00:18:26.581Z",
    "sources": [
-    {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "ok": true,
-     "fetched": 25,
-     "kept": 4
-    },
     {
      "id": "france24ar",
      "name": "فرانس ٢٤ عربي",
@@ -65,7 +58,7 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "vetogate",
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 10,
      "kept": 4
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 4
     }
    ],
-   "added": 43,
-   "duplicates": 139,
+   "added": 44,
+   "duplicates": 151,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,25 +108,18 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 19,
+    "accepted": 20,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T00:13:21.982Z",
+   "finishedAt": "2027-01-01T00:18:32.362Z",
    "total": 700
   },
   {
-   "startedAt": "2027-01-01T00:04:13.821Z",
+   "startedAt": "2027-01-01T00:09:37.607Z",
    "sources": [
-    {
-     "id": "skynewsarabia",
-     "name": "سكاي نيوز عربية",
-     "ok": true,
-     "fetched": 81,
-     "kept": 4
-    },
     {
      "id": "madamasr",
      "name": "مدى مصر",
@@ -166,7 +159,7 @@
      "id": "youm7",
      "name": "اليوم السابع",
      "ok": true,
-     "fetched": 148,
+     "fetched": 149,
      "kept": 4
     },
     {
@@ -211,10 +204,17 @@
      "ok": true,
      "fetched": 30,
      "kept": 4
+    },
+    {
+     "id": "skynewsarabia",
+     "name": "سكاي نيوز عربية",
+     "ok": true,
+     "fetched": 80,
+     "kept": 4
     }
    ],
    "added": 47,
-   "duplicates": 119,
+   "duplicates": 103,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -231,18 +231,18 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T00:04:17.479Z",
+   "finishedAt": "2027-01-01T00:09:41.561Z",
    "total": 700
   },
   {
-   "startedAt": "2026-12-31T23:55:07.789Z",
+   "startedAt": "2026-12-31T23:59:25.341Z",
    "sources": [
     {
      "id": "cairo24",
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "skynewsarabia",
@@ -327,11 +327,11 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 2
+     "kept": 4
     }
    ],
-   "added": 38,
-   "duplicates": 212,
+   "added": 41,
+   "duplicates": 199,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -342,13 +342,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 14,
+    "accepted": 17,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2026-12-31T23:55:13.949Z",
+   "finishedAt": "2026-12-31T23:59:28.844Z",
    "total": 700
   },
   {
@@ -2343,15 +2343,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T00:13:17.868Z",
+  "startedAt": "2027-01-01T00:18:26.581Z",
   "sources": [
-   {
-    "id": "aljazeera",
-    "name": "الجزيرة نت",
-    "ok": true,
-    "fetched": 25,
-    "kept": 4
-   },
    {
     "id": "france24ar",
     "name": "فرانس ٢٤ عربي",
@@ -2407,7 +2400,7 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 0
+    "kept": 1
    },
    {
     "id": "vetogate",
@@ -2436,10 +2429,17 @@
     "ok": true,
     "fetched": 10,
     "kept": 4
+   },
+   {
+    "id": "aljazeera",
+    "name": "الجزيرة نت",
+    "ok": true,
+    "fetched": 25,
+    "kept": 4
    }
   ],
-  "added": 43,
-  "duplicates": 139,
+  "added": 44,
+  "duplicates": 151,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2450,13 +2450,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 19,
+   "accepted": 20,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T00:13:21.982Z",
+  "finishedAt": "2027-01-01T00:18:32.362Z",
   "total": 700
  }
 }
