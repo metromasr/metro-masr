@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T22:33:19.995Z",
+   "startedAt": "2027-01-01T22:36:59.924Z",
    "sources": [
-    {
-     "id": "elbalad",
-     "name": "صدى البلد",
-     "ok": true,
-     "fetched": 12,
-     "kept": 3
-    },
     {
      "id": "vetogate",
      "name": "فيتو",
@@ -79,14 +72,14 @@
      "name": "الشروق",
      "ok": true,
      "fetched": 56,
-     "kept": 2
+     "kept": 1
     },
     {
      "id": "masrawy",
      "name": "مصراوي",
      "ok": true,
      "fetched": 57,
-     "kept": 0
+     "kept": 1
     },
     {
      "id": "elwatan",
@@ -95,6 +88,13 @@
      "fetched": 0,
      "kept": 0,
      "error": "http 403"
+    },
+    {
+     "id": "elbalad",
+     "name": "صدى البلد",
+     "ok": true,
+     "fetched": 12,
+     "kept": 3
     }
    ],
    "added": 31,
@@ -115,11 +115,11 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T22:33:23.178Z",
+   "finishedAt": "2027-01-01T22:37:05.957Z",
    "total": 700
   },
   {
-   "startedAt": "2027-01-01T22:25:48.777Z",
+   "startedAt": "2027-01-01T22:29:31.901Z",
    "sources": [
     {
      "id": "elwatan",
@@ -141,7 +141,7 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "cairo24",
@@ -154,7 +154,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 78,
+     "fetched": 77,
      "kept": 4
     },
     {
@@ -204,8 +204,8 @@
      "id": "shorouk",
      "name": "الشروق",
      "ok": true,
-     "fetched": 55,
-     "kept": 2
+     "fetched": 56,
+     "kept": 3
     },
     {
      "id": "masrawy",
@@ -215,8 +215,8 @@
      "kept": 4
     }
    ],
-   "added": 35,
-   "duplicates": 166,
+   "added": 37,
+   "duplicates": 161,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -227,13 +227,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 11,
+    "accepted": 13,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T22:25:53.683Z",
+   "finishedAt": "2027-01-01T22:29:35.310Z",
    "total": 700
   },
   {
@@ -2364,15 +2364,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T22:33:19.995Z",
+  "startedAt": "2027-01-01T22:36:59.924Z",
   "sources": [
-   {
-    "id": "elbalad",
-    "name": "صدى البلد",
-    "ok": true,
-    "fetched": 12,
-    "kept": 3
-   },
    {
     "id": "vetogate",
     "name": "فيتو",
@@ -2442,14 +2435,14 @@
     "name": "الشروق",
     "ok": true,
     "fetched": 56,
-    "kept": 2
+    "kept": 1
    },
    {
     "id": "masrawy",
     "name": "مصراوي",
     "ok": true,
     "fetched": 57,
-    "kept": 0
+    "kept": 1
    },
    {
     "id": "elwatan",
@@ -2458,6 +2451,13 @@
     "fetched": 0,
     "kept": 0,
     "error": "http 403"
+   },
+   {
+    "id": "elbalad",
+    "name": "صدى البلد",
+    "ok": true,
+    "fetched": 12,
+    "kept": 3
    }
   ],
   "added": 31,
@@ -2478,7 +2478,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T22:33:23.178Z",
+  "finishedAt": "2027-01-01T22:37:05.957Z",
   "total": 700
  }
 }
