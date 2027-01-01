@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T21:55:49.025Z",
+   "startedAt": "2027-01-01T21:59:16.427Z",
    "sources": [
     {
      "id": "france24ar",
@@ -37,7 +37,7 @@
      "name": "الشروق",
      "ok": true,
      "fetched": 51,
-     "kept": 2
+     "kept": 4
     },
     {
      "id": "masrawy",
@@ -59,7 +59,7 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 3
+     "kept": 4
     },
     {
      "id": "vetogate",
@@ -97,8 +97,8 @@
      "kept": 4
     }
    ],
-   "added": 33,
-   "duplicates": 176,
+   "added": 36,
+   "duplicates": 159,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 10,
+    "accepted": 13,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T21:55:54.711Z",
+   "finishedAt": "2027-01-01T21:59:21.515Z",
    "total": 700
   },
   {
@@ -2363,7 +2363,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T21:55:49.025Z",
+  "startedAt": "2027-01-01T21:59:16.427Z",
   "sources": [
    {
     "id": "france24ar",
@@ -2399,7 +2399,7 @@
     "name": "الشروق",
     "ok": true,
     "fetched": 51,
-    "kept": 2
+    "kept": 4
    },
    {
     "id": "masrawy",
@@ -2421,7 +2421,7 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 3
+    "kept": 4
    },
    {
     "id": "vetogate",
@@ -2459,8 +2459,8 @@
     "kept": 4
    }
   ],
-  "added": 33,
-  "duplicates": 176,
+  "added": 36,
+  "duplicates": 159,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2471,13 +2471,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 10,
+   "accepted": 13,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T21:55:54.711Z",
+  "finishedAt": "2027-01-01T21:59:21.515Z",
   "total": 700
  }
 }
