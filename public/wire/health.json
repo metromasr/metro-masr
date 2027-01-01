@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T17:15:52.088Z",
+ "at": "2027-01-01T17:20:50.517Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 35398e7 / main 35398e7, main is 2 min old",
+   "detail": "live ab6d5ba / main ab6d5ba, main is 2 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -44,21 +44,21 @@
    "playbook": "intake-outruns-writer"
   },
   {
+   "name": "article loads: 011e9de59c138f55",
+   "ok": true,
+   "detail": "http 200, 13874 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
+   "name": "article loads: d4d2b86be123809f",
+   "ok": true,
+   "detail": "http 200, 13960 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
    "name": "article loads: ba01da0ca62e1107",
    "ok": true,
-   "detail": "http 200, 13609 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: 1af87bd6ddfd661d",
-   "ok": true,
-   "detail": "http 200, 13897 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: f1b9893512945bd9",
-   "ok": true,
-   "detail": "http 200, 13700 chars of paragraphs",
+   "detail": "http 200, 13640 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -80,21 +80,15 @@
    "playbook": "same-picture-two-stories"
   },
   {
+   "name": "picture loads: ire/img/d4d2b86be123809f.jpg",
+   "ok": true,
+   "detail": "http 200, 94092 bytes",
+   "playbook": "same-picture-two-stories"
+  },
+  {
    "name": "picture loads: ire/img/1af87bd6ddfd661d.jpg",
    "ok": true,
    "detail": "http 200, 90540 bytes",
-   "playbook": "same-picture-two-stories"
-  },
-  {
-   "name": "picture loads: ire/img/88e1fc6ac970df6f.jpg",
-   "ok": true,
-   "detail": "http 200, 67004 bytes",
-   "playbook": "same-picture-two-stories"
-  },
-  {
-   "name": "picture loads: ire/img/43b31cccc0d0e279.jpg",
-   "ok": true,
-   "detail": "http 200, 74063 bytes",
    "playbook": "same-picture-two-stories"
   },
   {
@@ -110,7 +104,7 @@
  "summary": {
   "ok": true,
   "live": 502,
-  "newestPublished": "2027-01-01T17:10:49.992Z",
+  "newestPublished": "2027-01-01T17:16:20.205Z",
   "waiting": 198,
   "fixed": 0,
   "needsHuman": 0
@@ -121,15 +115,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-01T06:20:52.199Z",
-   "ok": true,
-   "live": 503,
-   "newest": "2027-01-01T06:15:48.770Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-01T06:25:49.703Z",
    "ok": true,
@@ -1415,6 +1400,15 @@
    "ok": true,
    "live": 502,
    "newest": "2027-01-01T17:10:49.992Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-01T17:20:50.517Z",
+   "ok": true,
+   "live": 502,
+   "newest": "2027-01-01T17:16:20.205Z",
    "backlog": null,
    "fixed": [],
    "handed": []
