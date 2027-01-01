@@ -1,21 +1,14 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-01T07:05:49.523Z",
+   "startedAt": "2027-01-01T07:12:39.001Z",
    "sources": [
-    {
-     "id": "shorouk",
-     "name": "الشروق",
-     "ok": true,
-     "fetched": 57,
-     "kept": 3
-    },
     {
      "id": "masrawy",
      "name": "مصراوي",
      "ok": true,
      "fetched": 58,
-     "kept": 3
+     "kept": 4
     },
     {
      "id": "elwatan",
@@ -29,8 +22,8 @@
      "id": "elbalad",
      "name": "صدى البلد",
      "ok": true,
-     "fetched": 11,
-     "kept": 0
+     "fetched": 12,
+     "kept": 1
     },
     {
      "id": "vetogate",
@@ -85,7 +78,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
@@ -94,10 +87,17 @@
      "ok": true,
      "fetched": 158,
      "kept": 4
+    },
+    {
+     "id": "shorouk",
+     "name": "الشروق",
+     "ok": true,
+     "fetched": 57,
+     "kept": 3
     }
    ],
-   "added": 41,
-   "duplicates": 184,
+   "added": 43,
+   "duplicates": 135,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -108,13 +108,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 20,
+    "accepted": 22,
     "held": 0,
     "human": 1,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-01T07:05:56.994Z",
+   "finishedAt": "2027-01-01T07:12:45.806Z",
    "total": 700
   },
   {
@@ -2345,21 +2345,14 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-01T07:05:49.523Z",
+  "startedAt": "2027-01-01T07:12:39.001Z",
   "sources": [
-   {
-    "id": "shorouk",
-    "name": "الشروق",
-    "ok": true,
-    "fetched": 57,
-    "kept": 3
-   },
    {
     "id": "masrawy",
     "name": "مصراوي",
     "ok": true,
     "fetched": 58,
-    "kept": 3
+    "kept": 4
    },
    {
     "id": "elwatan",
@@ -2373,8 +2366,8 @@
     "id": "elbalad",
     "name": "صدى البلد",
     "ok": true,
-    "fetched": 11,
-    "kept": 0
+    "fetched": 12,
+    "kept": 1
    },
    {
     "id": "vetogate",
@@ -2429,7 +2422,7 @@
     "id": "almasryalyoum",
     "name": "المصري اليوم",
     "ok": true,
-    "fetched": 50,
+    "fetched": 20,
     "kept": 4
    },
    {
@@ -2438,10 +2431,17 @@
     "ok": true,
     "fetched": 158,
     "kept": 4
+   },
+   {
+    "id": "shorouk",
+    "name": "الشروق",
+    "ok": true,
+    "fetched": 57,
+    "kept": 3
    }
   ],
-  "added": 41,
-  "duplicates": 184,
+  "added": 43,
+  "duplicates": 135,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2452,13 +2452,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 20,
+   "accepted": 22,
    "held": 0,
    "human": 1,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-01T07:05:56.994Z",
+  "finishedAt": "2027-01-01T07:12:45.806Z",
   "total": 700
  }
 }
