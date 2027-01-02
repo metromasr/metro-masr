@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-02T05:29:34.497Z",
+   "startedAt": "2027-01-02T05:33:18.115Z",
    "sources": [
-    {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "ok": true,
-     "fetched": 25,
-     "kept": 4
-    },
     {
      "id": "france24ar",
      "name": "فرانس ٢٤ عربي",
@@ -66,14 +59,14 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 0
+     "kept": 2
     },
     {
      "id": "vetogate",
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "cairo24",
@@ -86,7 +79,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 83,
+     "fetched": 84,
      "kept": 4
     },
     {
@@ -95,10 +88,17 @@
      "ok": true,
      "fetched": 10,
      "kept": 4
+    },
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة نت",
+     "ok": true,
+     "fetched": 25,
+     "kept": 4
     }
    ],
-   "added": 25,
-   "duplicates": 199,
+   "added": 28,
+   "duplicates": 196,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 2,
+    "accepted": 5,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T05:29:38.518Z",
+   "finishedAt": "2027-01-02T05:33:22.067Z",
    "total": 700
   },
   {
@@ -2363,15 +2363,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-02T05:29:34.497Z",
+  "startedAt": "2027-01-02T05:33:18.115Z",
   "sources": [
-   {
-    "id": "aljazeera",
-    "name": "الجزيرة نت",
-    "ok": true,
-    "fetched": 25,
-    "kept": 4
-   },
    {
     "id": "france24ar",
     "name": "فرانس ٢٤ عربي",
@@ -2428,14 +2421,14 @@
     "name": "صدى البلد",
     "ok": true,
     "fetched": 12,
-    "kept": 0
+    "kept": 2
    },
    {
     "id": "vetogate",
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "cairo24",
@@ -2448,7 +2441,7 @@
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 83,
+    "fetched": 84,
     "kept": 4
    },
    {
@@ -2457,10 +2450,17 @@
     "ok": true,
     "fetched": 10,
     "kept": 4
+   },
+   {
+    "id": "aljazeera",
+    "name": "الجزيرة نت",
+    "ok": true,
+    "fetched": 25,
+    "kept": 4
    }
   ],
-  "added": 25,
-  "duplicates": 199,
+  "added": 28,
+  "duplicates": 196,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2471,13 +2471,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 2,
+   "accepted": 5,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-02T05:29:38.518Z",
+  "finishedAt": "2027-01-02T05:33:22.067Z",
   "total": 700
  }
 }
