@@ -1,16 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-02T00:33:31.914Z",
+   "startedAt": "2027-01-02T00:39:11.539Z",
    "sources": [
-    {
-     "id": "masrawy",
-     "name": "مصراوي",
-     "ok": false,
-     "fetched": 0,
-     "kept": 0,
-     "error": "http 403"
-    },
     {
      "id": "elwatan",
      "name": "الوطن",
@@ -31,14 +23,14 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 3
+     "kept": 4
     },
     {
      "id": "cairo24",
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "skynewsarabia",
@@ -95,11 +87,18 @@
      "name": "الشروق",
      "ok": true,
      "fetched": 58,
-     "kept": 1
+     "kept": 3
+    },
+    {
+     "id": "masrawy",
+     "name": "مصراوي",
+     "ok": true,
+     "fetched": 58,
+     "kept": 4
     }
    ],
-   "added": 33,
-   "duplicates": 122,
+   "added": 41,
+   "duplicates": 151,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -110,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 9,
+    "accepted": 17,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T00:33:34.032Z",
+   "finishedAt": "2027-01-02T00:39:14.857Z",
    "total": 700
   },
   {
@@ -2364,16 +2363,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-02T00:33:31.914Z",
+  "startedAt": "2027-01-02T00:39:11.539Z",
   "sources": [
-   {
-    "id": "masrawy",
-    "name": "مصراوي",
-    "ok": false,
-    "fetched": 0,
-    "kept": 0,
-    "error": "http 403"
-   },
    {
     "id": "elwatan",
     "name": "الوطن",
@@ -2394,14 +2385,14 @@
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 3
+    "kept": 4
    },
    {
     "id": "cairo24",
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "skynewsarabia",
@@ -2458,11 +2449,18 @@
     "name": "الشروق",
     "ok": true,
     "fetched": 58,
-    "kept": 1
+    "kept": 3
+   },
+   {
+    "id": "masrawy",
+    "name": "مصراوي",
+    "ok": true,
+    "fetched": 58,
+    "kept": 4
    }
   ],
-  "added": 33,
-  "duplicates": 122,
+  "added": 41,
+  "duplicates": 151,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2473,13 +2471,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 9,
+   "accepted": 17,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-02T00:33:34.032Z",
+  "finishedAt": "2027-01-02T00:39:14.857Z",
   "total": 700
  }
 }
