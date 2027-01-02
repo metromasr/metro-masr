@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-02T04:34:28.159Z",
+   "startedAt": "2027-01-02T04:37:59.419Z",
    "sources": [
-    {
-     "id": "dwarabic",
-     "name": "DW عربية",
-     "ok": true,
-     "fetched": 50,
-     "kept": 4
-    },
     {
      "id": "almasryalyoum",
      "name": "المصري اليوم",
@@ -37,7 +30,7 @@
      "name": "مصراوي",
      "ok": true,
      "fetched": 58,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "elwatan",
@@ -66,7 +59,7 @@
      "name": "القاهرة 24",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 2
     },
     {
      "id": "skynewsarabia",
@@ -95,10 +88,17 @@
      "ok": true,
      "fetched": 24,
      "kept": 4
+    },
+    {
+     "id": "dwarabic",
+     "name": "DW عربية",
+     "ok": true,
+     "fetched": 50,
+     "kept": 4
     }
    ],
-   "added": 28,
-   "duplicates": 195,
+   "added": 30,
+   "duplicates": 193,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 4,
+    "accepted": 6,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T04:34:34.413Z",
+   "finishedAt": "2027-01-02T04:38:03.630Z",
    "total": 700
   },
   {
@@ -2362,15 +2362,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-02T04:34:28.159Z",
+  "startedAt": "2027-01-02T04:37:59.419Z",
   "sources": [
-   {
-    "id": "dwarabic",
-    "name": "DW عربية",
-    "ok": true,
-    "fetched": 50,
-    "kept": 4
-   },
    {
     "id": "almasryalyoum",
     "name": "المصري اليوم",
@@ -2398,7 +2391,7 @@
     "name": "مصراوي",
     "ok": true,
     "fetched": 58,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "elwatan",
@@ -2427,7 +2420,7 @@
     "name": "القاهرة 24",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 2
    },
    {
     "id": "skynewsarabia",
@@ -2456,10 +2449,17 @@
     "ok": true,
     "fetched": 24,
     "kept": 4
+   },
+   {
+    "id": "dwarabic",
+    "name": "DW عربية",
+    "ok": true,
+    "fetched": 50,
+    "kept": 4
    }
   ],
-  "added": 28,
-  "duplicates": 195,
+  "added": 30,
+  "duplicates": 193,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2470,13 +2470,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 4,
+   "accepted": 6,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-02T04:34:34.413Z",
+  "finishedAt": "2027-01-02T04:38:03.630Z",
   "total": 700
  }
 }
