@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T11:25:51.791Z",
+ "at": "2027-01-02T11:30:51.083Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live d9a4d3b / main d9a4d3b, main is 2 min old",
+   "detail": "live 4e6378d / main d04b214, main is 0 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -28,7 +28,7 @@
   {
    "name": "the wire is fresh",
    "ok": true,
-   "detail": "5 min old",
+   "detail": "6 min old",
    "playbook": "intake-outruns-writer"
   },
   {
@@ -46,19 +46,19 @@
   {
    "name": "article loads: 249223370109ea27",
    "ok": true,
-   "detail": "http 200, 13594 chars of paragraphs",
+   "detail": "http 200, 13569 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
    "name": "article loads: 839974b29970e07c",
    "ok": true,
-   "detail": "http 200, 13717 chars of paragraphs",
+   "detail": "http 200, 13720 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
    "name": "article loads: 4dd498cced8c1bd0",
    "ok": true,
-   "detail": "http 200, 13866 chars of paragraphs",
+   "detail": "http 200, 13869 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -104,7 +104,7 @@
  "summary": {
   "ok": true,
   "live": 501,
-  "newestPublished": "2027-01-02T11:20:50.252Z",
+  "newestPublished": "2027-01-02T11:24:45.224Z",
   "waiting": 199,
   "fixed": 0,
   "needsHuman": 0
@@ -115,15 +115,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-02T00:40:51.406Z",
-   "ok": true,
-   "live": 504,
-   "newest": "2027-01-02T00:33:31.914Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-02T00:45:51.705Z",
    "ok": true,
@@ -1407,6 +1398,15 @@
    "ok": true,
    "live": 501,
    "newest": "2027-01-02T11:20:50.252Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-02T11:30:51.083Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2027-01-02T11:24:45.224Z",
    "backlog": null,
    "fixed": [],
    "handed": []
