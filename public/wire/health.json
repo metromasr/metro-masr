@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T12:55:50.542Z",
+ "at": "2027-01-02T12:59:18.811Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,31 +16,31 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live a1c7cb7 / main a1c7cb7, main is 2 min old",
+   "detail": "live c12ea77 / main c12ea77, main is 1 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
    "name": "stories are live",
    "ok": true,
-   "detail": "502 with our own body",
+   "detail": "500 with our own body",
    "playbook": "story-live-without-body"
   },
   {
    "name": "the wire is fresh",
    "ok": true,
-   "detail": "5 min old",
+   "detail": "8 min old",
    "playbook": "intake-outruns-writer"
   },
   {
    "name": "nothing live without a body",
    "ok": true,
-   "detail": "198 waiting in the file, none of them live",
+   "detail": "200 waiting in the file, none of them live",
    "playbook": "story-live-without-body"
   },
   {
    "name": "the writer is publishing",
    "ok": true,
-   "detail": "last run wrote 2, skipped nothing, 200 waiting, paced 200/h",
+   "detail": "last run wrote 0, skipped nothing, 200 waiting, paced 200/h",
    "playbook": "intake-outruns-writer"
   },
   {
@@ -103,9 +103,9 @@
  "ok": true,
  "summary": {
   "ok": true,
-  "live": 502,
+  "live": 500,
   "newestPublished": "2027-01-02T12:51:03.792Z",
-  "waiting": 198,
+  "waiting": 200,
   "fixed": 0,
   "needsHuman": 0
  },
@@ -115,15 +115,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-02T02:14:03.471Z",
-   "ok": true,
-   "live": 502,
-   "newest": "2027-01-02T02:06:05.189Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-02T02:16:05.303Z",
    "ok": true,
@@ -1406,6 +1397,15 @@
    "at": "2027-01-02T12:55:50.542Z",
    "ok": true,
    "live": 502,
+   "newest": "2027-01-02T12:51:03.792Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-02T12:59:18.811Z",
+   "ok": true,
+   "live": 500,
    "newest": "2027-01-02T12:51:03.792Z",
    "backlog": null,
    "fixed": [],
