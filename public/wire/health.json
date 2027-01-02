@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T06:19:46.761Z",
+ "at": "2027-01-02T06:20:52.079Z",
  "checks": [
   {
    "name": "a run exists",
@@ -10,55 +10,55 @@
   {
    "name": "the cron is firing",
    "ok": true,
-   "detail": "last run 1 min ago",
+   "detail": "last run 0 min ago",
    "playbook": "cron-not-firing"
   },
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 34695aa / main bd837bf, main is 1 min old",
+   "detail": "live bd837bf / main fb59968, main is 1 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
    "name": "stories are live",
    "ok": true,
-   "detail": "502 with our own body",
+   "detail": "503 with our own body",
    "playbook": "story-live-without-body"
   },
   {
    "name": "the wire is fresh",
    "ok": true,
-   "detail": "7 min old",
+   "detail": "4 min old",
    "playbook": "intake-outruns-writer"
   },
   {
    "name": "nothing live without a body",
    "ok": true,
-   "detail": "198 waiting in the file, none of them live",
+   "detail": "197 waiting in the file, none of them live",
    "playbook": "story-live-without-body"
   },
   {
    "name": "the writer is publishing",
    "ok": true,
-   "detail": "last run wrote 2, skipped nothing, 200 waiting, paced 200/h",
+   "detail": "last run wrote 3, skipped nothing, 200 waiting, paced 200/h",
    "playbook": "intake-outruns-writer"
   },
   {
-   "name": "article loads: d08e5b6eae697e61",
+   "name": "article loads: ca6c96296669f429",
    "ok": true,
-   "detail": "http 200, 13793 chars of paragraphs",
+   "detail": "http 200, 13388 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
-   "name": "article loads: 3d79be9b4c2f83ae",
+   "name": "article loads: 8e2fdd358bc1a411",
    "ok": true,
-   "detail": "http 200, 13893 chars of paragraphs",
+   "detail": "http 200, 13664 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
-   "name": "article loads: 6abd9faf65a5f4ef",
+   "name": "article loads: 685d97809effdb25",
    "ok": true,
-   "detail": "http 200, 13719 chars of paragraphs",
+   "detail": "http 200, 13567 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -86,12 +86,6 @@
    "playbook": "same-picture-two-stories"
   },
   {
-   "name": "picture loads: ire/img/5903e5fc509ce63b.jpg",
-   "ok": true,
-   "detail": "http 200, 13676 bytes",
-   "playbook": "same-picture-two-stories"
-  },
-  {
    "name": "no duplicate headlines live",
    "ok": true,
    "detail": "0 duplicates",
@@ -103,9 +97,9 @@
  "ok": true,
  "summary": {
   "ok": true,
-  "live": 502,
-  "newestPublished": "2027-01-02T06:12:41.874Z",
-  "waiting": 198,
+  "live": 503,
+  "newestPublished": "2027-01-02T06:16:33.254Z",
+  "waiting": 197,
   "fixed": 0,
   "needsHuman": 0
  },
@@ -115,15 +109,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-01T19:41:10.864Z",
-   "ok": true,
-   "live": 501,
-   "newest": "2027-01-01T19:37:09.890Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-01T19:45:50.208Z",
    "ok": true,
@@ -1407,6 +1392,15 @@
    "ok": true,
    "live": 502,
    "newest": "2027-01-02T06:12:41.874Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-02T06:20:52.079Z",
+   "ok": true,
+   "live": 503,
+   "newest": "2027-01-02T06:16:33.254Z",
    "backlog": null,
    "fixed": [],
    "handed": []
