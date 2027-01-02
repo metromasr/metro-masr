@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-02T10:55:49.701Z",
+   "startedAt": "2027-01-02T10:59:42.972Z",
    "sources": [
     {
      "id": "france24ar",
@@ -66,7 +66,7 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 2
+     "kept": 4
     },
     {
      "id": "cairo24",
@@ -79,7 +79,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 90,
+     "fetched": 89,
      "kept": 4
     },
     {
@@ -97,8 +97,8 @@
      "kept": 4
     }
    ],
-   "added": 35,
-   "duplicates": 132,
+   "added": 37,
+   "duplicates": 101,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 11,
+    "accepted": 13,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T10:55:53.615Z",
+   "finishedAt": "2027-01-02T10:59:46.068Z",
    "total": 700
   },
   {
@@ -2368,7 +2368,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-02T10:55:49.701Z",
+  "startedAt": "2027-01-02T10:59:42.972Z",
   "sources": [
    {
     "id": "france24ar",
@@ -2433,7 +2433,7 @@
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 2
+    "kept": 4
    },
    {
     "id": "cairo24",
@@ -2446,7 +2446,7 @@
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 90,
+    "fetched": 89,
     "kept": 4
    },
    {
@@ -2464,8 +2464,8 @@
     "kept": 4
    }
   ],
-  "added": 35,
-  "duplicates": 132,
+  "added": 37,
+  "duplicates": 101,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2476,13 +2476,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 11,
+   "accepted": 13,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-02T10:55:53.615Z",
+  "finishedAt": "2027-01-02T10:59:46.068Z",
   "total": 700
  }
 }
