@@ -1,7 +1,7 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-02T06:05:49.292Z",
+   "startedAt": "2027-01-02T06:09:21.608Z",
    "sources": [
     {
      "id": "elbalad",
@@ -15,7 +15,7 @@
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 1
+     "kept": 4
     },
     {
      "id": "cairo24",
@@ -28,7 +28,7 @@
      "id": "skynewsarabia",
      "name": "سكاي نيوز عربية",
      "ok": true,
-     "fetched": 85,
+     "fetched": 86,
      "kept": 4
     },
     {
@@ -97,8 +97,8 @@
      "error": "http 403"
     }
    ],
-   "added": 34,
-   "duplicates": 150,
+   "added": 37,
+   "duplicates": 121,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 10,
+    "accepted": 14,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T06:05:55.006Z",
+   "finishedAt": "2027-01-02T06:09:25.866Z",
    "total": 700
   },
   {
@@ -2363,7 +2363,7 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-02T06:05:49.292Z",
+  "startedAt": "2027-01-02T06:09:21.608Z",
   "sources": [
    {
     "id": "elbalad",
@@ -2377,7 +2377,7 @@
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 1
+    "kept": 4
    },
    {
     "id": "cairo24",
@@ -2390,7 +2390,7 @@
     "id": "skynewsarabia",
     "name": "سكاي نيوز عربية",
     "ok": true,
-    "fetched": 85,
+    "fetched": 86,
     "kept": 4
    },
    {
@@ -2459,8 +2459,8 @@
     "error": "http 403"
    }
   ],
-  "added": 34,
-  "duplicates": 150,
+  "added": 37,
+  "duplicates": 121,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2471,13 +2471,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 10,
+   "accepted": 14,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-02T06:05:55.006Z",
+  "finishedAt": "2027-01-02T06:09:25.866Z",
   "total": 700
  }
 }
