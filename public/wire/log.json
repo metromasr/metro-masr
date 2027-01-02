@@ -1,16 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-02T02:34:23.649Z",
+   "startedAt": "2027-01-02T02:38:04.071Z",
    "sources": [
-    {
-     "id": "youm7",
-     "name": "اليوم السابع",
-     "ok": false,
-     "fetched": 0,
-     "kept": 0,
-     "error": "http 503"
-    },
     {
      "id": "shorouk",
      "name": "الشروق",
@@ -37,15 +29,15 @@
      "id": "elbalad",
      "name": "صدى البلد",
      "ok": true,
-     "fetched": 11,
-     "kept": 0
+     "fetched": 12,
+     "kept": 2
     },
     {
      "id": "vetogate",
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 3
+     "kept": 4
     },
     {
      "id": "cairo24",
@@ -95,10 +87,18 @@
      "ok": true,
      "fetched": 20,
      "kept": 4
+    },
+    {
+     "id": "youm7",
+     "name": "اليوم السابع",
+     "ok": false,
+     "fetched": 0,
+     "kept": 0,
+     "error": "http 503"
     }
    ],
-   "added": 31,
-   "duplicates": 194,
+   "added": 34,
+   "duplicates": 166,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -109,13 +109,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 7,
+    "accepted": 10,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T02:34:33.654Z",
+   "finishedAt": "2027-01-02T02:38:06.923Z",
    "total": 700
   },
   {
@@ -2363,16 +2363,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-02T02:34:23.649Z",
+  "startedAt": "2027-01-02T02:38:04.071Z",
   "sources": [
-   {
-    "id": "youm7",
-    "name": "اليوم السابع",
-    "ok": false,
-    "fetched": 0,
-    "kept": 0,
-    "error": "http 503"
-   },
    {
     "id": "shorouk",
     "name": "الشروق",
@@ -2399,15 +2391,15 @@
     "id": "elbalad",
     "name": "صدى البلد",
     "ok": true,
-    "fetched": 11,
-    "kept": 0
+    "fetched": 12,
+    "kept": 2
    },
    {
     "id": "vetogate",
     "name": "فيتو",
     "ok": true,
     "fetched": 30,
-    "kept": 3
+    "kept": 4
    },
    {
     "id": "cairo24",
@@ -2457,10 +2449,18 @@
     "ok": true,
     "fetched": 20,
     "kept": 4
+   },
+   {
+    "id": "youm7",
+    "name": "اليوم السابع",
+    "ok": false,
+    "fetched": 0,
+    "kept": 0,
+    "error": "http 503"
    }
   ],
-  "added": 31,
-  "duplicates": 194,
+  "added": 34,
+  "duplicates": 166,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2471,13 +2471,13 @@
    "skipped": "empty queue"
   },
   "auto": {
-   "accepted": 7,
+   "accepted": 10,
    "held": 0,
    "human": 0,
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-02T02:34:33.654Z",
+  "finishedAt": "2027-01-02T02:38:06.923Z",
   "total": 700
  }
 }
