@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T05:15:50.408Z",
+ "at": "2027-01-02T05:20:49.771Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,7 +16,7 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 7ed2256 / main 7ed2256, main is 2 min old",
+   "detail": "live 19be96e / main 19be96e, main is 3 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
@@ -44,21 +44,21 @@
    "playbook": "intake-outruns-writer"
   },
   {
+   "name": "article loads: 0315037368ae3aaa",
+   "ok": true,
+   "detail": "http 200, 13570 chars of paragraphs",
+   "playbook": "empty-article-page"
+  },
+  {
    "name": "article loads: e273ff94fc61b5dd",
    "ok": true,
-   "detail": "http 200, 13549 chars of paragraphs",
+   "detail": "http 200, 13727 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
    "name": "article loads: ee447656a3128f4a",
    "ok": true,
-   "detail": "http 200, 13421 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: ad5629165c58b646",
-   "ok": true,
-   "detail": "http 200, 13493 chars of paragraphs",
+   "detail": "http 200, 13806 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -86,6 +86,12 @@
    "playbook": "same-picture-two-stories"
   },
   {
+   "name": "picture loads: ire/img/0315037368ae3aaa.jpg",
+   "ok": true,
+   "detail": "http 200, 74698 bytes",
+   "playbook": "same-picture-two-stories"
+  },
+  {
    "name": "no duplicate headlines live",
    "ok": true,
    "detail": "0 duplicates",
@@ -98,7 +104,7 @@
  "summary": {
   "ok": true,
   "live": 501,
-  "newestPublished": "2027-01-02T05:10:49.461Z",
+  "newestPublished": "2027-01-02T05:15:49.981Z",
   "waiting": 199,
   "fixed": 0,
   "needsHuman": 0
@@ -109,15 +115,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-01T18:35:50.216Z",
-   "ok": true,
-   "live": 500,
-   "newest": "2027-01-01T18:26:13.238Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-01T18:40:54.576Z",
    "ok": true,
@@ -1401,6 +1398,15 @@
    "ok": true,
    "live": 501,
    "newest": "2027-01-02T05:10:49.461Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-02T05:20:49.771Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2027-01-02T05:15:49.981Z",
    "backlog": null,
    "fixed": [],
    "handed": []
