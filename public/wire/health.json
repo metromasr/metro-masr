@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T05:45:54.916Z",
+ "at": "2027-01-02T05:50:50.787Z",
  "checks": [
   {
    "name": "a run exists",
@@ -16,32 +16,38 @@
   {
    "name": "the deploy is current",
    "ok": true,
-   "detail": "live 527420e / main 35c1ac9, main is 1 min old",
+   "detail": "live f287720 / main f287720, main is 2 min old",
    "playbook": "pages-serving-stale-build"
   },
   {
    "name": "stories are live",
    "ok": true,
-   "detail": "502 with our own body",
+   "detail": "501 with our own body",
    "playbook": "story-live-without-body"
   },
   {
    "name": "the wire is fresh",
    "ok": true,
-   "detail": "9 min old",
+   "detail": "5 min old",
    "playbook": "intake-outruns-writer"
   },
   {
    "name": "nothing live without a body",
    "ok": true,
-   "detail": "198 waiting in the file, none of them live",
+   "detail": "199 waiting in the file, none of them live",
    "playbook": "story-live-without-body"
   },
   {
    "name": "the writer is publishing",
    "ok": true,
-   "detail": "last run wrote 2, skipped nothing, 200 waiting, paced 200/h",
+   "detail": "last run wrote 1, skipped nothing, 200 waiting, paced 200/h",
    "playbook": "intake-outruns-writer"
+  },
+  {
+   "name": "article loads: 594abc41179ace5c",
+   "ok": true,
+   "detail": "http 200, 13536 chars of paragraphs",
+   "playbook": "empty-article-page"
   },
   {
    "name": "article loads: fbf6131b632df8bc",
@@ -52,13 +58,7 @@
   {
    "name": "article loads: a4cf8bfdd58a9417",
    "ok": true,
-   "detail": "http 200, 13534 chars of paragraphs",
-   "playbook": "empty-article-page"
-  },
-  {
-   "name": "article loads: f4291716dc83ccee",
-   "ok": true,
-   "detail": "http 200, 14367 chars of paragraphs",
+   "detail": "http 200, 13537 chars of paragraphs",
    "playbook": "empty-article-page"
   },
   {
@@ -92,12 +92,6 @@
    "playbook": "same-picture-two-stories"
   },
   {
-   "name": "picture loads: ire/img/f0bdea2cec8214b0.jpg",
-   "ok": true,
-   "detail": "http 200, 213236 bytes",
-   "playbook": "same-picture-two-stories"
-  },
-  {
    "name": "no duplicate headlines live",
    "ok": true,
    "detail": "0 duplicates",
@@ -109,9 +103,9 @@
  "ok": true,
  "summary": {
   "ok": true,
-  "live": 502,
-  "newestPublished": "2027-01-02T05:37:07.610Z",
-  "waiting": 198,
+  "live": 501,
+  "newestPublished": "2027-01-02T05:45:49.802Z",
+  "waiting": 199,
   "fixed": 0,
   "needsHuman": 0
  },
@@ -121,15 +115,6 @@
   "entries": 16
  },
  "history": [
-  {
-   "at": "2027-01-01T19:10:50.227Z",
-   "ok": true,
-   "live": 502,
-   "newest": "2027-01-01T18:56:40.550Z",
-   "backlog": null,
-   "fixed": [],
-   "handed": []
-  },
   {
    "at": "2027-01-01T19:14:51.792Z",
    "ok": true,
@@ -1413,6 +1398,15 @@
    "ok": true,
    "live": 502,
    "newest": "2027-01-02T05:37:07.610Z",
+   "backlog": null,
+   "fixed": [],
+   "handed": []
+  },
+  {
+   "at": "2027-01-02T05:50:50.787Z",
+   "ok": true,
+   "live": 501,
+   "newest": "2027-01-02T05:45:49.802Z",
    "backlog": null,
    "fixed": [],
    "handed": []
