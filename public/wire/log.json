@@ -1,15 +1,8 @@
 {
  "runs": [
   {
-   "startedAt": "2027-01-02T12:03:33.584Z",
+   "startedAt": "2027-01-02T12:07:19.555Z",
    "sources": [
-    {
-     "id": "france24ar",
-     "name": "فرانس ٢٤ عربي",
-     "ok": true,
-     "fetched": 24,
-     "kept": 4
-    },
     {
      "id": "dwarabic",
      "name": "DW عربية",
@@ -95,10 +88,17 @@
      "ok": true,
      "fetched": 25,
      "kept": 4
+    },
+    {
+     "id": "france24ar",
+     "name": "فرانس ٢٤ عربي",
+     "ok": true,
+     "fetched": 24,
+     "kept": 4
     }
    ],
    "added": 44,
-   "duplicates": 70,
+   "duplicates": 35,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -115,11 +115,11 @@
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T12:03:39.059Z",
+   "finishedAt": "2027-01-02T12:07:22.915Z",
    "total": 700
   },
   {
-   "startedAt": "2027-01-02T11:55:20.915Z",
+   "startedAt": "2027-01-02T11:59:32.295Z",
    "sources": [
     {
      "id": "aljazeera",
@@ -146,7 +146,7 @@
      "id": "almasryalyoum",
      "name": "المصري اليوم",
      "ok": true,
-     "fetched": 50,
+     "fetched": 20,
      "kept": 4
     },
     {
@@ -184,14 +184,14 @@
      "name": "صدى البلد",
      "ok": true,
      "fetched": 12,
-     "kept": 1
+     "kept": 3
     },
     {
      "id": "vetogate",
      "name": "فيتو",
      "ok": true,
      "fetched": 30,
-     "kept": 2
+     "kept": 3
     },
     {
      "id": "cairo24",
@@ -215,8 +215,8 @@
      "kept": 4
     }
    ],
-   "added": 39,
-   "duplicates": 142,
+   "added": 42,
+   "duplicates": 135,
    "rejected": 0,
    "ai": {
     "model": "openai/gpt-oss-120b",
@@ -227,13 +227,13 @@
     "skipped": "empty queue"
    },
    "auto": {
-    "accepted": 15,
+    "accepted": 18,
     "held": 0,
     "human": 0,
     "liveWithBody": 0,
     "waitingForBody": 0
    },
-   "finishedAt": "2027-01-02T11:55:27.602Z",
+   "finishedAt": "2027-01-02T11:59:38.860Z",
    "total": 700
   },
   {
@@ -2366,15 +2366,8 @@
   }
  ],
  "lastRun": {
-  "startedAt": "2027-01-02T12:03:33.584Z",
+  "startedAt": "2027-01-02T12:07:19.555Z",
   "sources": [
-   {
-    "id": "france24ar",
-    "name": "فرانس ٢٤ عربي",
-    "ok": true,
-    "fetched": 24,
-    "kept": 4
-   },
    {
     "id": "dwarabic",
     "name": "DW عربية",
@@ -2460,10 +2453,17 @@
     "ok": true,
     "fetched": 25,
     "kept": 4
+   },
+   {
+    "id": "france24ar",
+    "name": "فرانس ٢٤ عربي",
+    "ok": true,
+    "fetched": 24,
+    "kept": 4
    }
   ],
   "added": 44,
-  "duplicates": 70,
+  "duplicates": 35,
   "rejected": 0,
   "ai": {
    "model": "openai/gpt-oss-120b",
@@ -2480,7 +2480,7 @@
    "liveWithBody": 0,
    "waitingForBody": 0
   },
-  "finishedAt": "2027-01-02T12:03:39.059Z",
+  "finishedAt": "2027-01-02T12:07:22.915Z",
   "total": 700
  }
 }
